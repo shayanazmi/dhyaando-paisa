@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-08T05:20:17Z",
+  "overall_status": "degraded",
+  "providers": {
+    "amfi": {
+      "provider": "amfi",
+      "status": "healthy",
+      "schemes_requested": 9,
+      "schemes_loaded": 9,
+      "mfapi_failed_codes": [],
+      "navall_fallback_used": false,
+      "sources": {
+        "120586": "api.mfapi.in",
+        "118989": "api.mfapi.in",
+        "147946": "api.mfapi.in",
+        "148516": "api.mfapi.in",
+        "145206": "api.mfapi.in",
+        "120716": "api.mfapi.in",
+        "147666": "api.mfapi.in",
+        "147622": "api.mfapi.in",
+        "147623": "api.mfapi.in"
+      }
+    },
+    "yfinance": {
+      "provider": "yfinance",
+      "status": "healthy",
+      "tickers_loaded": [
+        "^INDIAVIX",
+        "^NSEI"
+      ],
+      "failures": {}
+    },
+    "rss": {
+      "provider": "rss",
+      "status": "degraded",
+      "feeds_total": 23,
+      "feeds_failed": [
+        "sebi_rss"
+      ],
+      "items_kept": 21
+    },
+    "nvidia_nim": {
+      "provider": "nvidia_nim",
+      "model": "meta/llama-3.3-70b-instruct",
+      "status": "healthy",
+      "api_key_configured": false,
+      "calls_used": 0,
+      "nim_grounded_count": 0,
+      "fallback_count": 13
+    }
+  },
+  "qual_meta_freshness": {
+    "metadata_updated_at": "2026-12-08",
+    "age_days": 0,
+    "stale_threshold_days": 100,
+    "is_stale": false
+  },
+  "bundle_metrics": {
+    "initial_bundle_raw_kb": 59.29,
+    "initial_bundle_gzip_kb": 16.27,
+    "initial_budget_gzip_kb": 250.0,
+    "within_initial_budget": true,
+    "history_raw_kb": 160.73,
+    "history_budget_raw_kb": 1536.0,
+    "within_history_budget": true,
+    "files": {
+      "daily_pulse.json": {
+        "raw_bytes": 7974,
+        "gzip_bytes": 1819
+      },
+      "weekly_deepdive.json": {
+        "raw_bytes": 22846,
+        "gzip_bytes": 4490
+      },
+      "news.json": {
+        "raw_bytes": 12312,
+        "gzip_bytes": 4663
+      },
+      "explanations.json": {
+        "raw_bytes": 14784,
+        "gzip_bytes": 4870
+      },
+      "health.json": {
+        "raw_bytes": 2796,
+        "gzip_bytes": 820
+      },
+      "history_series.json": {
+        "raw_bytes": 164592,
+        "gzip_bytes": 32454
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[project]
+name = "calm-signal"
+version = "1.0.0"
+description = "Public-safe SIP Intelligence & Click-to-Explain Dashboard"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+ignore = ["E501"]

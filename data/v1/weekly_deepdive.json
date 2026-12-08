@@ -1,0 +1,877 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-08T05:05:53Z",
+  "common_amfi_date": "2026-12-07",
+  "structural": {
+    "allocation_drift": [
+      {
+        "scheme_code": "120586",
+        "short_name": "ICICI Large Cap",
+        "actual_weight_pct": 54.47,
+        "target_weight_pct": 50.0,
+        "drift_pct": 4.47
+      },
+      {
+        "scheme_code": "118989",
+        "short_name": "HDFC Mid Cap",
+        "actual_weight_pct": 34.03,
+        "target_weight_pct": 20.0,
+        "drift_pct": 14.03
+      },
+      {
+        "scheme_code": "147946",
+        "short_name": "Bandhan Small Cap",
+        "actual_weight_pct": 1.9,
+        "target_weight_pct": 15.0,
+        "drift_pct": -13.1
+      },
+      {
+        "scheme_code": "148516",
+        "short_name": "ICICI ESG",
+        "actual_weight_pct": 1.89,
+        "target_weight_pct": 15.0,
+        "drift_pct": -13.11
+      }
+    ],
+    "smallcap_esg_weight_pct": 11.5,
+    "smallcap_esg_cap_pct": 30.0,
+    "smallcap_esg_within_cap": true,
+    "tata_small_cap_recovery": {
+      "scheme_code": "145206",
+      "status": "frozen",
+      "invested": 2400.11,
+      "current": 2439.51,
+      "pnl_pct": 1.64,
+      "drawdown_from_peak_pct": -14.3,
+      "recovery_gap_to_cost_inr": 0.0
+    },
+    "qualitative_flags": [
+      {
+        "scope": "Portfolio",
+        "factor": "Sector Concentration",
+        "severity": "watch",
+        "detail": "Financials exposure at 30.49% exceeds 25% threshold."
+      },
+      {
+        "scope": "HDFC Mid Cap",
+        "factor": "AUM Bloat",
+        "severity": "watch",
+        "detail": "AUM Rs.76,800 Cr exceeds category liquidity threshold (Rs.50,000 Cr)."
+      },
+      {
+        "scope": "Bandhan Small Cap",
+        "factor": "AUM Bloat",
+        "severity": "watch",
+        "detail": "AUM Rs.35,204 Cr exceeds category liquidity threshold (Rs.25,000 Cr)."
+      },
+      {
+        "scope": "Bandhan Small Cap",
+        "factor": "Manager Tenure",
+        "severity": "watch",
+        "detail": "Current lead manager tenure 3.8y is under 5Y seasoning threshold."
+      },
+      {
+        "scope": "ICICI ESG",
+        "factor": "TER Drag",
+        "severity": "calm",
+        "detail": "Direct TER 0.92% sits slightly above category median 0.90%."
+      }
+    ]
+  },
+  "statistical_suite": {
+    "twr_ann_pct": 21.36,
+    "xirr_pct": 7.65,
+    "twr_xirr_divergence_pct": -13.71,
+    "goal_cone": {
+      "target_corpus_inr": 136000.0,
+      "horizon_months": 36,
+      "current_corpus_inr": 31630.3,
+      "monthly_sip_inr": 2000.0,
+      "deterministic": {
+        "p25_rate_pct": 9.18,
+        "median_rate_pct": 13.23,
+        "p75_rate_pct": 16.68,
+        "p25_corpus_inr": 123241.0,
+        "median_corpus_inr": 132722.0,
+        "p75_corpus_inr": 141216.0
+      },
+      "bootstrap": {
+        "horizon_months": 36,
+        "block_length": 6,
+        "n_boot": 2000,
+        "seed": 42,
+        "p10_inr": 119091.0,
+        "p25_inr": 133511.0,
+        "median_inr": 149854.0,
+        "p75_inr": 167550.0,
+        "p90_inr": 186655.0,
+        "paths_sample_count": 74,
+        "reason": null
+      },
+      "median_beats_target": true
+    },
+    "jensen_alpha_hac": {
+      "months": 74,
+      "alpha_ann_pct": 6.43,
+      "beta": 0.908,
+      "t_stat_hac": 2.977,
+      "p_value_hac": 0.0029,
+      "r_squared": 0.8872,
+      "significant_5pct": true,
+      "reason": null
+    },
+    "psr_ir": {
+      "months": 74,
+      "sharpe_ann": 0.977,
+      "psr_pct": 98.98,
+      "information_ratio": 1.091,
+      "tracking_error_pct": 5.01,
+      "reason": null
+    },
+    "timing": {
+      "months": 74,
+      "tm_gamma": -0.921,
+      "tm_p_value": 0.0328,
+      "hm_gamma": -0.183,
+      "hm_p_value": 0.1019,
+      "reason": null
+    },
+    "tail_drawdown": {
+      "ulcer_index": 3.95,
+      "calmar_3y": 0.693,
+      "calmar_note": null,
+      "cvar_95_monthly_pct": -7.93,
+      "omega_ratio": 1.564,
+      "max_dd_pct": -15.5,
+      "recovery_days": 273,
+      "reason": null
+    },
+    "cusum": {
+      "months": 74,
+      "s_pos": 0.0,
+      "s_neg": 2.706,
+      "k_sigma": 0.5,
+      "h_sigma": 4.0,
+      "alert": false,
+      "direction": "within_band",
+      "reason": null
+    },
+    "diversification_and_crisis": {
+      "months_cov": 36,
+      "diversification_ratio": 1.054,
+      "portfolio_ann_vol_pct": 14.82,
+      "risk_contributions": [
+        {
+          "scheme_code": "120586",
+          "short_name": "ICICI Large Cap",
+          "weight_pct": 54.47,
+          "ann_vol_pct": 14.52,
+          "mcr_ann_pct": 14.07,
+          "ccr_pct": 51.71
+        },
+        {
+          "scheme_code": "118989",
+          "short_name": "HDFC Mid Cap",
+          "weight_pct": 34.03,
+          "ann_vol_pct": 15.88,
+          "mcr_ann_pct": 15.41,
+          "ccr_pct": 35.38
+        },
+        {
+          "scheme_code": "147946",
+          "short_name": "Bandhan Small Cap",
+          "weight_pct": 1.9,
+          "ann_vol_pct": 20.35,
+          "mcr_ann_pct": 17.46,
+          "ccr_pct": 2.24
+        },
+        {
+          "scheme_code": "148516",
+          "short_name": "ICICI ESG",
+          "weight_pct": 1.89,
+          "ann_vol_pct": 15.85,
+          "mcr_ann_pct": 15.26,
+          "ccr_pct": 1.95
+        },
+        {
+          "scheme_code": "145206",
+          "short_name": "Tata Small Cap",
+          "weight_pct": 7.71,
+          "ann_vol_pct": 21.02,
+          "mcr_ann_pct": 16.77,
+          "ccr_pct": 8.73
+        }
+      ],
+      "crisis_correlation": {
+        "codes": [
+          "120586",
+          "118989",
+          "147946",
+          "148516",
+          "145206"
+        ],
+        "labels": [
+          "ICICI Large Cap",
+          "HDFC Mid Cap",
+          "Bandhan Small Cap",
+          "ICICI ESG",
+          "Tata Small Cap"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.879,
+            0.648,
+            0.795,
+            0.79
+          ],
+          [
+            0.879,
+            1.0,
+            0.783,
+            0.759,
+            0.91
+          ],
+          [
+            0.648,
+            0.783,
+            1.0,
+            0.716,
+            0.824
+          ],
+          [
+            0.795,
+            0.759,
+            0.716,
+            1.0,
+            0.61
+          ],
+          [
+            0.79,
+            0.91,
+            0.824,
+            0.61,
+            1.0
+          ]
+        ],
+        "down_months": 69
+      },
+      "reason": null
+    },
+    "rbsa_style_drift": {
+      "recent_18m": {
+        "months": 18,
+        "weights_pct": {
+          "Large Cap (N100)": 66.1,
+          "Midcap 150": 32.5,
+          "Smallcap 250": 1.4
+        },
+        "r_squared": 0.9729
+      },
+      "prior_18m": {
+        "months": 18,
+        "weights_pct": {
+          "Large Cap (N100)": 61.1,
+          "Midcap 150": 32.1,
+          "Smallcap 250": 6.9
+        },
+        "r_squared": 0.9596
+      },
+      "drift_detected": false,
+      "reason": null
+    }
+  },
+  "funds_quant": {
+    "120586": {
+      "scheme_code": "120586",
+      "short_name": "ICICI Large Cap",
+      "cagr_3y_pct": 10.82,
+      "cagr_5y_pct": 12.87,
+      "jensen_alpha_hac": {
+        "months": 86,
+        "alpha_ann_pct": 2.46,
+        "beta": 0.946,
+        "t_stat_hac": 2.446,
+        "p_value_hac": 0.0145,
+        "r_squared": 0.972,
+        "significant_5pct": true,
+        "reason": null
+      },
+      "psr_ir": {
+        "months": 167,
+        "sharpe_ann": 0.554,
+        "psr_pct": 97.19,
+        "information_ratio": 0.676,
+        "tracking_error_pct": 3.03,
+        "reason": null
+      },
+      "timing": {
+        "months": 86,
+        "tm_gamma": -0.379,
+        "tm_p_value": 0.0016,
+        "hm_gamma": -0.111,
+        "hm_p_value": 0.0448,
+        "reason": null
+      },
+      "tail_drawdown": {
+        "ulcer_index": 6.39,
+        "calmar_3y": 0.29,
+        "calmar_note": null,
+        "cvar_95_monthly_pct": -7.53,
+        "omega_ratio": 1.405,
+        "max_dd_pct": -37.3,
+        "recovery_days": 298,
+        "reason": null
+      },
+      "cusum": {
+        "months": 86,
+        "s_pos": 0.0,
+        "s_neg": 0.0,
+        "k_sigma": 0.5,
+        "h_sigma": 4.0,
+        "alert": false,
+        "direction": "within_band",
+        "reason": null
+      },
+      "rolling_2y_sip": {
+        "window_count": 144,
+        "worst_pct": -22.73,
+        "p25_pct": 7.32,
+        "median_pct": 14.09,
+        "p75_pct": 24.33,
+        "best_pct": 40.6,
+        "pct_windows_negative": 6.2,
+        "pct_beat_benchmark": 93.7
+      },
+      "rolling_3y_sip": {
+        "window_count": 132,
+        "worst_pct": -13.87,
+        "p25_pct": 10.98,
+        "median_pct": 16.17,
+        "p75_pct": 19.67,
+        "best_pct": 29.44,
+        "pct_windows_negative": 3.0,
+        "pct_beat_benchmark": 98.0
+      }
+    },
+    "118989": {
+      "scheme_code": "118989",
+      "short_name": "HDFC Mid Cap",
+      "cagr_3y_pct": 14.24,
+      "cagr_5y_pct": 19.12,
+      "jensen_alpha_hac": {
+        "months": 87,
+        "alpha_ann_pct": 1.95,
+        "beta": 0.915,
+        "t_stat_hac": 1.408,
+        "p_value_hac": 0.1592,
+        "r_squared": 0.9666,
+        "significant_5pct": false,
+        "reason": null
+      },
+      "psr_ir": {
+        "months": 167,
+        "sharpe_ann": 0.743,
+        "psr_pct": 99.21,
+        "information_ratio": 0.166,
+        "tracking_error_pct": 3.96,
+        "reason": null
+      },
+      "timing": {
+        "months": 87,
+        "tm_gamma": -0.481,
+        "tm_p_value": 0.0,
+        "hm_gamma": -0.157,
+        "hm_p_value": 0.0182,
+        "reason": null
+      },
+      "tail_drawdown": {
+        "ulcer_index": 8.15,
+        "calmar_3y": 0.36,
+        "calmar_note": null,
+        "cvar_95_monthly_pct": -8.88,
+        "omega_ratio": 1.771,
+        "max_dd_pct": -39.51,
+        "recovery_days": 1047,
+        "reason": null
+      },
+      "cusum": {
+        "months": 87,
+        "s_pos": 0.006,
+        "s_neg": 0.0,
+        "k_sigma": 0.5,
+        "h_sigma": 4.0,
+        "alert": false,
+        "direction": "within_band",
+        "reason": null
+      },
+      "rolling_2y_sip": {
+        "window_count": 144,
+        "worst_pct": -27.28,
+        "p25_pct": 9.82,
+        "median_pct": 21.5,
+        "p75_pct": 34.31,
+        "best_pct": 64.47,
+        "pct_windows_negative": 11.8,
+        "pct_beat_benchmark": 84.4
+      },
+      "rolling_3y_sip": {
+        "window_count": 132,
+        "worst_pct": -19.27,
+        "p25_pct": 12.98,
+        "median_pct": 23.29,
+        "p75_pct": 28.91,
+        "best_pct": 41.66,
+        "pct_windows_negative": 5.3,
+        "pct_beat_benchmark": 98.1
+      }
+    },
+    "147946": {
+      "scheme_code": "147946",
+      "short_name": "Bandhan Small Cap",
+      "cagr_3y_pct": 19.68,
+      "cagr_5y_pct": 20.42,
+      "jensen_alpha_hac": {
+        "months": 82,
+        "alpha_ann_pct": 9.86,
+        "beta": 0.716,
+        "t_stat_hac": 2.309,
+        "p_value_hac": 0.0209,
+        "r_squared": 0.8405,
+        "significant_5pct": true,
+        "reason": null
+      },
+      "psr_ir": {
+        "months": 82,
+        "sharpe_ann": 1.099,
+        "psr_pct": 99.65,
+        "information_ratio": 0.458,
+        "tracking_error_pct": 10.42,
+        "reason": null
+      },
+      "timing": {
+        "months": 82,
+        "tm_gamma": 1.009,
+        "tm_p_value": 0.0,
+        "hm_gamma": 0.354,
+        "hm_p_value": 0.0222,
+        "reason": null
+      },
+      "tail_drawdown": {
+        "ulcer_index": 7.57,
+        "calmar_3y": 0.809,
+        "calmar_note": null,
+        "cvar_95_monthly_pct": -9.73,
+        "omega_ratio": 1.665,
+        "max_dd_pct": -24.34,
+        "recovery_days": 604,
+        "reason": null
+      },
+      "cusum": {
+        "months": 82,
+        "s_pos": 0.0,
+        "s_neg": 0.0,
+        "k_sigma": 0.5,
+        "h_sigma": 4.0,
+        "alert": false,
+        "direction": "within_band",
+        "reason": null
+      },
+      "rolling_2y_sip": {
+        "window_count": 59,
+        "worst_pct": -5.56,
+        "p25_pct": 12.46,
+        "median_pct": 20.31,
+        "p75_pct": 38.75,
+        "best_pct": 69.57,
+        "pct_windows_negative": 1.7,
+        "pct_beat_benchmark": 79.7
+      },
+      "rolling_3y_sip": {
+        "window_count": 47,
+        "worst_pct": 9.47,
+        "p25_pct": 18.33,
+        "median_pct": 27.72,
+        "p75_pct": 35.36,
+        "best_pct": 50.7,
+        "pct_windows_negative": 0.0,
+        "pct_beat_benchmark": 85.1
+      }
+    },
+    "148516": {
+      "scheme_code": "148516",
+      "short_name": "ICICI ESG",
+      "cagr_3y_pct": 10.5,
+      "cagr_5y_pct": 11.18,
+      "jensen_alpha_hac": {
+        "months": 74,
+        "alpha_ann_pct": 1.28,
+        "beta": 0.823,
+        "t_stat_hac": 0.507,
+        "p_value_hac": 0.6124,
+        "r_squared": 0.8081,
+        "significant_5pct": false,
+        "reason": null
+      },
+      "psr_ir": {
+        "months": 74,
+        "sharpe_ann": 0.618,
+        "psr_pct": 93.36,
+        "information_ratio": -0.045,
+        "tracking_error_pct": 6.65,
+        "reason": null
+      },
+      "timing": {
+        "months": 74,
+        "tm_gamma": -0.477,
+        "tm_p_value": 0.5015,
+        "hm_gamma": -0.07,
+        "hm_p_value": 0.6815,
+        "reason": null
+      },
+      "tail_drawdown": {
+        "ulcer_index": 6.5,
+        "calmar_3y": 0.547,
+        "calmar_note": null,
+        "cvar_95_monthly_pct": -7.71,
+        "omega_ratio": 1.283,
+        "max_dd_pct": -19.18,
+        "recovery_days": 595,
+        "reason": null
+      },
+      "cusum": {
+        "months": 74,
+        "s_pos": 0.0,
+        "s_neg": 0.878,
+        "k_sigma": 0.5,
+        "h_sigma": 4.0,
+        "alert": false,
+        "direction": "within_band",
+        "reason": null
+      },
+      "rolling_2y_sip": {
+        "window_count": 51,
+        "worst_pct": -8.24,
+        "p25_pct": 4.38,
+        "median_pct": 12.98,
+        "p75_pct": 25.37,
+        "best_pct": 44.24,
+        "pct_windows_negative": 11.8,
+        "pct_beat_benchmark": 68.6
+      },
+      "rolling_3y_sip": {
+        "window_count": 39,
+        "worst_pct": -0.98,
+        "p25_pct": 9.15,
+        "median_pct": 19.52,
+        "p75_pct": 22.89,
+        "best_pct": 33.43,
+        "pct_windows_negative": 2.6,
+        "pct_beat_benchmark": 92.3
+      }
+    },
+    "145206": {
+      "scheme_code": "145206",
+      "short_name": "Tata Small Cap",
+      "cagr_3y_pct": 7.17,
+      "cagr_5y_pct": 13.13,
+      "jensen_alpha_hac": {
+        "months": 87,
+        "alpha_ann_pct": 2.46,
+        "beta": 0.836,
+        "t_stat_hac": 0.814,
+        "p_value_hac": 0.4157,
+        "r_squared": 0.8974,
+        "significant_5pct": false,
+        "reason": null
+      },
+      "psr_ir": {
+        "months": 97,
+        "sharpe_ann": 0.657,
+        "psr_pct": 95.18,
+        "information_ratio": -0.016,
+        "tracking_error_pct": 7.93,
+        "reason": null
+      },
+      "timing": {
+        "months": 87,
+        "tm_gamma": 0.057,
+        "tm_p_value": 0.5852,
+        "hm_gamma": -0.001,
+        "hm_p_value": 0.9826,
+        "reason": null
+      },
+      "tail_drawdown": {
+        "ulcer_index": 10.07,
+        "calmar_3y": 0.196,
+        "calmar_note": null,
+        "cvar_95_monthly_pct": -11.28,
+        "omega_ratio": 1.349,
+        "max_dd_pct": -36.61,
+        "recovery_days": 221,
+        "reason": null
+      },
+      "cusum": {
+        "months": 87,
+        "s_pos": 0.0,
+        "s_neg": 1.505,
+        "k_sigma": 0.5,
+        "h_sigma": 4.0,
+        "alert": false,
+        "direction": "within_band",
+        "reason": null
+      },
+      "rolling_2y_sip": {
+        "window_count": 74,
+        "worst_pct": -19.62,
+        "p25_pct": 11.03,
+        "median_pct": 28.44,
+        "p75_pct": 42.86,
+        "best_pct": 74.9,
+        "pct_windows_negative": 9.5,
+        "pct_beat_benchmark": 50.0
+      },
+      "rolling_3y_sip": {
+        "window_count": 62,
+        "worst_pct": -6.42,
+        "p25_pct": 15.94,
+        "median_pct": 31.34,
+        "p75_pct": 35.83,
+        "best_pct": 48.48,
+        "pct_windows_negative": 3.2,
+        "pct_beat_benchmark": 50.0
+      }
+    }
+  },
+  "peer_rankings": {
+    "small_cap": [
+      {
+        "code": "147946",
+        "name": "Bandhan Small Cap Fund",
+        "is_held": true,
+        "aum_cr": 35204,
+        "ter_pct": 0.52,
+        "tenure_yrs": 3.8,
+        "cagr_3y_pct": 19.68,
+        "cagr_5y_pct": 20.42,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "119212",
+        "name": "DSP Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 20250,
+        "ter_pct": 0.66,
+        "tenure_yrs": 16.0,
+        "cagr_3y_pct": 13.92,
+        "cagr_5y_pct": 16.83,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "125354",
+        "name": "Axis Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 29230,
+        "ter_pct": 0.7,
+        "tenure_yrs": 3.5,
+        "cagr_3y_pct": 13.41,
+        "cagr_5y_pct": 15.8,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "120828",
+        "name": "Quant Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 33800,
+        "ter_pct": 0.68,
+        "tenure_yrs": 6.5,
+        "cagr_3y_pct": 12.85,
+        "cagr_5y_pct": 18.23,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "118778",
+        "name": "Nippon India Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 76900,
+        "ter_pct": 0.67,
+        "tenure_yrs": 9.9,
+        "cagr_3y_pct": 11.77,
+        "cagr_5y_pct": 18.03,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "125497",
+        "name": "SBI Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 39200,
+        "ter_pct": 0.7,
+        "tenure_yrs": 13.0,
+        "cagr_3y_pct": 10.0,
+        "cagr_5y_pct": 13.0,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "120164",
+        "name": "Kotak Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 17900,
+        "ter_pct": 0.57,
+        "tenure_yrs": 3.0,
+        "cagr_3y_pct": 9.8,
+        "cagr_5y_pct": 11.77,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "146130",
+        "name": "Canara Robeco Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 13130,
+        "ter_pct": 0.68,
+        "tenure_yrs": 7.0,
+        "cagr_3y_pct": 9.41,
+        "cagr_5y_pct": 13.92,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "130503",
+        "name": "HDFC Small Cap Fund",
+        "is_held": false,
+        "aum_cr": 38960,
+        "ter_pct": 0.72,
+        "tenure_yrs": 12.5,
+        "cagr_3y_pct": 7.6,
+        "cagr_5y_pct": 14.39,
+        "ethical_screen": "No formal exclusion"
+      },
+      {
+        "code": "145206",
+        "name": "Tata Small Cap Fund",
+        "is_held": true,
+        "aum_cr": 11827,
+        "ter_pct": 0.33,
+        "tenure_yrs": 8.0,
+        "cagr_3y_pct": 7.17,
+        "cagr_5y_pct": 13.13,
+        "ethical_screen": "No formal exclusion"
+      }
+    ],
+    "esg_ethical": [
+      {
+        "code": "148637",
+        "name": "ABSL ESG Integration Strategy",
+        "is_held": false,
+        "aum_cr": 543,
+        "ter_pct": 1.21,
+        "tenure_yrs": 4.0,
+        "cagr_3y_pct": 11.61,
+        "cagr_5y_pct": 8.6,
+        "ethical_screen": "ESG Integration Strategy"
+      },
+      {
+        "code": "148516",
+        "name": "ICICI Pru ESG Exclusionary",
+        "is_held": true,
+        "aum_cr": 1232,
+        "ter_pct": 0.92,
+        "tenure_yrs": 6.1,
+        "cagr_3y_pct": 10.5,
+        "cagr_5y_pct": 11.18,
+        "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
+      },
+      {
+        "code": "148751",
+        "name": "Invesco India ESG Integration",
+        "is_held": false,
+        "aum_cr": 361,
+        "ter_pct": 0.98,
+        "tenure_yrs": 5.7,
+        "cagr_3y_pct": 10.07,
+        "cagr_5y_pct": 8.63,
+        "ethical_screen": "ESG Integration Strategy"
+      },
+      {
+        "code": "148606",
+        "name": "Kotak ESG Exclusionary Strategy",
+        "is_held": false,
+        "aum_cr": 678,
+        "ter_pct": 0.9,
+        "tenure_yrs": 5.9,
+        "cagr_3y_pct": 9.5,
+        "cagr_5y_pct": 9.68,
+        "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
+      },
+      {
+        "code": "119709",
+        "name": "SBI ESG Exclusionary Strategy",
+        "is_held": false,
+        "aum_cr": 5011,
+        "ter_pct": 1.13,
+        "tenure_yrs": 7.5,
+        "cagr_3y_pct": 9.49,
+        "cagr_5y_pct": 9.56,
+        "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
+      },
+      {
+        "code": "118876",
+        "name": "Taurus Ethical Fund",
+        "is_held": false,
+        "aum_cr": 426,
+        "ter_pct": 0.9,
+        "tenure_yrs": 4.5,
+        "cagr_3y_pct": 8.36,
+        "cagr_5y_pct": 9.84,
+        "ethical_screen": "Shariah/Ethical (No Liquor/Tobacco/Defense/Interest-Banks)"
+      },
+      {
+        "code": "148574",
+        "name": "Mirae Asset Nifty 100 ESG FoF",
+        "is_held": false,
+        "aum_cr": 145,
+        "ter_pct": 0.45,
+        "tenure_yrs": 6.0,
+        "cagr_3y_pct": 7.84,
+        "cagr_5y_pct": 8.03,
+        "ethical_screen": "Nifty 100 ESG Sector Leaders Index (Passive)"
+      },
+      {
+        "code": "147372",
+        "name": "Quantum ESG Best In Class",
+        "is_held": false,
+        "aum_cr": 83,
+        "ter_pct": 0.63,
+        "tenure_yrs": 7.3,
+        "cagr_3y_pct": 7.75,
+        "cagr_5y_pct": 8.36,
+        "ethical_screen": "SEBI ESG Best-in-Class + Sin-Stock Screen"
+      },
+      {
+        "code": "147928",
+        "name": "Axis ESG Integration Strategy",
+        "is_held": false,
+        "aum_cr": 963,
+        "ter_pct": 1.2,
+        "tenure_yrs": 4.5,
+        "cagr_3y_pct": 7.14,
+        "cagr_5y_pct": 6.15,
+        "ethical_screen": "ESG Integration (Global + Domestic)"
+      },
+      {
+        "code": "119172",
+        "name": "Tata Ethical Fund",
+        "is_held": false,
+        "aum_cr": 3706,
+        "ter_pct": 0.61,
+        "tenure_yrs": 5.2,
+        "cagr_3y_pct": 4.82,
+        "cagr_5y_pct": 7.31,
+        "ethical_screen": "Shariah/Ethical (No Liquor/Tobacco/Defense/Interest-Banks)"
+      }
+    ]
+  },
+  "methodology_notes": {
+    "rolling_overlap_disclosure": "Rolling 2Y and 3Y SIP XIRR windows step monthly and therefore overlap across adjacent periods.",
+    "horizon_warning": "2-3 years is a short horizon for equity mutual funds; interim drawdowns reflect normal cycle variance.",
+    "educational_disclaimer": "Educational & Engineering Project — Not SEBI-Registered Investment Advice. Covers existing portfolio holdings and broad benchmarks only."
+  }
+}

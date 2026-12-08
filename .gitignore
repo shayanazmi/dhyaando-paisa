@@ -1,0 +1,21 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local secrets & transient state
+.env
+.env.*
+*.log
+.DS_Store
+
+# Ephemeral runtime cache (not public dashboard snapshots)
+data/raw/
+data/cache/
+_site/
+*.tmp.*

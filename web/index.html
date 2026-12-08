@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self';">
+  <title>DhyaanDo Paisa — Mutual Fund SIP Intelligence</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="disclaimer-bar" role="banner">
+    <span><strong>Educational &amp; Engineering Project</strong> — Not SEBI-Registered Investment Advice. Quantitative &amp; existing-portfolio research only.</span>
+    <span id="meta-freshness-banner" class="freshness-inline">Checking data freshness…</span>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <h1>DhyaanDo Paisa</h1>
+        <p class="subtitle">Disciplined SIP Tracking &amp; Grounded Context · <span id="amfi-date-pill">AMFI Date: —</span></p>
+      </div>
+
+      <div class="controls-bar">
+        <nav class="segmented" aria-label="View switch">
+          <button type="button" class="seg-btn active" data-view="daily">Daily Pulse</button>
+          <button type="button" class="seg-btn" data-view="weekly">Weekly Deep-Dive</button>
+        </nav>
+
+        <nav class="segmented" aria-label="Reading mode">
+          <button type="button" class="seg-btn active" data-mode="simple">Simple Mode</button>
+          <button type="button" class="seg-btn" data-mode="quant">Quant Mode</button>
+        </nav>
+
+        <button type="button" id="health-toggle-btn" class="health-pill" aria-expanded="false">
+          <span class="dot"></span>
+          <span id="health-pill-label">Data Health</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="workspace-shell">
+    <main class="main-col">
+      <!-- DAILY PULSE VIEW -->
+      <section id="view-daily" class="view-section active" aria-label="Daily Pulse">
+        <div id="kpi-strip" class="kpi-grid"></div>
+        <div id="signals-strip" class="signals-list"></div>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Portfolio Trajectory vs. Nifty 50 TRI Proxy</h2>
+              <p class="muted">Click any highlighted pin or date on the chart to inspect that day in Advisor Lens.</p>
+            </div>
+            <div class="controls-inline">
+              <div class="segmented small" id="timeframe-switch">
+                <button type="button" class="seg-btn" data-range="6M">6M</button>
+                <button type="button" class="seg-btn" data-range="1Y">1Y</button>
+                <button type="button" class="seg-btn" data-range="3Y">3Y</button>
+                <button type="button" class="seg-btn active" data-range="5Y">5Y</button>
+              </div>
+              <button type="button" class="explain-btn" data-explain="exp_daily_move">Explain Today</button>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="trajectory-chart" height="120"></canvas>
+          </div>
+          <div id="chart-pins-row" class="pins-row"></div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Held Portfolio Funds</h2>
+              <p class="muted">Direct-Growth AMFI NAV valuations on common date; click any row for fund context.</p>
+            </div>
+            <button type="button" class="explain-btn" data-explain="exp_drawdown_regime">Drawdown Guide</button>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="funds-table">
+              <thead id="funds-thead"></thead>
+              <tbody id="funds-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Balanced Policy, India/World, MF &amp; Tech/Auto Feed</h2>
+              <p class="muted">Sanitized official, domestic, global macro &amp; innovation RSS summaries with per-source fairness caps.</p>
+            </div>
+            <div class="segmented small" id="news-filter-switch">
+              <button type="button" class="seg-btn active" data-newscat="all">All</button>
+              <button type="button" class="seg-btn" data-newscat="official_regulatory">RBI / SEBI</button>
+              <button type="button" class="seg-btn" data-newscat="indian_business_mf">India MF</button>
+              <button type="button" class="seg-btn" data-newscat="india_world_news">India &amp; World</button>
+              <button type="button" class="seg-btn" data-newscat="global_macro">Global Macro</button>
+              <button type="button" class="seg-btn" data-newscat="tech_auto_innovation">Tech &amp; Auto</button>
+            </div>
+          </div>
+          <div id="news-list" class="news-grid"></div>
+        </article>
+      </section>
+
+      <!-- WEEKLY DEEP-DIVE VIEW -->
+      <section id="view-weekly" class="view-section" hidden aria-label="Weekly Deep-Dive">
+        <div class="disclosure-note" id="weekly-methodology-note"></div>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>36-Month Goal Cone (Block Bootstrap L=6m)</h2>
+                <p class="muted">2,000 fixed-seed historical 6-month block paths vs. Rs. 1,36,000 goal.</p>
+              </div>
+              <button type="button" class="explain-btn" data-explain="exp_goal_cone">Explain Cone</button>
+            </div>
+            <div class="chart-wrap compact">
+              <canvas id="goal-cone-chart" height="145"></canvas>
+            </div>
+            <div id="goal-cone-stats" class="mini-stats-row"></div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Econometric &amp; Tail Risk Suite</h2>
+                <p class="muted">Newey–West HAC Alpha, Probabilistic Sharpe, CUSUM drift &amp; CVaR.</p>
+              </div>
+              <button type="button" class="explain-btn" data-explain="exp_jensen_alpha">Explain Alpha</button>
+            </div>
+            <div id="stat-suite-grid" class="stat-cards-grid"></div>
+            <div class="inline-actions">
+              <button type="button" class="explain-btn secondary" data-explain="exp_psr_ir">PSR &amp; CVaR</button>
+              <button type="button" class="explain-btn secondary" data-explain="exp_cusum">CUSUM Monitor</button>
+            </div>
+          </article>
+        </div>
+
+        <div class="two-col-grid">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Structural Allocation &amp; Guardrails</h2>
+                <p class="muted">Target weights, Small+ESG 30% cap, Tata SC frozen recovery &amp; overlap flags.</p>
+              </div>
+              <button type="button" class="explain-btn" data-explain="exp_diversification">Explain Overlap</button>
+            </div>
+            <div id="structural-guardrails"></div>
+            <div class="inline-actions">
+              <button type="button" class="explain-btn secondary" data-explain="exp_tata_recovery">Tata SC Status</button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>5x5 Crisis Correlation Matrix (Down Nifty Months)</h2>
+                <p class="muted">Pairwise equity correlation when Nifty 50 TRI closed negative.</p>
+              </div>
+            </div>
+            <div id="crisis-matrix-wrap"></div>
+            <div id="risk-contrib-wrap" class="mt-sm"></div>
+          </article>
+        </div>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Per-Fund Quant, Rolling 2Y/3Y SIP XIRR &amp; Style Drift (RBSA)</h2>
+              <p class="muted">Overlapping monthly-step rolling windows alongside factor drift checks.</p>
+            </div>
+          </div>
+          <div id="rbsa-summary" class="rbsa-box"></div>
+          <div class="table-scroll">
+            <table class="data-table" id="weekly-funds-table">
+              <thead id="weekly-funds-thead"></thead>
+              <tbody id="weekly-funds-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Category Peer Context (Descriptive Only)</h2>
+              <p class="muted">Factual 3Y/5Y CAGR &amp; TER context for currently held categories — no external switch advice.</p>
+            </div>
+          </div>
+          <div id="peer-rankings-wrap" class="two-col-grid"></div>
+        </article>
+      </section>
+    </main>
+
+    <!-- STICKY ADVISOR LENS DRAWER -->
+    <aside id="advisor-drawer" class="advisor-drawer" aria-label="Advisor Lens">
+      <div class="drawer-head">
+        <div>
+          <span class="drawer-eyebrow">Advisor Lens</span>
+          <h3 id="drawer-title">Select a Signal, Fund, or Chart Date</h3>
+        </div>
+        <button type="button" id="drawer-close-btn" class="icon-close" aria-label="Close drawer">×</button>
+      </div>
+      <div id="drawer-badges" class="drawer-badges"></div>
+      <div id="drawer-body" class="drawer-body">
+        <p class="muted">Click any KPI card, fund row, signal banner, or date on the chart to inspect what moved, why it matters for a 2–3 year SIP horizon, and how it fits your guardrails.</p>
+      </div>
+      <div id="drawer-citations" class="drawer-citations"></div>
+    </aside>
+  </div>
+
+  <!-- DATA HEALTH MODAL DRAWER -->
+  <div id="health-modal" class="health-modal" hidden role="dialog" aria-modal="true" aria-labelledby="health-modal-title">
+    <div class="health-dialog">
+      <div class="drawer-head">
+        <h3 id="health-modal-title">Pipeline &amp; Data Health</h3>
+        <button type="button" id="health-close-btn" class="icon-close" aria-label="Close Data Health">×</button>
+      </div>
+      <div id="health-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

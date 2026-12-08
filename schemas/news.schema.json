@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NewsFeedV1",
+  "type": "object",
+  "required": ["schema_version", "generated_at_utc", "category_counts", "items"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "generated_at_utc": { "type": "string" },
+    "category_counts": { "type": "object" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "category", "source", "title", "summary", "url", "published_utc"],
+        "properties": {
+          "id": { "type": "string" },
+          "category": {
+            "type": "string",
+            "enum": [
+              "official_regulatory",
+              "indian_business_mf",
+              "india_world_news",
+              "global_macro",
+              "tech_auto_innovation"
+            ]
+          },
+          "source": { "type": "string" },
+          "title": { "type": "string" },
+          "summary": { "type": "string" },
+          "url": { "type": "string", "pattern": "^https://" },
+          "published_utc": { "type": "string" }
+        }
+      }
+    }
+  }
+}

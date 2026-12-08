@@ -1,0 +1,729 @@
+{
+  "schema_version": "1.0",
+  "baseline_snapshot_date": "2026-12-04",
+  "holdings": {
+    "120586": {
+      "scheme_code": "120586",
+      "short_name": "ICICI Large Cap",
+      "category": "Large Cap",
+      "monthly_sip_inr": 1000.0,
+      "sip_day": 5,
+      "active": true,
+      "status": "active",
+      "installments": 23,
+      "total_units": 135.992,
+      "total_invested_net": 16199.07,
+      "total_invested_gross": 16223.38,
+      "lots": [
+        {
+          "tx_id": "120586:2025-02:sip",
+          "date": "2025-02-07",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 112.58,
+          "units": 5.328,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-03:sip",
+          "date": "2025-03-05",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 106.74,
+          "units": 5.62,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-04:sip",
+          "date": "2025-04-07",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 106.92,
+          "units": 5.611,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-05:sip",
+          "date": "2025-05-05",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 117.43,
+          "units": 5.108,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-06:sip",
+          "date": "2025-06-05",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 119.23,
+          "units": 5.031,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-07:sip",
+          "date": "2025-07-07",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 122.53,
+          "units": 4.896,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-08:sip",
+          "date": "2025-08-05",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 119.78,
+          "units": 5.008,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-09:sip",
+          "date": "2025-09-05",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 120.79,
+          "units": 4.966,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-10:sip",
+          "date": "2025-10-06",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 122.44,
+          "units": 4.899,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-11:sip",
+          "date": "2025-11-06",
+          "gross_inr": 599.91,
+          "net_inr": 599.88,
+          "nav": 124.09,
+          "units": 4.836,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2025-12:sip",
+          "date": "2025-12-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 127.84,
+          "units": 6.013,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-01:sip",
+          "date": "2026-01-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 128.19,
+          "units": 5.996,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-02:sip",
+          "date": "2026-02-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 125.4,
+          "units": 6.13,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-03:sip",
+          "date": "2026-03-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 121.28,
+          "units": 6.338,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-04:sip",
+          "date": "2026-04-06",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 112.85,
+          "units": 6.811,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-05:sip",
+          "date": "2026-05-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 117.94,
+          "units": 6.517,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-06:sip",
+          "date": "2026-06-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 115.23,
+          "units": 6.671,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-07:sip",
+          "date": "2026-07-06",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 121.35,
+          "units": 6.334,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-08:sip",
+          "date": "2026-08-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 122.27,
+          "units": 6.286,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-09:sip",
+          "date": "2026-09-07",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 118.26,
+          "units": 6.5,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-10:sip",
+          "date": "2026-10-05",
+          "gross_inr": 768.69,
+          "net_inr": 768.65,
+          "nav": 112.67,
+          "units": 6.822,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-11:sip",
+          "date": "2026-11-05",
+          "gross_inr": 768.69,
+          "net_inr": 745.17,
+          "nav": 120.53,
+          "units": 6.377,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "120586:2026-12:sip",
+          "date": "2026-12-07",
+          "gross_inr": 1000.0,
+          "net_inr": 999.95,
+          "nav": 126.68,
+          "units": 7.894,
+          "provenance": "auto_sip_est"
+        }
+      ]
+    },
+    "118989": {
+      "scheme_code": "118989",
+      "short_name": "HDFC Mid Cap",
+      "category": "Mid Cap",
+      "monthly_sip_inr": 400.0,
+      "sip_day": 5,
+      "active": true,
+      "status": "active",
+      "installments": 23,
+      "total_units": 46.086,
+      "total_invested_net": 9999.56,
+      "total_invested_gross": 10000.0,
+      "lots": [
+        {
+          "tx_id": "118989:2025-02:sip",
+          "date": "2025-02-10",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 193.168,
+          "units": 1.553,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-03:sip",
+          "date": "2025-03-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 182.77,
+          "units": 1.641,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-04:sip",
+          "date": "2025-04-07",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 179.056,
+          "units": 1.675,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-05:sip",
+          "date": "2025-05-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 197.523,
+          "units": 1.519,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-06:sip",
+          "date": "2025-06-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 209.242,
+          "units": 1.434,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-07:sip",
+          "date": "2025-07-07",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 217.42,
+          "units": 1.38,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-08:sip",
+          "date": "2025-08-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 211.303,
+          "units": 1.42,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-09:sip",
+          "date": "2025-09-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 211.634,
+          "units": 1.417,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-10:sip",
+          "date": "2025-10-06",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 215.389,
+          "units": 1.393,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-11:sip",
+          "date": "2025-11-06",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 221.161,
+          "units": 1.356,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2025-12:sip",
+          "date": "2025-12-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 224.68,
+          "units": 1.335,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-01:sip",
+          "date": "2026-01-05",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 226.659,
+          "units": 1.324,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-02:sip",
+          "date": "2026-02-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 224.598,
+          "units": 2.671,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-03:sip",
+          "date": "2026-03-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 217.045,
+          "units": 2.764,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-04:sip",
+          "date": "2026-04-06",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 204.438,
+          "units": 2.935,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-05:sip",
+          "date": "2026-05-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 218.745,
+          "units": 2.743,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-06:sip",
+          "date": "2026-06-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 220.327,
+          "units": 2.723,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-07:sip",
+          "date": "2026-07-06",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 230.395,
+          "units": 2.604,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-08:sip",
+          "date": "2026-08-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 235.979,
+          "units": 2.542,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-09:sip",
+          "date": "2026-09-07",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 233.47,
+          "units": 2.57,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-10:sip",
+          "date": "2026-10-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 220.493,
+          "units": 2.721,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-11:sip",
+          "date": "2026-11-05",
+          "gross_inr": 600.0,
+          "net_inr": 599.97,
+          "nav": 226.142,
+          "units": 2.653,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "118989:2026-12:sip",
+          "date": "2026-12-07",
+          "gross_inr": 400.0,
+          "net_inr": 399.98,
+          "nav": 233.531,
+          "units": 1.713,
+          "provenance": "auto_sip_est"
+        }
+      ]
+    },
+    "147946": {
+      "scheme_code": "147946",
+      "short_name": "Bandhan Small Cap",
+      "category": "Small Cap",
+      "monthly_sip_inr": 300.0,
+      "sip_day": 5,
+      "active": true,
+      "status": "active",
+      "installments": 2,
+      "total_units": 10.531,
+      "total_invested_net": 599.98,
+      "total_invested_gross": 600.0,
+      "lots": [
+        {
+          "tx_id": "147946:2026-11:init",
+          "date": "2026-11-30",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 56.841,
+          "units": 5.278,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "147946:2026-12:sip",
+          "date": "2026-12-07",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 57.113,
+          "units": 5.253,
+          "provenance": "auto_sip_est"
+        }
+      ]
+    },
+    "148516": {
+      "scheme_code": "148516",
+      "short_name": "ICICI ESG",
+      "category": "Thematic ESG",
+      "monthly_sip_inr": 300.0,
+      "sip_day": 5,
+      "active": true,
+      "status": "active",
+      "installments": 2,
+      "total_units": 25.151,
+      "total_invested_net": 599.98,
+      "total_invested_gross": 600.0,
+      "lots": [
+        {
+          "tx_id": "148516:2026-12:init",
+          "date": "2026-12-02",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 23.88,
+          "units": 12.562,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "148516:2026-12:sip",
+          "date": "2026-12-07",
+          "gross_inr": 300.0,
+          "net_inr": 299.99,
+          "nav": 23.83,
+          "units": 12.589,
+          "provenance": "auto_sip_est"
+        }
+      ]
+    },
+    "145206": {
+      "scheme_code": "145206",
+      "short_name": "Tata Small Cap",
+      "category": "Small Cap",
+      "monthly_sip_inr": 0.0,
+      "sip_day": 5,
+      "active": false,
+      "status": "frozen",
+      "installments": 22,
+      "total_units": 57.344,
+      "total_invested_net": 2400.11,
+      "total_invested_gross": 2400.92,
+      "lots": [
+        {
+          "tx_id": "145206:2025-02:sip",
+          "date": "2025-02-07",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 42.1918,
+          "units": 2.375,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-03:sip",
+          "date": "2025-03-05",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 38.8247,
+          "units": 2.581,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-04:sip",
+          "date": "2025-04-07",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 38.348,
+          "units": 2.613,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-05:sip",
+          "date": "2025-05-05",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 40.8205,
+          "units": 2.455,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-06:sip",
+          "date": "2025-06-05",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 44.1631,
+          "units": 2.269,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-07:sip",
+          "date": "2025-07-07",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 45.6467,
+          "units": 2.195,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-08:sip",
+          "date": "2025-08-05",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 45.2123,
+          "units": 2.216,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-09:sip",
+          "date": "2025-09-05",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 45.0318,
+          "units": 2.225,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-10:sip",
+          "date": "2025-10-06",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 44.6897,
+          "units": 2.242,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-11:sip",
+          "date": "2025-11-06",
+          "gross_inr": 100.22,
+          "net_inr": 100.21,
+          "nav": 43.5615,
+          "units": 2.302,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2025-12:sip",
+          "date": "2025-12-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 41.2886,
+          "units": 2.823,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-01:sip",
+          "date": "2026-01-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 41.877,
+          "units": 2.783,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-02:sip",
+          "date": "2026-02-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 39.9125,
+          "units": 2.92,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-03:sip",
+          "date": "2026-03-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 37.481,
+          "units": 3.11,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-04:sip",
+          "date": "2026-04-06",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 36.2215,
+          "units": 3.218,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-05:sip",
+          "date": "2026-05-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 39.8581,
+          "units": 2.924,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-06:sip",
+          "date": "2026-06-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 40.9824,
+          "units": 2.844,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-07:sip",
+          "date": "2026-07-06",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 43.4207,
+          "units": 2.684,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-08:sip",
+          "date": "2026-08-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 44.6477,
+          "units": 2.61,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-09:sip",
+          "date": "2026-09-07",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 45.2479,
+          "units": 2.576,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-10:sip",
+          "date": "2026-10-05",
+          "gross_inr": 116.56,
+          "net_inr": 116.55,
+          "nav": 44.8082,
+          "units": 2.601,
+          "provenance": "seed_verified"
+        },
+        {
+          "tx_id": "145206:2026-11:sip",
+          "date": "2026-11-05",
+          "gross_inr": 116.56,
+          "net_inr": 115.96,
+          "nav": 41.9624,
+          "units": 2.778,
+          "provenance": "seed_verified"
+        }
+      ]
+    }
+  }
+}

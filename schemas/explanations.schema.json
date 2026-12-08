@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ExplanationsV1",
+  "type": "object",
+  "required": ["schema_version", "generated_at_utc", "synthesis_mode", "entries"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "generated_at_utc": { "type": "string" },
+    "synthesis_mode": { "type": "string", "enum": ["nim_grounded", "deterministic_fallback", "hybrid"] },
+    "entries": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "title", "simple_essay", "quant_summary", "citations", "grounding_passed", "word_count"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "simple_essay": { "type": "string" },
+          "quant_summary": { "type": "string" },
+          "citations": { "type": "array", "items": { "type": "string" } },
+          "grounding_passed": { "type": "boolean" },
+          "word_count": { "type": "integer", "minimum": 1 },
+          "source_mode": { "type": "string", "enum": ["nim_grounded", "deterministic_fallback"] }
+        }
+      }
+    }
+  }
+}

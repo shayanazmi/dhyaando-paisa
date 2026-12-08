@@ -1,0 +1,181 @@
+{
+  "max_items_total": 22,
+  "max_per_feed": 2,
+  "category_caps": {
+    "official_regulatory": 3,
+    "indian_business_mf": 6,
+    "india_world_news": 5,
+    "global_macro": 3,
+    "tech_auto_innovation": 5
+  },
+  "relevance_keywords": [
+    "rbi", "sebi", "amfi", "mutual fund", "sip", "nifty", "sensex",
+    "midcap", "smallcap", "mid-cap", "small-cap", "large cap", "large-cap",
+    "repo rate", "inflation", "cpi", "fii", "fpi", "dii", "rupee",
+    "crude", "brent", "fed", "fomc", "treasury", "vix", "equity", "nav", "gdp"
+  ],
+  "category_keywords": {
+    "indian_business_mf": [
+      "rbi", "sebi", "amfi", "mutual fund", "sip", "nifty", "sensex", "ipo",
+      "midcap", "smallcap", "mid-cap", "small-cap", "large cap", "large-cap",
+      "repo rate", "inflation", "cpi", "fii", "fpi", "dii", "rupee", "bank",
+      "earnings", "dividend", "tax", "market", "equity", "nav", "gdp"
+    ],
+    "india_world_news": [
+      "india", "economy", "trade", "tariff", "policy", "budget", "tax",
+      "inflation", "oil", "energy", "china", "us", "bank", "gdp", "reform",
+      "court", "parliament", "election", "rail", "power", "sanction", "climate"
+    ],
+    "global_macro": [
+      "fed", "fomc", "inflation", "rate", "treasury", "bond", "yield", "oil",
+      "crude", "brent", "tariff", "trade", "gdp", "recession", "dollar", "bank",
+      "market", "stocks", "ecb", "central bank"
+    ],
+    "tech_auto_innovation": [
+      "ai", "chip", "semiconductor", "nvidia", "apple", "google", "openai",
+      "anthropic", "ev", "electric", "battery", "hybrid", "auto", "car",
+      "motor", "fintech", "upi", "cloud", "data center", "quantum", "software",
+      "telecom", "5g", "space", "solar", "energy", "tariff", "robot"
+    ]
+  },
+  "feeds": [
+    {
+      "id": "rbi_press",
+      "name": "RBI Press Releases",
+      "category": "official_regulatory",
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml"
+    },
+    {
+      "id": "sebi_rss",
+      "name": "SEBI Releases",
+      "category": "official_regulatory",
+      "url": "https://www.sebi.gov.in/sebirss.xml"
+    },
+    {
+      "id": "et_markets",
+      "name": "Economic Times Markets",
+      "category": "indian_business_mf",
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"
+    },
+    {
+      "id": "et_mf",
+      "name": "Economic Times Mutual Funds",
+      "category": "indian_business_mf",
+      "url": "https://economictimes.indiatimes.com/mf/rssfeeds/14663188.cms"
+    },
+    {
+      "id": "livemint_mf",
+      "name": "LiveMint Money",
+      "category": "indian_business_mf",
+      "url": "https://www.livemint.com/rss/money"
+    },
+    {
+      "id": "livemint_news",
+      "name": "LiveMint News",
+      "category": "indian_business_mf",
+      "url": "https://www.livemint.com/rss/news"
+    },
+    {
+      "id": "bs_markets",
+      "name": "Business Standard Markets",
+      "category": "indian_business_mf",
+      "url": "https://www.business-standard.com/rss/markets-106.rss"
+    },
+    {
+      "id": "bl_markets",
+      "name": "Hindu BusinessLine Markets",
+      "category": "indian_business_mf",
+      "url": "https://www.thehindubusinessline.com/markets/?service=rss"
+    },
+    {
+      "id": "mc_mf",
+      "name": "Moneycontrol Mutual Funds",
+      "category": "indian_business_mf",
+      "url": "https://www.moneycontrol.com/rss/mfnews.xml"
+    },
+    {
+      "id": "the_hindu_biz",
+      "name": "The Hindu Business",
+      "category": "indian_business_mf",
+      "url": "https://www.thehindu.com/business/feeder/default.rss"
+    },
+    {
+      "id": "the_hindu_national",
+      "name": "The Hindu National",
+      "category": "india_world_news",
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss"
+    },
+    {
+      "id": "the_wire",
+      "name": "The Wire",
+      "category": "india_world_news",
+      "url": "https://feeds.thewire.in/home.xml"
+    },
+    {
+      "id": "bbc_world",
+      "name": "BBC World",
+      "category": "india_world_news",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+    },
+    {
+      "id": "aljazeera",
+      "name": "Al Jazeera",
+      "category": "india_world_news",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml"
+    },
+    {
+      "id": "fed_press",
+      "name": "US Federal Reserve Press",
+      "category": "global_macro",
+      "url": "https://www.federalreserve.gov/feeds/press_monetary.xml"
+    },
+    {
+      "id": "cnbc_markets",
+      "name": "CNBC Global Markets",
+      "category": "global_macro",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"
+    },
+    {
+      "id": "bbc_business",
+      "name": "BBC Business",
+      "category": "global_macro",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "category": "tech_auto_innovation",
+      "url": "https://techcrunch.com/feed/"
+    },
+    {
+      "id": "the_verge",
+      "name": "The Verge",
+      "category": "tech_auto_innovation",
+      "url": "https://www.theverge.com/rss/index.xml"
+    },
+    {
+      "id": "mit_tech_review",
+      "name": "MIT Technology Review",
+      "category": "tech_auto_innovation",
+      "url": "https://www.technologyreview.com/feed/"
+    },
+    {
+      "id": "ars_technica",
+      "name": "Ars Technica",
+      "category": "tech_auto_innovation",
+      "url": "https://feeds.arstechnica.com/arstechnica/index"
+    },
+    {
+      "id": "motor1",
+      "name": "Motor1",
+      "category": "tech_auto_innovation",
+      "url": "https://www.motor1.com/rss/news/all/"
+    },
+    {
+      "id": "livemint_tech",
+      "name": "LiveMint Tech",
+      "category": "tech_auto_innovation",
+      "url": "https://www.livemint.com/rss/technology"
+    }
+  ]
+}

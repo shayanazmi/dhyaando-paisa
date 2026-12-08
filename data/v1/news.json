@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "generated_at_utc": "2026-12-08T05:20:17Z",
+  "category_counts": {
+    "official_regulatory": 2,
+    "indian_business_mf": 6,
+    "india_world_news": 5,
+    "global_macro": 3,
+    "tech_auto_innovation": 5
+  },
+  "items": [
+    {
+      "id": "news_9ef02ce2015b",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
+      "summary": "Tenor 14-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 1,32,690 Amount allotted (in ₹ crore) 1,00,016 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
+      "published_utc": "2026-12-08T10:30:00Z"
+    },
+    {
+      "id": "news_7be45e51aab6",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 07, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 8,04,312.44 5.99 1.00-6.50 I. Call Money 17,113.25 6.06 4.30-6.20 II. Triparty Repo 5,83,471.90 5.97 5.00-…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
+      "published_utc": "2026-12-08T09:00:00Z"
+    },
+    {
+      "id": "news_e4ce2a2a661e",
+      "category": "tech_auto_innovation",
+      "source": "The Verge",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel i…",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "published_utc": "2026-12-08T05:20:17Z"
+    },
+    {
+      "id": "news_198e4ca94a97",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
+      "summary": "The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.",
+      "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
+      "published_utc": "2026-12-08T05:09:22Z"
+    },
+    {
+      "id": "news_439547f812b4",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for Delimitation Bill",
+      "summary": "In his letter to Mr. Birla dated December 4, the Anandpur Sahib MP has sought protection of the parliamentary independence, privileges and personal liberty of an elected member of Parliament",
+      "url": "https://www.thehindu.com/news/national/suspended-aap-mp-kang-seeks-lok-sabha-speakers-intervention-citing-threats-after-voting-for-delimitation-bill/article71790036.ece",
+      "published_utc": "2026-12-08T05:09:20Z"
+    },
+    {
+      "id": "news_21451a340b28",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Home loan foreclosure charges explained: When banks can levy fees and what borrowers should check before closing a loan",
+      "summary": "Home loan foreclosure charges depend on the interest rate, loan terms and RBI regulations. Understand when banks can levy prepayment fees, the rules for floating and fixed-rate loans, and the essential documents borrowers must collect befo…",
+      "url": "https://www.livemint.com/money/personal-finance/home-loan-foreclosure-charges-explained-when-banks-can-levy-fees-and-what-borrowers-should-check-before-closing-a-loan-11796705245122.html",
+      "published_utc": "2026-12-08T05:04:00Z"
+    },
+    {
+      "id": "news_6d2e1579f336",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Matangi Rubber makes muted debut on bourses, lists at IPO price of ₹172 on NSE",
+      "summary": "The company’s ₹125.16-crore initial public offering (IPO) receives an overwhelming response from investors",
+      "url": "https://www.thehindubusinessline.com/markets/matangi-rubber-makes-muted-debut-on-bourses-lists-at-ipo-price-of-172-on-nse/article71790012.ece",
+      "published_utc": "2026-12-08T04:59:33Z"
+    },
+    {
+      "id": "news_253046b8522b",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform",
+      "summary": "Our SOTP-based target price declined by around 3 per cent to Rs 1,800, Kunal Vora, Head of India Equity Research at BNP Paribas said in a December 7 note.",
+      "url": "https://www.business-standard.com/markets/news/bnp-paribas-india-cuts-ril-stock-target-price-to-rs-1-800-maintains-outperform-126120800246_1.html",
+      "published_utc": "2026-12-08T04:46:48Z"
+    },
+    {
+      "id": "news_5284b30ef059",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list",
+      "summary": "FII holdings stood at Rs 71.34 lakh crore, marking a 3.75% decline from the previous quarter.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-ixigo-and-8-other-stocks-saw-sharpest-decline-in-fii-holdings-in-q2-check-full-list/slideshow/136548303.cms",
+      "published_utc": "2026-12-08T04:44:21Z"
+    },
+    {
+      "id": "news_3e4cfa5b335b",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "published_utc": "2026-12-08T04:32:37Z"
+    },
+    {
+      "id": "news_73737d742d40",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "The Corruption of the US Presidency",
+      "summary": "The real damage of the Trump presidency goes well beyond individual scandals and the enrichment of his family and associates.",
+      "url": "https://thewire.in/world/the-corruption-of-the-us-presidency-donald-trump",
+      "published_utc": "2026-12-08T04:28:17Z"
+    },
+    {
+      "id": "news_2d006b015f61",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "published_utc": "2026-12-08T04:08:35Z"
+    },
+    {
+      "id": "news_741a3fc56761",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published_utc": "2026-12-07T23:21:34Z"
+    },
+    {
+      "id": "news_4fb8ba88af2a",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'",
+      "summary": "The Italian automaker unveils its future strategy on December 10, and a mysterious new sports car could offer the first glimpse of what's coming.",
+      "url": "https://www.motor1.com/news/818011/maserati-concept-teaser/",
+      "published_utc": "2026-12-07T21:00:00Z"
+    },
+    {
+      "id": "news_21e7615a978b",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "published_utc": "2026-12-07T18:28:21Z"
+    },
+    {
+      "id": "news_e7bbae308db8",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "published_utc": "2026-12-07T17:52:54Z"
+    },
+    {
+      "id": "news_1b8b3100d9b5",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Unbound raises $200 million to lead Series B and C bets in fintech, enterprise AI in India and US",
+      "summary": "Global growth equity firm Unbound has closed its third fund at $200 million, backed by sovereign wealth funds, institutions and family offices, to invest in growth-stage AI and fintech companies in India and the US.&nbsp;",
+      "url": "https://www.livemint.com/news/unbound-raises-200-million-to-lead-series-b-and-c-bets-in-fintech-enterprise-ai-in-india-and-us-11796653456418.html",
+      "published_utc": "2026-12-07T17:15:47Z"
+    },
+    {
+      "id": "news_833d50e5cb88",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-07T13:10:26Z"
+    },
+    {
+      "id": "news_8800860ffc86",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-07T11:56:44Z"
+    },
+    {
+      "id": "news_bae9ea290919",
+      "category": "global_macro",
+      "source": "US Federal Reserve Press",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "published_utc": "2026-11-24T19:00:00Z"
+    },
+    {
+      "id": "news_27d6e721c2ed",
+      "category": "indian_business_mf",
+      "source": "Moneycontrol Mutual Funds",
+      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
+      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
+      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
+      "published_utc": "2024-01-09T02:47:39Z"
+    }
+  ]
+}

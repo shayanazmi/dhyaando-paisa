@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HistorySeriesV1",
+  "type": "object",
+  "required": ["schema_version", "generated_at_utc", "window_years", "dates", "portfolio_indexed", "nifty50_tri_indexed", "india_vix", "drawdown_pct", "event_pins"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "generated_at_utc": { "type": "string" },
+    "window_years": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "dates": { "type": "array", "items": { "type": "string" } },
+    "portfolio_indexed": { "type": "array", "items": { "type": ["number", "null"] } },
+    "nifty50_tri_indexed": { "type": "array", "items": { "type": ["number", "null"] } },
+    "india_vix": { "type": "array", "items": { "type": ["number", "null"] } },
+    "drawdown_pct": { "type": "array", "items": { "type": ["number", "null"] } },
+    "fund_series_indexed": { "type": "object" },
+    "event_pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "label", "explanation_id"],
+        "properties": {
+          "date": { "type": "string" },
+          "label": { "type": "string" },
+          "explanation_id": { "type": "string" },
+          "kind": { "type": "string" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HealthV1",
+  "type": "object",
+  "required": ["schema_version", "generated_at_utc", "overall_status", "providers", "qual_meta_freshness", "bundle_metrics"],
+  "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
+    "generated_at_utc": { "type": "string" },
+    "overall_status": { "type": "string", "enum": ["healthy", "degraded"] },
+    "providers": { "type": "object" },
+    "qual_meta_freshness": {
+      "type": "object",
+      "required": ["metadata_updated_at", "age_days", "stale_threshold_days", "is_stale"],
+      "properties": {
+        "metadata_updated_at": { "type": "string" },
+        "age_days": { "type": "integer", "minimum": 0 },
+        "stale_threshold_days": { "type": "integer", "minimum": 1 },
+        "is_stale": { "type": "boolean" }
+      }
+    },
+    "bundle_metrics": { "type": "object" }
+  }
+}

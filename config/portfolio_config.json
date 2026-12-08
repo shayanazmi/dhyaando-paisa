@@ -1,0 +1,109 @@
+{
+  "currency": "₹",
+  "snapshot_date": "2026-12-08",
+  "target_horizon_years": "2-3",
+  "goal": {
+    "target_corpus_inr": 136000,
+    "horizon_months": 36,
+    "monthly_sip_target": 2000,
+    "smallcap_esg_cap_pct": 30.0,
+    "hdfc_aum_alert_cr": 100000,
+    "financials_overlap_pct": 30.49,
+    "risk_free_rate_ann": 0.067
+  },
+  "alerts": {
+    "daily_drop_watch_pct": -1.5,
+    "drawdown_watch_pct": -10.0,
+    "drawdown_review_pct": -20.0,
+    "lag_1y_vs_nifty_review_pct": -8.0,
+    "qual_meta_stale_days": 100
+  },
+  "benchmarks": [
+    {
+      "scheme_code": "120716",
+      "short_name": "Nifty 50 TRI Proxy",
+      "full_name": "UTI Nifty 50 Index Fund Direct Growth [TRI Proxy]",
+      "role": "broad_benchmark"
+    },
+    {
+      "scheme_code": "147666",
+      "short_name": "Nifty 100 TRI Proxy",
+      "full_name": "Axis Nifty 100 Index Fund Direct Growth [TRI Proxy]",
+      "role": "large_cap_benchmark"
+    },
+    {
+      "scheme_code": "147622",
+      "short_name": "Midcap 150 TRI Proxy",
+      "full_name": "Motilal Oswal Nifty Midcap 150 Index Fund Direct Growth [TRI Proxy]",
+      "role": "mid_cap_benchmark"
+    },
+    {
+      "scheme_code": "147623",
+      "short_name": "Smallcap 250 TRI Proxy",
+      "full_name": "Motilal Oswal Nifty Smallcap 250 Index Fund Direct Growth [TRI Proxy]",
+      "role": "small_cap_benchmark"
+    }
+  ],
+  "funds": [
+    {
+      "scheme_code": "120586",
+      "short_name": "ICICI Large Cap",
+      "full_name": "ICICI Prudential Large Cap Fund Direct Growth",
+      "category": "Large Cap",
+      "monthly_sip_inr": 1000,
+      "active": true,
+      "status": "active",
+      "sip_day": 5,
+      "target_corpus_pct": 50.0,
+      "tri_proxy": "147666"
+    },
+    {
+      "scheme_code": "118989",
+      "short_name": "HDFC Mid Cap",
+      "full_name": "HDFC Mid Cap Fund Direct Growth",
+      "category": "Mid Cap",
+      "monthly_sip_inr": 400,
+      "active": true,
+      "status": "active",
+      "sip_day": 5,
+      "target_corpus_pct": 20.0,
+      "tri_proxy": "147622"
+    },
+    {
+      "scheme_code": "147946",
+      "short_name": "Bandhan Small Cap",
+      "full_name": "Bandhan Small Cap Fund Direct Growth",
+      "category": "Small Cap",
+      "monthly_sip_inr": 300,
+      "active": true,
+      "status": "active",
+      "sip_day": 5,
+      "target_corpus_pct": 15.0,
+      "tri_proxy": "147623"
+    },
+    {
+      "scheme_code": "148516",
+      "short_name": "ICICI ESG",
+      "full_name": "ICICI Prudential ESG Exclusionary Strategy Fund Direct Growth",
+      "category": "Thematic ESG",
+      "monthly_sip_inr": 300,
+      "active": true,
+      "status": "active",
+      "sip_day": 5,
+      "target_corpus_pct": 15.0,
+      "tri_proxy": "147666"
+    },
+    {
+      "scheme_code": "145206",
+      "short_name": "Tata Small Cap",
+      "full_name": "Tata Small Cap Fund Direct Growth",
+      "category": "Small Cap",
+      "monthly_sip_inr": 0,
+      "active": false,
+      "status": "frozen",
+      "sip_day": 5,
+      "target_corpus_pct": 0.0,
+      "tri_proxy": "147623"
+    }
+  ]
+}
