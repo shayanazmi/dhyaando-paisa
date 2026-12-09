@@ -12,9 +12,9 @@ Calm Signal is a zero-server, public-safe mutual fund SIP monitoring dashboard b
 
 ## Local Setup & Commands
 ```bash
-python3 -m venv .venv
+uv venv --python 3.13 .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+uv pip install -r requirements.txt
 
 # Run tests and linter
 ruff check src tests

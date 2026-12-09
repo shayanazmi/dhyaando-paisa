@@ -26,6 +26,12 @@ def get_nav_on_or_after(series: pd.Series, target_date: str) -> tuple[str, float
 
 def _recompute_holding_totals(holding: dict[str, Any]) -> None:
     lots = sorted(holding.get("lots", []), key=lambda x: (x["date"], x["tx_id"]))
+    seen_tx: set[str] = set()
+    for lot in lots:
+        tid = lot["tx_id"]
+        if tid in seen_tx:
+            raise ValueError(f"Duplicate tx_id {tid!r} detected in holding {holding.get('scheme_code')}")
+        seen_tx.add(tid)
     holding["lots"] = lots
     holding["installments"] = len(lots)
     holding["total_units"] = round(sum(float(lot["units"]) for lot in lots), 4)

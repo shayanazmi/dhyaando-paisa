@@ -11,3 +11,17 @@
 - **AMFI `api.mfapi.in` timeout:** Automatically falls back to cached CSVs and header-aware parsing of official `NAVAll.txt`. If held NAVs are unavailable cleanly, prior valid `daily_pulse.json` and `weekly_deepdive.json` stay untouched while `health.json` records `degraded`/`failed`.
 - **Yahoo Finance HTTP 429:** Degrades cleanly to last cached `^NSEI` and `^INDIAVIX` close without blocking AMFI portfolio calculations.
 - **Qualitative Metadata Drift (>100 days):** Update `config/qual_meta.json` (`aum_cr`, `ter_pct`, `tenure_yrs`, `portfolio_overlap_notes`, and `metadata_updated_at`) quarterly. When `age_days > 100`, the dashboard Data Health pill turns amber automatically.
+
+## 3. Local CI-Matched Verification & Optional Gmail Sync
+- **Python 3.13 CI Parity (via `uv`):**
+  ```bash
+  uv venv --python 3.13 .venv
+  uv pip install --python .venv/bin/python -r requirements.txt
+  .venv/bin/ruff check src tests
+  .venv/bin/pytest -v
+  ```
+- **Optional One-Click Local Gmail Sync (from parent `daily_monitor/`):**
+  ```bash
+  python3 ../daily_monitor/sync_dhyaando_ledger.py
+  ```
+  *(Reads Groww/RTA/CDSL allotment emails locally, strips all PII, upgrades `auto_sip_est` lots, and writes collision-free `tx_id`s to `config/ledger_seed.json`.)*

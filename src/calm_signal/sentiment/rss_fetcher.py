@@ -98,6 +98,13 @@ def fetch_balanced_news(
     cat_kw_cfg: dict[str, list[str]] = feeds_cfg.get("category_keywords", {})
     feeds = feeds_cfg.get("feeds", [])
 
+    configured_feed_cats = list(dict.fromkeys(
+        str(f.get("category", "indian_business_mf"))
+        for f in feeds
+        if int(caps.get(str(f.get("category", "indian_business_mf")), 4)) > 0
+    ))
+    expected_categories = configured_feed_cats or [c for c, cap in caps.items() if int(cap) > 0]
+
     per_cat_queues: dict[str, list[list[dict[str, Any]]]] = {cat: [] for cat in caps}
     failed_feeds: list[str] = []
     seen_titles: set[str] = set()
@@ -105,7 +112,9 @@ def fetch_balanced_news(
     for feed_spec in feeds:
         cat = str(feed_spec.get("category", "indian_business_mf"))
         url = str(feed_spec.get("url", ""))
+        feed_id = str(feed_spec.get("id") or url)
         if not is_valid_https_url(url):
+            failed_feeds.append(feed_id)
             continue
 
         try:
@@ -120,8 +129,13 @@ def fetch_balanced_news(
             resp.raise_for_status()
             parsed = feedparser.parse(resp.content)
         except Exception as exc:
-            logger.warning("RSS fetch failed for %s: %s", feed_spec.get("id"), exc)
-            failed_feeds.append(str(feed_spec.get("id")))
+            logger.warning("RSS fetch failed for %s: %s", feed_id, exc)
+            failed_feeds.append(feed_id)
+            continue
+
+        if not getattr(parsed, "entries", None):
+            logger.warning("RSS feed %s returned no entries", feed_id)
+            failed_feeds.append(feed_id)
             continue
 
         kw_list = cat_kw_cfg.get(cat, default_kws)
@@ -161,16 +175,58 @@ def fetch_balanced_news(
             per_cat_queues.setdefault(cat, []).append(feed_items)
 
     collected: list[dict[str, Any]] = []
+    pre_slice_counts: dict[str, int] = {c: 0 for c in expected_categories}
     for cat, queues in per_cat_queues.items():
         cap = int(caps.get(cat, 4))
-        collected.extend(_round_robin_pick(queues, cap))
+        picked = _round_robin_pick(queues, cap)
+        collected.extend(picked)
+        if picked:
+            pre_slice_counts[cat] = pre_slice_counts.get(cat, 0) + len(picked)
 
     collected.sort(key=lambda x: x["published_utc"], reverse=True)
-    collected = collected[:max_total]
+    if max_total <= 0:
+        collected = []
+    elif len(collected) > max_total:
+        non_empty_cats = [c for c in expected_categories if pre_slice_counts.get(c, 0) > 0]
+        if max_total >= len(non_empty_cats) > 0:
+            seeded: list[dict[str, Any]] = []
+            seeded_ids: set[str] = set()
+            for c in non_empty_cats:
+                for item in collected:
+                    if item["category"] == c and item["id"] not in seeded_ids:
+                        seeded.append(item)
+                        seeded_ids.add(item["id"])
+                        break
+            rest = [item for item in collected if item["id"] not in seeded_ids]
+            collected = seeded + rest[: max_total - len(seeded)]
+            collected.sort(key=lambda x: x["published_utc"], reverse=True)
+        else:
+            collected = collected[:max_total]
 
     final_counts = {cat: 0 for cat in caps}
     for item in collected:
         final_counts[item["category"]] = final_counts.get(item["category"], 0) + 1
+
+    categories_missing = [c for c in expected_categories if final_counts.get(c, 0) == 0]
+    target_min = min(max_total, sum(int(caps.get(c, 4)) for c in expected_categories)) if max_total > 0 else 0
+    failed_set = set(failed_feeds)
+    categories_with_failures = {
+        str(f.get("category", "indian_business_mf"))
+        for f in feeds
+        if str(f.get("id") or f.get("url")) in failed_set
+    }
+    under_cap_after_failure = any(
+        pre_slice_counts.get(c, 0) < int(caps.get(c, 4))
+        for c in categories_with_failures
+        if c in expected_categories
+    )
+
+    if not collected or max_total <= 0:
+        rss_health_status = "failed"
+    elif categories_missing or len(collected) < target_min or under_cap_after_failure:
+        rss_health_status = "degraded"
+    else:
+        rss_health_status = "healthy"
 
     payload = {
         "schema_version": "1.0",
@@ -180,9 +236,12 @@ def fetch_balanced_news(
     }
     status = {
         "provider": "rss",
-        "status": "healthy" if (not failed_feeds or len(collected) >= max_total) else ("degraded" if collected else "failed"),
+        "status": rss_health_status,
         "feeds_total": len(feeds),
         "feeds_failed": failed_feeds,
         "items_kept": len(collected),
+        "categories_expected": expected_categories,
+        "categories_missing": categories_missing,
+        "category_counts": final_counts,
     }
     return payload, status

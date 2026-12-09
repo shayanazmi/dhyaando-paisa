@@ -125,3 +125,34 @@ def test_zero_pii_and_zero_secrets_in_repo() -> None:
                 txt = path.read_text(encoding="utf-8", errors="ignore")
                 for needle in forbidden:
                     assert needle not in txt, f"Forbidden PII/secret token {needle!r} found in {path}"
+
+
+def test_ledger_seed_schema_and_unique_tx_ids() -> None:
+    """config/ledger_seed.json must validate against ledger_seed.schema.json with unique tx_ids and zero PII."""
+    from calm_signal.validators.json_io import validate_against_schema
+
+    seed = json.loads((CONFIG_DIR / "ledger_seed.json").read_text(encoding="utf-8"))
+    validate_against_schema(seed, "ledger_seed.schema.json")
+    for code, holding in seed["holdings"].items():
+        tx_ids = [lot["tx_id"] for lot in holding["lots"]]
+        assert len(tx_ids) == len(set(tx_ids)), f"Duplicate tx_id in {code}"
+        assert holding["installments"] == len(holding["lots"])
+
+
+def test_committed_v1_snapshots_validate_against_schemas() -> None:
+    """All committed data/v1/*.json artifacts must pass strict Draft 2020-12 schema validation."""
+    from calm_signal.settings import DATA_V1_DIR
+    from calm_signal.validators.json_io import validate_against_schema
+
+    mapping = {
+        "daily_pulse.json": "daily_pulse.schema.json",
+        "weekly_deepdive.json": "weekly_deepdive.schema.json",
+        "news.json": "news.schema.json",
+        "explanations.json": "explanations.schema.json",
+        "health.json": "health.schema.json",
+        "history_series.json": "history_series.schema.json",
+    }
+    for fname, schema_name in mapping.items():
+        fp = DATA_V1_DIR / fname
+        if fp.exists():
+            validate_against_schema(json.loads(fp.read_text(encoding="utf-8")), schema_name)

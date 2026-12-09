@@ -7,7 +7,32 @@
     "schema_version": { "type": "string", "const": "1.0" },
     "generated_at_utc": { "type": "string" },
     "overall_status": { "type": "string", "enum": ["healthy", "degraded"] },
-    "providers": { "type": "object" },
+    "providers": {
+      "type": "object",
+      "required": ["amfi", "yfinance", "rss", "nvidia_nim"],
+      "properties": {
+        "amfi": { "type": "object", "required": ["status"] },
+        "yfinance": { "type": "object", "required": ["status"] },
+        "nvidia_nim": { "type": "object", "required": ["status"] },
+        "rss": {
+          "type": "object",
+          "required": ["status"],
+          "properties": {
+            "provider": { "type": "string", "const": "rss" },
+            "status": { "type": "string", "enum": ["healthy", "degraded", "failed"] },
+            "feeds_total": { "type": "integer", "minimum": 0 },
+            "feeds_failed": { "type": "array", "items": { "type": "string" } },
+            "items_kept": { "type": "integer", "minimum": 0 },
+            "categories_expected": { "type": "array", "items": { "type": "string" } },
+            "categories_missing": { "type": "array", "items": { "type": "string" } },
+            "category_counts": {
+              "type": "object",
+              "additionalProperties": { "type": "integer", "minimum": 0 }
+            }
+          }
+        }
+      }
+    },
     "qual_meta_freshness": {
       "type": "object",
       "required": ["metadata_updated_at", "age_days", "stale_threshold_days", "is_stale"],

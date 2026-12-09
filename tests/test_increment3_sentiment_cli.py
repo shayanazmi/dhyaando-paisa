@@ -188,3 +188,129 @@ def test_outage_preserves_prior_daily_pulse(tmp_path: Path) -> None:
     assert health["providers"]["amfi"]["status"] == "failed"
     preserved = json.loads((out_dir / "daily_pulse.json").read_text())
     assert preserved["common_amfi_date"] == "2026-12-06"
+
+
+def test_rss_health_gate_category_outage_vs_redundant_feed(tmp_path: Path) -> None:
+    """Simultaneous category failure or HTTP-200 empty category must degrade health; redundant feed failure with full quota stays healthy."""
+    import requests as req_lib
+
+    from calm_signal.analytics.daily import build_health_snapshot
+
+    reg_xml = b"""<rss version="2.0"><channel>
+      <item><title>RBI Liquidity Note</title><link>https://www.rbi.org.in/1</link><description>Repo unchanged.</description></item>
+    </channel></rss>"""
+    biz_xml_1 = b"""<rss version="2.0"><channel>
+      <item><title>Nifty equity inflows rise</title><link>https://a.example.com/1</link><description>Mutual fund SIP steady.</description></item>
+      <item><title>SEBI mutual fund circular</title><link>https://a.example.com/2</link><description>SIP rules updated.</description></item>
+    </channel></rss>"""
+    biz_xml_2 = b"""<rss version="2.0"><channel>
+      <item><title>Sensex earnings rally</title><link>https://b.example.com/1</link><description>Equity market gains.</description></item>
+    </channel></rss>"""
+    empty_xml = b"""<rss version="2.0"><channel></channel></rss>"""
+    filtered_xml = b"""<rss version="2.0"><channel>
+      <item><title>10 Multibagger Rocket Stocks to Buy Now!</title><link>https://x.example.com/1</link><description>Hype.</description></item>
+      <item><title>Insecure regulatory link</title><link>http://www.rbi.org.in/1</link><description>Non-HTTPS.</description></item>
+    </channel></rss>"""
+
+    class _ModeSession:
+        def __init__(self, responses: dict[str, bytes | Exception]) -> None:
+            self._responses = responses
+
+        def get(self, url: str, *args, **kwargs):
+            val = self._responses[url]
+            if isinstance(val, Exception):
+                raise val
+            return _FakeResponse(val)
+
+    feeds_cfg = {
+        "max_items_total": 3,
+        "max_per_feed": 2,
+        "category_caps": {"official_regulatory": 1, "indian_business_mf": 2},
+        "relevance_keywords": ["nifty", "mutual fund", "sensex", "equity"],
+        "feeds": [
+            {"id": "rbi_press", "name": "RBI", "category": "official_regulatory", "url": "https://rbi.example.com/rss"},
+            {"id": "sebi_rss", "name": "SEBI", "category": "official_regulatory", "url": "https://sebi.example.com/rss"},
+            {"id": "et_markets", "name": "ET", "category": "indian_business_mf", "url": "https://a.example.com/rss"},
+            {"id": "bs_markets", "name": "BS", "category": "indian_business_mf", "url": "https://b.example.com/rss"},
+            {"id": "mc_mf", "name": "MC", "category": "indian_business_mf", "url": "https://c.example.com/rss"},
+        ],
+    }
+
+    cfg_overcap = {**feeds_cfg, "max_items_total": 2, "category_caps": {"official_regulatory": 1, "indian_business_mf": 2}}
+    _, status_1 = fetch_balanced_news(
+        cfg_overcap,
+        session=_ModeSession({
+            "https://rbi.example.com/rss": req_lib.ConnectTimeout("timeout"),
+            "https://sebi.example.com/rss": req_lib.HTTPError("403"),
+            "https://a.example.com/rss": biz_xml_1,
+            "https://b.example.com/rss": biz_xml_2,
+            "https://c.example.com/rss": empty_xml,
+        }),
+    )
+    assert status_1["items_kept"] == 2
+    assert status_1["categories_missing"] == ["official_regulatory"]
+    assert status_1["status"] == "degraded"
+
+    _, status_2a = fetch_balanced_news(
+        cfg_overcap,
+        session=_ModeSession({
+            "https://rbi.example.com/rss": empty_xml,
+            "https://sebi.example.com/rss": empty_xml,
+            "https://a.example.com/rss": biz_xml_1,
+            "https://b.example.com/rss": biz_xml_2,
+            "https://c.example.com/rss": empty_xml,
+        }),
+    )
+    assert set(status_2a["feeds_failed"]) == {"rbi_press", "sebi_rss", "mc_mf"}
+    assert status_2a["categories_missing"] == ["official_regulatory"]
+    assert status_2a["status"] == "degraded"
+
+    _, status_2b = fetch_balanced_news(
+        cfg_overcap,
+        session=_ModeSession({
+            "https://rbi.example.com/rss": filtered_xml,
+            "https://sebi.example.com/rss": filtered_xml,
+            "https://a.example.com/rss": biz_xml_1,
+            "https://b.example.com/rss": biz_xml_2,
+            "https://c.example.com/rss": filtered_xml,
+        }),
+    )
+    assert status_2b["feeds_failed"] == []
+    assert status_2b["categories_missing"] == ["official_regulatory"]
+    assert status_2b["status"] == "degraded"
+
+    _, status_3 = fetch_balanced_news(
+        feeds_cfg,
+        session=_ModeSession({
+            "https://rbi.example.com/rss": reg_xml,
+            "https://sebi.example.com/rss": reg_xml,
+            "https://a.example.com/rss": biz_xml_1,
+            "https://b.example.com/rss": biz_xml_2,
+            "https://c.example.com/rss": req_lib.HTTPError("403"),
+        }),
+    )
+    assert status_3["feeds_failed"] == ["mc_mf"]
+    assert status_3["categories_missing"] == []
+    assert status_3["items_kept"] == 3
+    assert status_3["status"] == "healthy"
+
+    payload_neg, status_neg = fetch_balanced_news(
+        {**feeds_cfg, "max_items_total": -1},
+        session=_ModeSession({
+            "https://rbi.example.com/rss": reg_xml,
+            "https://sebi.example.com/rss": reg_xml,
+            "https://a.example.com/rss": biz_xml_1,
+            "https://b.example.com/rss": biz_xml_2,
+            "https://c.example.com/rss": biz_xml_2,
+        }),
+    )
+    assert payload_neg["items"] == []
+    assert status_neg["items_kept"] == 0
+    assert status_neg["status"] == "failed"
+
+    health = build_health_snapshot(
+        {"status": "healthy"}, {"status": "healthy"}, status_1, {"status": "skipped"},
+        {"metadata_updated_at": "2026-12-08"}, {"alerts": {"qual_meta_stale_days": 100}}, {},
+    )
+    assert health["overall_status"] == "degraded"
+    atomic_write_json(health, tmp_path / "health.json", "health.schema.json")
