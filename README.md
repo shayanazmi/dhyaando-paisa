@@ -1,8 +1,8 @@
-# Calm Signal
+# DhyaanDo Paisa
 
 **Educational & Engineering Project — Not SEBI-Registered Investment Advice.**
 
-Calm Signal is a zero-server, public-safe mutual fund SIP monitoring dashboard built strictly for GitHub Free (**GitHub Actions** + **GitHub Pages**). It computes daily AMFI EOD valuations, weekly econometric risk metrics (Jensen's Alpha with Newey–West HAC, Probabilistic Sharpe Ratio, Ulcer Index, 95% CVaR, Diversification Ratio, RBSA style drift, CUSUM regime checks, and 6-month Moving Block Bootstrap goal cones), balanced sanitized RSS news, and click-to-explain **Advisor Lens** essays without exposing any browser API keys or personal PII.
+DhyaanDo Paisa is a zero-server, public-safe mutual fund SIP monitoring dashboard built strictly for GitHub Free (**GitHub Actions** + **GitHub Pages**). It computes daily AMFI EOD valuations, weekly econometric risk metrics (Jensen's Alpha with Newey–West HAC, Probabilistic Sharpe Ratio, Ulcer Index, 95% CVaR, Diversification Ratio, RBSA style drift, CUSUM regime checks, and 6-month Moving Block Bootstrap goal cones), balanced sanitized RSS news, and click-to-explain **Advisor Lens** essays without exposing any browser API keys or personal PII.
 
 ## Architecture Overview
 - **Zero Server / Zero Runtime Keys:** All AMFI, Yahoo Finance, RSS, and optional `NVIDIA_API_KEY` (`nvidia/nemotron-3.5-lightning-30b-a3b` via NVIDIA NIM) synthesis execute inside scheduled GitHub Actions workflows.

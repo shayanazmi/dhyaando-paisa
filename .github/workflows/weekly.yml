@@ -38,7 +38,7 @@ jobs:
 
       - name: Commit updated JSON snapshots
         run: |
-          git config user.name "calm-signal-bot"
+          git config user.name "dhyaando-paisa-bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/v1/*.json
           if git diff --cached --quiet; then
