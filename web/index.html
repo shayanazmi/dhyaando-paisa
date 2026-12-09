@@ -7,17 +7,20 @@
   <title>DhyaanDo Paisa — Mutual Fund SIP Intelligence</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body data-mode="simple">
   <div class="disclaimer-bar" role="banner">
-    <span><strong>Educational &amp; Engineering Project</strong> — Not SEBI-Registered Investment Advice. Quantitative &amp; existing-portfolio research only.</span>
+    <span><strong>Educational &amp; Engineering Project</strong> — Not SEBI-Registered Investment Advice. Tracks existing holdings and broad benchmarks only.</span>
     <span id="meta-freshness-banner" class="freshness-inline">Checking data freshness…</span>
   </div>
 
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <h1>DhyaanDo Paisa</h1>
-        <p class="subtitle">Disciplined SIP Tracking &amp; Grounded Context · <span id="amfi-date-pill">AMFI Date: —</span></p>
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>DhyaanDo Paisa</h1>
+          <p class="subtitle">Disciplined SIP Tracking &amp; Grounded Context · <span id="amfi-date-pill">AMFI Date: —</span></p>
+        </div>
       </div>
 
       <div class="controls-bar">
@@ -27,8 +30,8 @@
         </nav>
 
         <nav class="segmented" aria-label="Reading mode">
-          <button type="button" class="seg-btn active" data-mode="simple">Simple Mode</button>
-          <button type="button" class="seg-btn" data-mode="quant">Quant Mode</button>
+          <button type="button" class="seg-btn active" data-mode="simple">Simple</button>
+          <button type="button" class="seg-btn" data-mode="quant">Quant</button>
         </nav>
 
         <button type="button" id="health-toggle-btn" class="health-pill" aria-expanded="false">
@@ -43,17 +46,94 @@
     <main class="main-col">
       <!-- DAILY PULSE VIEW -->
       <section id="view-daily" class="view-section active" aria-label="Daily Pulse">
-        <div id="kpi-strip" class="kpi-grid"></div>
+        <!-- EDITORIAL HERO + VIX MOOD -->
+        <section id="hero-summary" class="card hero-card" aria-label="Portfolio summary">
+          <div id="hero-load-error" class="muted" hidden></div>
+          <div class="hero-left">
+            <div id="hero-eyebrow" class="eyebrow">Loading latest AMFI valuation…</div>
+            <h2 id="hero-headline" class="hero-title">Checking today’s calm signal…</h2>
+            <p id="hero-sub" class="hero-sub">Loading your holdings and scheduled SIP context.</p>
+          </div>
+          <div class="hero-right">
+            <div id="hero-tiles" class="hero-tiles"></div>
+            <div id="vix-mood-wrap" class="vix-mood-wrap"></div>
+          </div>
+        </section>
+
         <div id="signals-strip" class="signals-list"></div>
 
+        <!-- YOUR DAY IN SIX SMALL GRAPHS -->
+        <section aria-label="Your day in six small graphs">
+          <div class="section-intro">
+            <h2>Your day in six small graphs</h2>
+            <p class="muted">Each card answers one question. Click any bar, slice, or card to inspect the exact reason in Advisor Lens.</p>
+          </div>
+          <div id="micro-graphs-grid" class="micro-grid">
+            <article class="card micro-card" id="card-micro-1d">
+              <h3 class="micro-q">Did I keep up with the market today?</h3>
+              <div id="micro-1d-body" class="micro-body"></div>
+              <p id="micro-1d-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-1d-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_daily_move">Why today’s portfolio moved →</button>
+            </article>
+
+            <article class="card micro-card" id="card-micro-goal">
+              <h3 class="micro-q">Am I on track for my 36M goal?</h3>
+              <div id="micro-goal-body" class="micro-body"></div>
+              <p id="micro-goal-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-goal-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_goal_cone">Inspect goal path →</button>
+            </article>
+
+            <article class="card micro-card" id="card-micro-worth">
+              <h3 class="micro-q">What did I put in, and what is it worth?</h3>
+              <div id="micro-worth-body" class="micro-body"></div>
+              <p id="micro-worth-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-worth-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_daily_move">See cost vs. value →</button>
+            </article>
+
+            <article class="card micro-card" id="card-micro-split">
+              <h3 class="micro-q">How is my money meant to be split?</h3>
+              <div id="micro-split-body" class="micro-body"></div>
+              <p id="micro-split-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-split-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_diversification">Check overlap &amp; drift →</button>
+            </article>
+
+            <article class="card micro-card" id="card-micro-1y">
+              <h3 class="micro-q">Last 1 year: funds vs. market</h3>
+              <div class="chart-wrap micro-chart-wrap">
+                <canvas id="micro-1y-chart"></canvas>
+              </div>
+              <p id="micro-1y-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-1y-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_drawdown_regime">Click any bar for fund context →</button>
+            </article>
+
+            <article class="card micro-card" id="card-micro-sip">
+              <h3 class="micro-q">Where does my monthly SIP go?</h3>
+              <div id="micro-sip-body" class="micro-body"></div>
+              <p id="micro-sip-simple" class="micro-takeaway simple-only"></p>
+              <p id="micro-sip-quant" class="micro-quant quant-only"></p>
+              <button type="button" class="micro-link" data-explain="exp_tata_recovery">Why Tata Small Cap is frozen →</button>
+            </article>
+          </div>
+        </section>
+
+        <!-- TRAJECTORY & UNDERWATER DRAWDOWN + VIX -->
         <article class="card">
           <div class="card-head">
             <div>
               <h2>Portfolio Trajectory vs. Nifty 50 TRI Proxy</h2>
-              <p class="muted">Click any highlighted pin or date on the chart to inspect that day in Advisor Lens.</p>
+              <p class="muted">Switch between Growth and Drawdown + India VIX. Click any date point to inspect what moved on that day.</p>
             </div>
             <div class="controls-inline">
-              <div class="segmented small" id="timeframe-switch">
+              <div class="segmented small" id="trajectory-mode-switch" aria-label="Chart mode">
+                <button type="button" class="seg-btn active" data-tmode="growth">Growth</button>
+                <button type="button" class="seg-btn" data-tmode="drawdown">Drawdown &amp; VIX</button>
+              </div>
+              <div class="segmented small" id="timeframe-switch" aria-label="Timeframe">
                 <button type="button" class="seg-btn" data-range="6M">6M</button>
                 <button type="button" class="seg-btn" data-range="1Y">1Y</button>
                 <button type="button" class="seg-btn" data-range="3Y">3Y</button>
@@ -63,34 +143,49 @@
             </div>
           </div>
           <div class="chart-wrap">
-            <canvas id="trajectory-chart" height="120"></canvas>
+            <canvas id="trajectory-chart"></canvas>
           </div>
           <div id="chart-pins-row" class="pins-row"></div>
         </article>
 
-        <article class="card">
-          <div class="card-head">
-            <div>
-              <h2>Held Portfolio Funds</h2>
-              <p class="muted">Direct-Growth AMFI NAV valuations on common date; click any row for fund context.</p>
+        <!-- HELD FUNDS TABLE + CURRENT DIP VS MAX DRAWDOWN -->
+        <div class="two-col-grid">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Held Portfolio Funds</h2>
+                <p class="muted">Click any fund row to inspect XIRR, drawdown, flags, and recent SIP lots.</p>
+              </div>
+              <button type="button" class="explain-btn" data-explain="exp_drawdown_regime">Drawdown Guide</button>
             </div>
-            <button type="button" class="explain-btn" data-explain="exp_drawdown_regime">Drawdown Guide</button>
-          </div>
-          <div class="table-scroll">
-            <table class="data-table" id="funds-table">
-              <thead id="funds-thead"></thead>
-              <tbody id="funds-tbody"></tbody>
-            </table>
-          </div>
-        </article>
+            <div class="table-scroll">
+              <table class="data-table" id="funds-table">
+                <thead id="funds-thead"></thead>
+                <tbody id="funds-tbody"></tbody>
+              </table>
+            </div>
+          </article>
 
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Current Dip vs. Historical Max Crash</h2>
+                <p class="muted">How today’s pullback compares against each fund’s worst historical drawdown. Click any fund bar.</p>
+              </div>
+              <button type="button" class="explain-btn secondary" data-explain="exp_drawdown_regime">Why Dips Happen</button>
+            </div>
+            <div id="dip-dd-bars" class="dip-dd-list"></div>
+          </article>
+        </div>
+
+        <!-- THE WIRE DESK (BALANCED NEWS) -->
         <article class="card">
           <div class="card-head">
             <div>
-              <h2>Balanced Policy, India/World, MF &amp; Tech/Auto Feed</h2>
-              <p class="muted">Sanitized official, domestic, global macro &amp; innovation RSS summaries with per-source fairness caps.</p>
+              <h2>The Wire Desk</h2>
+              <p class="muted">Balanced policy, India MF, world, macro &amp; tech shelf. Calmly capped, zero tickers.</p>
             </div>
-            <div class="segmented small" id="news-filter-switch">
+            <div class="segmented small" id="news-filter-switch" role="group" aria-label="News categories">
               <button type="button" class="seg-btn active" data-newscat="all">All</button>
               <button type="button" class="seg-btn" data-newscat="official_regulatory">RBI / SEBI</button>
               <button type="button" class="seg-btn" data-newscat="indian_business_mf">India MF</button>
@@ -99,7 +194,12 @@
               <button type="button" class="seg-btn" data-newscat="tech_auto_innovation">Tech &amp; Auto</button>
             </div>
           </div>
+          <div id="news-missing-note" class="disclosure-note" hidden></div>
           <div id="news-list" class="news-grid"></div>
+          <div class="news-footer">
+            <span class="news-calm-stamp">✓ Enough context for today</span>
+            <button type="button" id="news-toggle-btn" class="explain-btn secondary" hidden>Show all</button>
+          </div>
         </article>
       </section>
 
@@ -112,12 +212,12 @@
             <div class="card-head">
               <div>
                 <h2>36-Month Goal Cone (Block Bootstrap L=6m)</h2>
-                <p class="muted">2,000 fixed-seed historical 6-month block paths vs. Rs. 1,36,000 goal.</p>
+                <p class="muted">2,000 fixed-seed historical 6-month block paths. Click any percentile bar to see the goal math.</p>
               </div>
               <button type="button" class="explain-btn" data-explain="exp_goal_cone">Explain Cone</button>
             </div>
             <div class="chart-wrap compact">
-              <canvas id="goal-cone-chart" height="145"></canvas>
+              <canvas id="goal-cone-chart"></canvas>
             </div>
             <div id="goal-cone-stats" class="mini-stats-row"></div>
           </article>
@@ -126,7 +226,7 @@
             <div class="card-head">
               <div>
                 <h2>Econometric &amp; Tail Risk Suite</h2>
-                <p class="muted">Newey–West HAC Alpha, Probabilistic Sharpe, CUSUM drift &amp; CVaR.</p>
+                <p class="muted">Click any risk tile or explainer button to understand what the metric means for a 2–3Y SIP.</p>
               </div>
               <button type="button" class="explain-btn" data-explain="exp_jensen_alpha">Explain Alpha</button>
             </div>
@@ -156,22 +256,50 @@
           <article class="card">
             <div class="card-head">
               <div>
-                <h2>5x5 Crisis Correlation Matrix (Down Nifty Months)</h2>
-                <p class="muted">Pairwise equity correlation when Nifty 50 TRI closed negative.</p>
+                <h2>Weight % vs. Risk Share (CCR %)</h2>
+                <p class="muted">How much of your portfolio’s swing comes from each fund vs. its rupee weight. Click any bar.</p>
               </div>
+              <button type="button" class="explain-btn secondary" data-explain="exp_diversification">Risk Share Guide</button>
             </div>
-            <div id="crisis-matrix-wrap"></div>
+            <div class="chart-wrap compact">
+              <canvas id="risk-share-chart"></canvas>
+            </div>
             <div id="risk-contrib-wrap" class="mt-sm"></div>
           </article>
         </div>
 
-        <article class="card">
+        <div class="two-col-grid">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <h2>Rolling 2Y vs. 3Y SIP Outcomes (P25–P75)</h2>
+                <p class="muted">Interquartile XIRR range across overlapping monthly windows. Extending from 2Y to 3Y narrows risk.</p>
+              </div>
+            </div>
+            <div class="chart-wrap compact">
+              <canvas id="rolling-sip-chart"></canvas>
+            </div>
+          </article>
+
+          <article class="card quant-only">
+            <div class="card-head">
+              <div>
+                <h2>5x5 Crisis Correlation Matrix (Down Nifty Months)</h2>
+                <p class="muted">Pairwise equity correlation when Nifty 50 TRI closed negative. Click any cell.</p>
+              </div>
+            </div>
+            <div id="crisis-matrix-wrap"></div>
+          </article>
+        </div>
+
+        <article class="card quant-only">
           <div class="card-head">
             <div>
               <h2>Per-Fund Quant, Rolling 2Y/3Y SIP XIRR &amp; Style Drift (RBSA)</h2>
-              <p class="muted">Overlapping monthly-step rolling windows alongside factor drift checks.</p>
+              <p class="muted">Factor regression style split (Prior 18M vs. Recent 18M) and per-fund econometric summary.</p>
             </div>
           </div>
+          <div id="rbsa-bars" class="rbsa-bars"></div>
           <div id="rbsa-summary" class="rbsa-box"></div>
           <div class="table-scroll">
             <table class="data-table" id="weekly-funds-table">
@@ -198,14 +326,16 @@
       <div class="drawer-head">
         <div>
           <span class="drawer-eyebrow">Advisor Lens</span>
-          <h3 id="drawer-title">Select a Signal, Fund, or Chart Date</h3>
+          <h3 id="drawer-title">Select a Graph, Point, Fund, or Signal</h3>
         </div>
         <button type="button" id="drawer-close-btn" class="icon-close" aria-label="Close drawer">×</button>
       </div>
       <div id="drawer-badges" class="drawer-badges"></div>
+      <div id="drawer-telemetry" class="drawer-telemetry"></div>
       <div id="drawer-body" class="drawer-body">
-        <p class="muted">Click any KPI card, fund row, signal banner, or date on the chart to inspect what moved, why it matters for a 2–3 year SIP horizon, and how it fits your guardrails.</p>
+        <p class="muted">Click any micro-graph bar, chart date point, fund row, or signal to inspect the exact reason behind the move and how it fits a 2–3 year SIP horizon.</p>
       </div>
+      <div id="drawer-news" class="drawer-news"></div>
       <div id="drawer-citations" class="drawer-citations"></div>
     </aside>
   </div>
