@@ -5,7 +5,7 @@
 Calm Signal is a zero-server, public-safe mutual fund SIP monitoring dashboard built strictly for GitHub Free (**GitHub Actions** + **GitHub Pages**). It computes daily AMFI EOD valuations, weekly econometric risk metrics (Jensen's Alpha with Newey–West HAC, Probabilistic Sharpe Ratio, Ulcer Index, 95% CVaR, Diversification Ratio, RBSA style drift, CUSUM regime checks, and 6-month Moving Block Bootstrap goal cones), balanced sanitized RSS news, and click-to-explain **Advisor Lens** essays without exposing any browser API keys or personal PII.
 
 ## Architecture Overview
-- **Zero Server / Zero Runtime Keys:** All AMFI, Yahoo Finance, RSS, and optional `NVIDIA_API_KEY` (`meta/llama-3.3-70b-instruct` via NVIDIA NIM) synthesis execute inside scheduled GitHub Actions workflows.
+- **Zero Server / Zero Runtime Keys:** All AMFI, Yahoo Finance, RSS, and optional `NVIDIA_API_KEY` (`nvidia/nemotron-3.5-lightning-30b-a3b` via NVIDIA NIM) synthesis execute inside scheduled GitHub Actions workflows.
 - **Strict Dual-Clock Alignment:** AMFI mutual fund EOD valuations align to the common latest fund NAV date (`common_amfi_date`); intraday/T+1 Yahoo Finance (`^INDIAVIX`, `^NSEI`) is isolated strictly as regime context.
 - **Initial Payload Budget:** Initial dashboard JSON bundle (`daily_pulse.json`, `weekly_deepdive.json`, `news.json`, `explanations.json`, `health.json`) stays well under `250 KB` gzipped; 5-year chart history (`history_series.json`) loads lazily (`<= 1.5 MB` raw).
 - **Zero PII Guarantee:** No Gmail sync, no CAS PDFs, no screenshots, no folio numbers, no `order_id`s.

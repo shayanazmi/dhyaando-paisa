@@ -4,7 +4,7 @@
 1. Repository: [`shayanazmi/dhyaando-paisa`](https://github.com/shayanazmi/dhyaando-paisa) (`https://github.com/shayanazmi/dhyaando-paisa.git`).
 2. Push this local repository to `main`.
 3. Go to **Settings -> Pages -> Build and deployment -> Source** and select **GitHub Actions** (deployed URL: `https://shayanazmi.github.io/dhyaando-paisa/`).
-4. Optional: Go to **Settings -> Secrets and variables -> Actions** and add `NVIDIA_API_KEY` (from build.nvidia.com) to enable low-latency grounded narrative synthesis via `meta/llama-3.3-70b-instruct`. If omitted, Calm Signal seamlessly uses deterministic grounded essays.
+4. Optional: Go to **Settings -> Secrets and variables -> Actions** and add `NVIDIA_API_KEY` (from build.nvidia.com) to enable low-latency grounded narrative synthesis via `nvidia/nemotron-3.5-lightning-30b-a3b`. If omitted, Calm Signal seamlessly uses deterministic grounded essays.
 5. Open **Actions -> Weekly Quant Deep-Dive -> Run workflow (`workflow_dispatch`)** for your first live cloud build.
 
 ## 2. Outage & Failure Recovery

@@ -109,7 +109,14 @@ def fetch_balanced_news(
             continue
 
         try:
-            resp = sess.get(url, timeout=(5, 10), headers={"User-Agent": "CalmSignalRSS/1.0"})
+            resp = sess.get(
+                url,
+                timeout=(5, 10),
+                headers={
+                    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+                    "Accept": "application/rss+xml, application/xml, text/xml, */*",
+                },
+            )
             resp.raise_for_status()
             parsed = feedparser.parse(resp.content)
         except Exception as exc:
@@ -173,7 +180,7 @@ def fetch_balanced_news(
     }
     status = {
         "provider": "rss",
-        "status": "healthy" if not failed_feeds else ("degraded" if collected else "failed"),
+        "status": "healthy" if (not failed_feeds or len(collected) >= max_total) else ("degraded" if collected else "failed"),
         "feeds_total": len(feeds),
         "feeds_failed": failed_feeds,
         "items_kept": len(collected),

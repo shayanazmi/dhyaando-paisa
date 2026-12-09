@@ -65,7 +65,7 @@ export function initHealthPanel(health) {
           : name === "rss"
             ? `${info.items_kept} items (${(info.feeds_failed || []).length} failed)`
             : name === "nvidia_nim"
-              ? `model: ${info.model || "llama-3.3-70b"} (grounded: ${info.nim_grounded_count}, fallback: ${info.fallback_count})`
+              ? `model: ${info.model || "nemotron-3.5-lightning-30b-a3b"} (grounded: ${info.nim_grounded_count}, fallback: ${info.fallback_count})`
               : `${(info.tickers_loaded || []).join(", ")}`;
       tr.append(c1, c2, c3);
       tbody.appendChild(tr);

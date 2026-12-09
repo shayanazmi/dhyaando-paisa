@@ -15,7 +15,7 @@ from calm_signal.settings import utc_now_iso
 logger = logging.getLogger(__name__)
 
 NVIDIA_NIM_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
-NVIDIA_NIM_MODEL = "meta/llama-3.3-70b-instruct"
+NVIDIA_NIM_MODEL = "nvidia/nemotron-3.5-lightning-30b-a3b"
 MAX_DAILY_CALLS = 8
 MAX_WEEKLY_CALLS = 25
 
@@ -285,6 +285,7 @@ def _call_nim_grounded(spec: dict[str, Any], api_key: str) -> tuple[str | None, 
             "top_p": 0.7,
             "max_tokens": 450,
             "stream": False,
+            "chat_template_kwargs": {"enable_thinking": False},
         }
         resp = requests.post(
             NVIDIA_NIM_URL,
