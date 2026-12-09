@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:15:01Z",
+  "generated_at_utc": "2026-12-09T04:17:32Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -25,7 +25,7 @@
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led i…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published_utc": "2026-12-09T04:15:01Z"
+      "published_utc": "2026-12-09T04:17:32Z"
     },
     {
       "id": "news_00fad7f64088",
@@ -34,7 +34,16 @@
       "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
       "summary": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
-      "published_utc": "2026-12-09T04:14:57Z"
+      "published_utc": "2026-12-09T04:17:26Z"
+    },
+    {
+      "id": "news_d7ca190622ec",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Sensex up 301 points at 84,708 in early trade, markets eye Fed policy announcement",
+      "summary": "SBI Life was the top loser on the Nifty50, falling 1.37% to ₹1,796",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-up-301-points-at-84708-markets-eye-fed-policy-announcement/article71794124.ece",
+      "published_utc": "2026-12-09T04:14:26Z"
     },
     {
       "id": "news_375d987d1649",
@@ -46,13 +55,13 @@
       "published_utc": "2026-12-09T04:02:22Z"
     },
     {
-      "id": "news_105517124e8c",
+      "id": "news_f46a10c0e842",
       "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Sensex today | Stock Market Live Updates: Sensex up 300 pts, Nifty at 25,980 after flat open",
-      "summary": "Sensex, Nifty, Share Prices Live: Gift Nifty rules at 26,080 as against Nifty futures close of 26,095",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece",
-      "published_utc": "2026-12-09T04:00:44Z"
+      "source": "Economic Times Markets",
+      "title": "Crompton Greaves among 4 stocks closing below VWAP",
+      "summary": "Four Nifty 500 stocks, including Crompton Greaves Consumer Electricals, BEML and Godrej Consumer Products, closed more than 2% below their respective volume-weighted average prices (VWAPs) on December 8, indicating weakness in their tradin…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/crompton-greaves-among-4-stocks-closing-below-vwap/slideshow/136579529.cms",
+      "published_utc": "2026-12-09T03:56:25Z"
     },
     {
       "id": "news_d66ed34a300d",
@@ -197,15 +206,6 @@
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "published_utc": "2026-11-24T19:00:00Z"
-    },
-    {
-      "id": "news_27d6e721c2ed",
-      "category": "indian_business_mf",
-      "source": "Moneycontrol Mutual Funds",
-      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
-      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
-      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
-      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }

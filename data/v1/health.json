@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:15:02Z",
+  "generated_at_utc": "2026-12-09T04:17:33Z",
   "overall_status": "degraded",
   "providers": {
     "amfi": {
@@ -57,8 +57,8 @@
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 60.15,
-    "initial_bundle_gzip_kb": 16.54,
+    "initial_bundle_raw_kb": 59.56,
+    "initial_bundle_gzip_kb": 16.4,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
     "history_raw_kb": 160.52,
@@ -66,24 +66,24 @@
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 7968,
-        "gzip_bytes": 1818
+        "raw_bytes": 7969,
+        "gzip_bytes": 1822
       },
       "weekly_deepdive.json": {
         "raw_bytes": 22842,
         "gzip_bytes": 4462
       },
       "news.json": {
-        "raw_bytes": 13208,
-        "gzip_bytes": 4977
+        "raw_bytes": 13189,
+        "gzip_bytes": 4913
       },
       "explanations.json": {
         "raw_bytes": 14747,
-        "gzip_bytes": 4836
+        "gzip_bytes": 4835
       },
       "health.json": {
-        "raw_bytes": 2828,
-        "gzip_bytes": 846
+        "raw_bytes": 2247,
+        "gzip_bytes": 760
       },
       "history_series.json": {
         "raw_bytes": 164372,

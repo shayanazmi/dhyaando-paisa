@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:15:02Z",
+  "generated_at_utc": "2026-12-09T04:17:33Z",
   "synthesis_mode": "deterministic_fallback",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-08 at Rs. 31,683 against Rs. 29,799 invested, a single-day change of +0.17% (Rs. 53). On the same valuation date, the Nifty 50 total-return proxy moved +0.05%, leaving a daily spread of +0.11 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 14.45 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 08, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the structural thesis of a diversified Large, Mid, Small, and ESG basket.",
-      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.45 (calm).",
+      "simple_essay": "Your portfolio ended 2026-12-08 at Rs. 31,683 against Rs. 29,799 invested, a single-day change of +0.17% (Rs. 53). On the same valuation date, the Nifty 50 total-return proxy moved +0.05%, leaving a daily spread of +0.11 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 14.41 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 08, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the structural thesis of a diversified Large, Mid, Small, and ESG basket.",
+      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.41 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-08",
         "UTI Nifty 50 TRI Proxy (120716)",
-        "India VIX: 14.45"
+        "India VIX: 14.41"
       ],
       "grounding_passed": true,
       "word_count": 134,
