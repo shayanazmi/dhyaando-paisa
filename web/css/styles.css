@@ -37,8 +37,8 @@ body {
   background: var(--bg-paper);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-size: 14px;
-  line-height: 1.5;
+  font-size: 15px;
+  line-height: 1.55;
   font-variant-numeric: tabular-nums;
   -webkit-font-smoothing: antialiased;
 }
@@ -241,15 +241,15 @@ body[data-mode="quant"] .simple-only {
 
 .card-head h2 {
   margin: 0;
-  font-size: 19px;
+  font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.015em;
 }
 
 .muted {
   color: var(--ink-muted);
-  font-size: 12.5px;
-  margin: 2px 0 0;
+  font-size: 13.5px;
+  margin: 3px 0 0;
 }
 
 .controls-inline {
@@ -404,48 +404,49 @@ body[data-mode="quant"] .simple-only {
 
 .micro-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
   margin-bottom: 18px;
 }
 
 .micro-card {
   margin-bottom: 0;
-  padding: 18px;
+  padding: 20px 22px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .micro-q {
   margin: 0;
-  font-size: 15.5px;
+  font-size: 17px;
   font-weight: 800;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.015em;
 }
 
 .micro-body {
-  min-height: 138px;
+  min-height: 155px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  gap: 4px;
 }
 
 .micro-chart-wrap {
-  height: 150px;
-  min-height: 150px;
+  height: 190px;
+  min-height: 190px;
 }
 
 .micro-takeaway {
   margin: 0;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--ink);
 }
 
 .micro-quant {
   margin: 0;
-  font-size: 12px;
+  font-size: 12.5px;
   color: var(--ink-muted);
   font-family: ui-monospace, Menlo, monospace;
 }
@@ -457,7 +458,7 @@ body[data-mode="quant"] .simple-only {
   background: none;
   padding: 2px 0;
   color: var(--blue);
-  font-size: 12.5px;
+  font-size: 13.5px;
   font-weight: 700;
   cursor: pointer;
   font-family: inherit;
@@ -471,26 +472,29 @@ body[data-mode="quant"] .simple-only {
 .bar-btn {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   width: 100%;
-  border: 1px solid transparent;
-  background: transparent;
-  border-radius: 8px;
-  padding: 4px 6px;
+  border: 1px solid var(--border);
+  background: var(--bg-paper);
+  border-radius: 10px;
+  padding: 6px 10px;
   cursor: pointer;
   text-align: left;
   font-family: inherit;
+  transition: border-color 0.15s ease, transform 0.12s ease;
 }
 
 .bar-btn:hover {
-  background: var(--bg-paper);
-  border-color: var(--border);
+  background: var(--bg-card);
+  border-color: var(--blue);
+  transform: translateX(2px);
 }
 
 .bar-lbl {
-  width: 78px;
-  font-size: 12px;
-  color: var(--ink-muted);
+  width: 128px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
   flex: none;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -513,9 +517,9 @@ body[data-mode="quant"] .simple-only {
 }
 
 .bar-val {
-  width: 58px;
+  width: 72px;
   text-align: right;
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 800;
   flex: none;
 }
@@ -804,12 +808,12 @@ body[data-mode="quant"] .simple-only {
 .chart-wrap {
   position: relative;
   width: 100%;
-  height: 280px;
+  height: 310px;
   overflow: hidden;
 }
 
 .chart-wrap.compact {
-  height: 235px;
+  height: 265px;
 }
 
 .pins-row {
@@ -841,19 +845,19 @@ body[data-mode="quant"] .simple-only {
 .data-table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .data-table th,
 .data-table td {
-  padding: 9px 10px;
+  padding: 11px 12px;
   border-bottom: 1px solid var(--border);
   text-align: left;
   white-space: nowrap;
 }
 
 .data-table th {
-  font-size: 11px;
+  font-size: 11.5px;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--ink-muted);
@@ -882,33 +886,33 @@ body[data-mode="quant"] .simple-only {
 /* WIRE DESK NEWS */
 .news-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .news-card {
   border: 1px solid var(--border);
   border-radius: 16px;
-  padding: 15px 16px;
+  padding: 18px 20px;
   background: var(--bg-paper);
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 8px;
 }
 
 .news-meta {
-  font-size: 11.5px;
+  font-size: 12px;
   color: var(--ink-muted);
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   justify-content: space-between;
 }
 
 .news-cat-pill {
   border-radius: 999px;
-  padding: 2px 8px;
-  font-size: 10.5px;
+  padding: 3px 9px;
+  font-size: 11px;
   font-weight: 700;
 }
 
@@ -920,8 +924,8 @@ body[data-mode="quant"] .simple-only {
 
 .news-title {
   margin: 0;
-  font-size: 14.5px;
-  line-height: 1.32;
+  font-size: 16px;
+  line-height: 1.35;
   font-weight: 800;
 }
 
@@ -937,9 +941,9 @@ body[data-mode="quant"] .simple-only {
 
 .news-summary {
   margin: 0;
-  font-size: 12.5px;
+  font-size: 13.5px;
   color: var(--ink-muted);
-  line-height: 1.45;
+  line-height: 1.5;
 }
 
 .news-footer {
@@ -973,9 +977,59 @@ body[data-mode="quant"] .simple-only {
 
 .mini-stats-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
   margin-top: 12px;
+}
+
+.flag-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.flag-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+
+.flag-badge {
+  flex: none;
+  border-radius: 999px;
+  padding: 2px 7px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.flag-badge.watch {
+  background: var(--amber-soft);
+  color: var(--amber-dark);
+}
+
+.flag-badge.info {
+  background: var(--blue-soft);
+  color: var(--blue);
+}
+
+.peer-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.peer-stack h3 {
+  margin: 0 0 8px;
+  font-size: 15.5px;
+  font-weight: 800;
 }
 
 .mini-stat {
@@ -1161,9 +1215,9 @@ button.mini-stat:hover {
 }
 
 .drawer-body p {
-  margin: 0 0 10px;
-  font-size: 13.5px;
-  line-height: 1.6;
+  margin: 0 0 11px;
+  font-size: 14.5px;
+  line-height: 1.65;
 }
 
 .drawer-news {
@@ -1253,6 +1307,10 @@ button.mini-stat:hover {
   .micro-grid,
   .news-grid {
     grid-template-columns: 1fr;
+  }
+
+  .mini-stats-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .chart-wrap {

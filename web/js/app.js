@@ -720,11 +720,23 @@ function renderWeeklyView() {
   scP.textContent = `Small Cap + ESG Combined: ${st.smallcap_esg_weight_pct ?? "—"}% vs ${st.smallcap_esg_cap_pct ?? "—"}% cap.`;
   gWrap.appendChild(scP);
 
-  for (const fl of st.qualitative_flags || []) {
-    const fDiv = document.createElement("div");
-    fDiv.className = "disclosure-note";
-    fDiv.textContent = `${fl.scope} · ${fl.factor}: ${fl.detail}`;
-    gWrap.appendChild(fDiv);
+  const flags = st.qualitative_flags || [];
+  if (flags.length > 0) {
+    const fList = document.createElement("div");
+    fList.className = "flag-list";
+    for (const fl of flags) {
+      const fRow = document.createElement("div");
+      fRow.className = "flag-row";
+      const badge = document.createElement("span");
+      const sev = String(fl.severity || "info").toLowerCase();
+      badge.className = `flag-badge ${sev === "watch" || sev === "warn" ? "watch" : "info"}`;
+      badge.textContent = sev === "watch" || sev === "warn" ? "WATCH" : "INFO";
+      const txt = document.createElement("span");
+      txt.textContent = `${fl.scope} · ${fl.factor}: ${fl.detail}`;
+      fRow.append(badge, txt);
+      fList.appendChild(fRow);
+    }
+    gWrap.appendChild(fList);
   }
 
   // Crisis Matrix & Risk Contribution

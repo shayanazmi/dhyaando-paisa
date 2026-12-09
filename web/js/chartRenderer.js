@@ -87,11 +87,11 @@ export function renderMicro1yChart(funds, onBarClick) {
         }
       },
       plugins: {
-        legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 10 } } },
+        legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 12 } } },
       },
       scales: {
-        x: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 10 }, callback: (v) => `${v}%` } },
-        y: { grid: { display: false }, ticks: { font: { size: 10 } } },
+        x: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 11.5 }, callback: (v) => `${v}%` } },
+        y: { grid: { display: false }, ticks: { font: { size: 12 } } },
       },
     },
   });
@@ -208,7 +208,7 @@ export function renderGoalConeChart(goalCone, onBarClick) {
   const target = goalCone.target_corpus_inr;
   destroyChart("goalCone");
 
-  const labels = ["P10 Tail", "P25 Cautious", "Median (P50)", "P75 Strong", "P90 Upside", "Goal Target"];
+  const labels = ["P10 Tail", "P25", "Median (P50)", "P75", "P90", "Target"];
   const vals = [boot.p10_inr, boot.p25_inr, boot.median_inr, boot.p75_inr, boot.p90_inr, target];
 
   chartRegistry.goalCone = new window.Chart(canvas.getContext("2d"), {
@@ -239,11 +239,11 @@ export function renderGoalConeChart(goalCone, onBarClick) {
       },
       plugins: { legend: { display: false } },
       scales: {
-        x: { grid: { display: false }, ticks: { font: { size: 11 } } },
+        x: { grid: { display: false }, ticks: { font: { size: 12 }, maxRotation: 0, minRotation: 0 } },
         y: {
           grid: { color: "#F0ECE2" },
           ticks: {
-            font: { size: 11 },
+            font: { size: 12 },
             callback: (v) => `₹${(Number(v) / 1000).toFixed(0)}k`,
           },
         },
@@ -295,10 +295,10 @@ export function renderRiskShareChart(divInfo, onBarClick) {
           });
         }
       },
-      plugins: { legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 11 } } } },
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 12 } } } },
       scales: {
-        x: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 10 }, callback: (v) => `${v}%` } },
-        y: { grid: { display: false }, ticks: { font: { size: 11 } } },
+        x: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 11.5 }, callback: (v) => `${v}%` } },
+        y: { grid: { display: false }, ticks: { font: { size: 12 } } },
       },
     },
   });
@@ -357,10 +357,10 @@ export function renderRollingSipChart(fundsQuant, onBarClick) {
           });
         }
       },
-      plugins: { legend: { position: "bottom", labels: { boxWidth: 10, font: { size: 11 } } } },
+      plugins: { legend: { position: "bottom", labels: { boxWidth: 12, font: { size: 12 } } } },
       scales: {
-        x: { grid: { display: false }, ticks: { font: { size: 10 } } },
-        y: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 10 }, callback: (v) => `${v}%` } },
+        x: { grid: { display: false }, ticks: { font: { size: 12 }, maxRotation: 0 } },
+        y: { grid: { color: "#F0ECE2" }, ticks: { font: { size: 12 }, callback: (v) => `${v}%` } },
       },
     },
   });

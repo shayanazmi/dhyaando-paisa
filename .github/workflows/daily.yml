@@ -11,6 +11,10 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: "data-pipeline"
+  cancel-in-progress: false
+
 jobs:
   daily-pipeline:
     runs-on: ubuntu-latest
@@ -45,6 +49,7 @@ jobs:
             echo "No snapshot changes to commit."
           else
             git commit -m "chore(data): daily SIP pulse [skip ci]"
+            git pull --rebase origin main
             git push
           fi
 

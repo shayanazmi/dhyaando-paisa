@@ -148,35 +148,33 @@
           <div id="chart-pins-row" class="pins-row"></div>
         </article>
 
-        <!-- HELD FUNDS TABLE + CURRENT DIP VS MAX DRAWDOWN -->
-        <div class="two-col-grid">
-          <article class="card">
-            <div class="card-head">
-              <div>
-                <h2>Held Portfolio Funds</h2>
-                <p class="muted">Click any fund row to inspect XIRR, drawdown, flags, and recent SIP lots.</p>
-              </div>
-              <button type="button" class="explain-btn" data-explain="exp_drawdown_regime">Drawdown Guide</button>
+        <!-- HELD FUNDS TABLE (FULL WIDTH) + CURRENT DIP VS MAX DRAWDOWN -->
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Held Portfolio Funds</h2>
+              <p class="muted">Click any fund row to inspect XIRR, drawdown, flags, and recent SIP lots.</p>
             </div>
-            <div class="table-scroll">
-              <table class="data-table" id="funds-table">
-                <thead id="funds-thead"></thead>
-                <tbody id="funds-tbody"></tbody>
-              </table>
-            </div>
-          </article>
+            <button type="button" class="explain-btn" data-explain="exp_drawdown_regime">Drawdown Guide</button>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="funds-table">
+              <thead id="funds-thead"></thead>
+              <tbody id="funds-tbody"></tbody>
+            </table>
+          </div>
+        </article>
 
-          <article class="card">
-            <div class="card-head">
-              <div>
-                <h2>Current Dip vs. Historical Max Crash</h2>
-                <p class="muted">How today’s pullback compares against each fund’s worst historical drawdown. Click any fund bar.</p>
-              </div>
-              <button type="button" class="explain-btn secondary" data-explain="exp_drawdown_regime">Why Dips Happen</button>
+        <article class="card">
+          <div class="card-head">
+            <div>
+              <h2>Current Dip vs. Historical Max Crash</h2>
+              <p class="muted">How today’s pullback compares against each fund’s worst historical drawdown. Click any fund bar.</p>
             </div>
-            <div id="dip-dd-bars" class="dip-dd-list"></div>
-          </article>
-        </div>
+            <button type="button" class="explain-btn secondary" data-explain="exp_drawdown_regime">Why Dips Happen</button>
+          </div>
+          <div id="dip-dd-bars" class="dip-dd-list"></div>
+        </article>
 
         <!-- THE WIRE DESK (BALANCED NEWS) -->
         <article class="card">
@@ -316,7 +314,7 @@
               <p class="muted">Factual 3Y/5Y CAGR &amp; TER context for currently held categories — no external switch advice.</p>
             </div>
           </div>
-          <div id="peer-rankings-wrap" class="two-col-grid"></div>
+          <div id="peer-rankings-wrap" class="peer-stack"></div>
         </article>
       </section>
     </main>
