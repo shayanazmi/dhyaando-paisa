@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:14:04Z",
+  "generated_at_utc": "2026-12-09T04:15:01Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -25,7 +25,7 @@
       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
       "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led i…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published_utc": "2026-12-09T04:14:04Z"
+      "published_utc": "2026-12-09T04:15:01Z"
     },
     {
       "id": "news_00fad7f64088",
@@ -34,7 +34,16 @@
       "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
       "summary": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
       "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
-      "published_utc": "2026-12-09T04:14:01Z"
+      "published_utc": "2026-12-09T04:14:57Z"
+    },
+    {
+      "id": "news_375d987d1649",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Waaree Energies among 3 stocks showing White Marubozu Pattern",
+      "summary": "Three Nifty 200 stocks, including Polycab India, Waaree Energies and Voltas, featured on StockEdge's White Marubozu bullish scanner on December 9, indicating strong buying momentum during the trading session.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/waaree-energies-among-3-stocks-showing-white-marubozu-pattern/slideshow/136579635.cms",
+      "published_utc": "2026-12-09T04:02:22Z"
     },
     {
       "id": "news_105517124e8c",
@@ -71,15 +80,6 @@
       "summary": "Costs such as KYC fees, depository fees and transaction platform charges are fixed in nature. They are levied for each investor onboarded or transaction processed, regardless of the amount invested or the size of the mutual fund scheme.",
       "url": "https://www.livemint.com/news/mutual-fund-industry-s-push-to-cut-fixed-costs-runs-into-depository-resistance-11796722044074.html",
       "published_utc": "2026-12-09T03:30:47Z"
-    },
-    {
-      "id": "news_2cf5aaf2ce45",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
-      "summary": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
-      "published_utc": "2026-12-09T03:11:02Z"
     },
     {
       "id": "news_322452d54897",
