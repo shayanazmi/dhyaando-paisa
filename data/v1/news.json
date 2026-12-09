@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-08T05:20:17Z",
+  "generated_at_utc": "2026-12-09T04:14:04Z",
   "category_counts": {
-    "official_regulatory": 2,
+    "official_regulatory": 3,
     "indian_business_mf": 6,
     "india_world_news": 5,
     "global_macro": 3,
@@ -10,175 +10,184 @@
   },
   "items": [
     {
-      "id": "news_9ef02ce2015b",
+      "id": "news_a69a5662290c",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 08, 2026",
-      "summary": "Tenor 14-day Notified Amount (in ₹ crore) 1,00,000 Total amount of bids received (in ₹ crore) 1,32,690 Amount allotted (in ₹ crore) 1,00,016 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64147",
-      "published_utc": "2026-12-08T10:30:00Z"
+      "title": "Money Market Operations as on December 08, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,70,654.04 5.88 4.90-7.75 I. Call Money 16,917.72 5.97 4.90-6.10 II. Triparty Repo 5,60,266.95 5.85 5.50-…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64152",
+      "published_utc": "2026-12-09T09:00:00Z"
     },
     {
-      "id": "news_7be45e51aab6",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 07, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 8,04,312.44 5.99 1.00-6.50 I. Call Money 17,113.25 6.06 4.30-6.20 II. Triparty Repo 5,83,471.90 5.97 5.00-…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64146",
-      "published_utc": "2026-12-08T09:00:00Z"
-    },
-    {
-      "id": "news_e4ce2a2a661e",
+      "id": "news_6a36bcd7a6e7",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel i…",
-      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-      "published_utc": "2026-12-08T05:20:17Z"
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led i…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "published_utc": "2026-12-09T04:14:04Z"
     },
     {
-      "id": "news_198e4ca94a97",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "India-Canada discuss opportunities in LNG, LPG, crude in renewed ministerial energy dialogue",
-      "summary": "The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.",
-      "url": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece",
-      "published_utc": "2026-12-08T05:09:22Z"
+      "id": "news_00fad7f64088",
+      "category": "official_regulatory",
+      "source": "SEBI Releases",
+      "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+      "summary": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
+      "published_utc": "2026-12-09T04:14:01Z"
     },
     {
-      "id": "news_439547f812b4",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Suspended AAP MP Kang seeks Lok Sabha Speaker's intervention citing threats after voting for Delimitation Bill",
-      "summary": "In his letter to Mr. Birla dated December 4, the Anandpur Sahib MP has sought protection of the parliamentary independence, privileges and personal liberty of an elected member of Parliament",
-      "url": "https://www.thehindu.com/news/national/suspended-aap-mp-kang-seeks-lok-sabha-speakers-intervention-citing-threats-after-voting-for-delimitation-bill/article71790036.ece",
-      "published_utc": "2026-12-08T05:09:20Z"
-    },
-    {
-      "id": "news_21451a340b28",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Home loan foreclosure charges explained: When banks can levy fees and what borrowers should check before closing a loan",
-      "summary": "Home loan foreclosure charges depend on the interest rate, loan terms and RBI regulations. Understand when banks can levy prepayment fees, the rules for floating and fixed-rate loans, and the essential documents borrowers must collect befo…",
-      "url": "https://www.livemint.com/money/personal-finance/home-loan-foreclosure-charges-explained-when-banks-can-levy-fees-and-what-borrowers-should-check-before-closing-a-loan-11796705245122.html",
-      "published_utc": "2026-12-08T05:04:00Z"
-    },
-    {
-      "id": "news_6d2e1579f336",
+      "id": "news_105517124e8c",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "Matangi Rubber makes muted debut on bourses, lists at IPO price of ₹172 on NSE",
-      "summary": "The company’s ₹125.16-crore initial public offering (IPO) receives an overwhelming response from investors",
-      "url": "https://www.thehindubusinessline.com/markets/matangi-rubber-makes-muted-debut-on-bourses-lists-at-ipo-price-of-172-on-nse/article71790012.ece",
-      "published_utc": "2026-12-08T04:59:33Z"
+      "title": "Sensex today | Stock Market Live Updates: Sensex up 300 pts, Nifty at 25,980 after flat open",
+      "summary": "Sensex, Nifty, Share Prices Live: Gift Nifty rules at 26,080 as against Nifty futures close of 26,095",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece",
+      "published_utc": "2026-12-09T04:00:44Z"
     },
     {
-      "id": "news_253046b8522b",
+      "id": "news_d66ed34a300d",
       "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "BNP Paribas India cuts RIL stock target price to Rs 1,800; maintains outperform",
-      "summary": "Our SOTP-based target price declined by around 3 per cent to Rs 1,800, Kunal Vora, Head of India Equity Research at BNP Paribas said in a December 7 note.",
-      "url": "https://www.business-standard.com/markets/news/bnp-paribas-india-cuts-ril-stock-target-price-to-rs-1-800-maintains-outperform-126120800246_1.html",
-      "published_utc": "2026-12-08T04:46:48Z"
+      "source": "LiveMint Money",
+      "title": "Gold, silver prices today, 9 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "summary": "Gold and silver prices today, 9 December: Check the latest 24K, 22K gold and 999 silver retail rates across Delhi, Mumbai, Kolkata and other major Indian cities, along with MCX market updates.",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-9-december-check-retail-rates-of-24k-22k-gold-999-silver-in-delhi-mumbai-and-kolkata-11796692648428.html",
+      "published_utc": "2026-12-09T03:52:09Z"
     },
     {
-      "id": "news_5284b30ef059",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Swiggy, ixigo and 8 other stocks saw sharpest decline in FII holdings in Q2. Check full list",
-      "summary": "FII holdings stood at Rs 71.34 lakh crore, marking a 3.75% decline from the previous quarter.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/swiggy-ixigo-and-8-other-stocks-saw-sharpest-decline-in-fii-holdings-in-q2-check-full-list/slideshow/136548303.cms",
-      "published_utc": "2026-12-08T04:44:21Z"
-    },
-    {
-      "id": "news_3e4cfa5b335b",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
-      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
-      "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
-      "published_utc": "2026-12-08T04:32:37Z"
-    },
-    {
-      "id": "news_73737d742d40",
+      "id": "news_7edfbf4a57c4",
       "category": "india_world_news",
       "source": "The Wire",
-      "title": "The Corruption of the US Presidency",
-      "summary": "The real damage of the Trump presidency goes well beyond individual scandals and the enrichment of his family and associates.",
-      "url": "https://thewire.in/world/the-corruption-of-the-us-presidency-donald-trump",
-      "published_utc": "2026-12-08T04:28:17Z"
+      "title": "Horse-Trading, Threats and a ‘Vanishing’ Vote: Five Takeaways From the Passage of the Delimitation Bill",
+      "summary": "All hell broke loose in the run-up to the Parliament being convened for the Bill’s passage as accusations and allegations by the Opposition swamped the Bharatiya Janata party (BJP)-led Union government.",
+      "url": "https://thewire.in/politics/five-takeaways-from-the-passage-of-the-delimitation-bill",
+      "published_utc": "2026-12-09T03:46:26Z"
     },
     {
-      "id": "news_2d006b015f61",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-      "summary": "Australia kept its benchmark cash rate at an 18-year high, pausing a run of five hikes as policymakers weigh stubborn inflation against a slowing economy.",
-      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
-      "published_utc": "2026-12-08T04:08:35Z"
-    },
-    {
-      "id": "news_741a3fc56761",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "published_utc": "2026-12-07T23:21:34Z"
-    },
-    {
-      "id": "news_4fb8ba88af2a",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Maserati Drops Three Teasers Of A Mystery Sports Car: 'A New Chapter Begins'",
-      "summary": "The Italian automaker unveils its future strategy on December 10, and a mysterious new sports car could offer the first glimpse of what's coming.",
-      "url": "https://www.motor1.com/news/818011/maserati-concept-teaser/",
-      "published_utc": "2026-12-07T21:00:00Z"
-    },
-    {
-      "id": "news_21e7615a978b",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "published_utc": "2026-12-07T18:28:21Z"
-    },
-    {
-      "id": "news_e7bbae308db8",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "published_utc": "2026-12-07T17:52:54Z"
-    },
-    {
-      "id": "news_1b8b3100d9b5",
+      "id": "news_42a3b2523bb2",
       "category": "indian_business_mf",
       "source": "LiveMint News",
-      "title": "Unbound raises $200 million to lead Series B and C bets in fintech, enterprise AI in India and US",
-      "summary": "Global growth equity firm Unbound has closed its third fund at $200 million, backed by sovereign wealth funds, institutions and family offices, to invest in growth-stage AI and fintech companies in India and the US.&nbsp;",
-      "url": "https://www.livemint.com/news/unbound-raises-200-million-to-lead-series-b-and-c-bets-in-fintech-enterprise-ai-in-india-and-us-11796653456418.html",
-      "published_utc": "2026-12-07T17:15:47Z"
+      "title": "Mutual fund industry’s push to cut fixed costs runs into depository resistance",
+      "summary": "Costs such as KYC fees, depository fees and transaction platform charges are fixed in nature. They are levied for each investor onboarded or transaction processed, regardless of the amount invested or the size of the mutual fund scheme.",
+      "url": "https://www.livemint.com/news/mutual-fund-industry-s-push-to-cut-fixed-costs-runs-into-depository-resistance-11796722044074.html",
+      "published_utc": "2026-12-09T03:30:47Z"
     },
     {
-      "id": "news_833d50e5cb88",
+      "id": "news_2cf5aaf2ce45",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
+      "summary": "US Stock Market Live: Nasdaq futures fall as AI trade worries deepen, Kiwi rises after rate hike; Fed decision in focus",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-nvidia-microsoft-amazon-apple-tesla-fed-rate-decision-treasury-yield-news-9th-december-2026/liveblog/136578902.cms",
+      "published_utc": "2026-12-09T03:11:02Z"
+    },
+    {
+      "id": "news_322452d54897",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
+      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "published_utc": "2026-12-09T03:01:08Z"
+    },
+    {
+      "id": "news_9b92d5f4a67e",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "All cost and no living in Telangana",
+      "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+      "url": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+      "published_utc": "2026-12-09T02:35:18Z"
+    },
+    {
+      "id": "news_317ae9484508",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+      "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+      "published_utc": "2026-12-09T02:08:01Z"
+    },
+    {
+      "id": "news_3516a0301780",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+      "summary": "Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent",
+      "url": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+      "published_utc": "2026-12-08T23:33:06Z"
+    },
+    {
+      "id": "news_b01b9b6b8a6f",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "published_utc": "2026-12-08T23:06:51Z"
+    },
+    {
+      "id": "news_65db35145d0c",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts",
+      "summary": "The electric sports sedan hits 60 mph in 3.1 seconds and even mimics the sound of an AMG six-cylinder engine.",
+      "url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/",
+      "published_utc": "2026-12-08T23:01:00Z"
+    },
+    {
+      "id": "news_1e9b0b1b05eb",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
+      "summary": "Mr. Satam’s remarks came a day after the Bombay High Court extended interim protection to Mr. Khan against the Leave India Notice (LIN) issued by the Foreigners Regional Registration Office (FRRO)",
+      "url": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+      "published_utc": "2026-12-08T21:03:08Z"
+    },
+    {
+      "id": "news_41903d8d5345",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "published_utc": "2026-12-08T19:44:47Z"
+    },
+    {
+      "id": "news_7c806b5a579b",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile…",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "published_utc": "2026-12-08T17:00:00Z"
+    },
+    {
+      "id": "news_a381ac59b7e2",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-07T13:10:26Z"
+      "title": "Far right takes power in German state for first time since World War Two",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-08T16:56:50Z"
     },
     {
-      "id": "news_8800860ffc86",
+      "id": "news_39c8771b8c3b",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "State Government Securities - Full Auction Result",
+      "summary": "The result of the auction of State Government Securities held on December 08, 2026 is as under: (Amount in ₹ Crore) ASSAM SGS 2037 BIHAR SGS 2044 BIHAR SGS 2051* CHHATTISGARH SGS 2036& Notified Amount 1000 2000 2000 1000 Tenor Re-issue of…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64151",
+      "published_utc": "2026-12-08T16:30:00Z"
+    },
+    {
+      "id": "news_288df00adfbd",
       "category": "global_macro",
       "source": "BBC Business",
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-07T11:56:44Z"
+      "title": "India to release bulk whisky held in trade tariff row",
+      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-08T11:13:22Z"
     },
     {
       "id": "news_bae9ea290919",
