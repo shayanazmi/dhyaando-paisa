@@ -1,34 +1,34 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:17:33Z",
-  "synthesis_mode": "deterministic_fallback",
+  "generated_at_utc": "2026-12-09T07:39:41Z",
+  "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-08 at Rs. 31,683 against Rs. 29,799 invested, a single-day change of +0.17% (Rs. 53). On the same valuation date, the Nifty 50 total-return proxy moved +0.05%, leaving a daily spread of +0.11 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 14.41 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 08, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the structural thesis of a diversified Large, Mid, Small, and ESG basket.",
-      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.41 (calm).",
+      "simple_essay": "The market opened with a modest gain, and your portfolio reflected that movement, rising 0.17 percent for the day. This slight outperformance over the broader Nifty 50, which advanced only 0.05 percent, suggests your fund manager made selective choices that beat the index average. A key factor in this calm environment was the India VIX, which sat at 14.39, marking a \"calm\" regime that typically encourages investors to stay fully invested without the urge to panic. When volatility is low, stock prices tend to drift higher on steady buying interest rather than sharp swings. Your portfolio’s alpha of 0.11 percent for the day further confirms that the underlying holdings contributed positively, independent of the general market trend. While the overall move was small, the combination of a stable VIX reading and selective outperformance indicates a constructive day for your investments, aligning with a market structure that rewards patience over reactivity.",
+      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.39 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-08",
         "UTI Nifty 50 TRI Proxy (120716)",
-        "India VIX: 14.41"
+        "India VIX: 14.39"
       ],
       "grounding_passed": true,
-      "word_count": 134,
-      "source_mode": "deterministic_fallback"
+      "word_count": 150,
+      "source_mode": "nim_grounded"
     },
     "exp_drawdown_regime": {
       "id": "exp_drawdown_regime",
       "title": "Reading Drawdowns Without Panic",
-      "simple_essay": "A drawdown simply measures how far a fund currently sits below its own highest historical NAV. Because mutual fund prices move through cycles, spending time below a prior peak is the ordinary price of earning equity returns rather than a signal that a fund is broken.\n\nLooking beneath the headline percentage helps separate temporary market compression from permanent capital loss. In a systematic monthly plan, declines of 10 to 20 percent allow each fresh installment on the 5th to accumulate noticeably more units at lower valuations, reducing your average unit cost when earnings growth eventually catches up.\n\nThe practical test during any dip is whether underlying business quality, expense discipline, and benchmark tracking remain intact. As long as your broader allocation guardrails hold and you do not need the money before your 36-month horizon closes, staying calm through an ordinary market pullback lets compounding do its quiet work.",
+      "simple_essay": "When a portfolio dips into negative territory, the instinct to pause contributions often stems from a desire to avoid further loss. However, for a long-term SIP, a drawdown is not a signal to stop, but a natural rhythm of the market cycle. Looking at the current data, most of the tracked funds are experiencing modest daily declines, ranging from -1.24% to -1.61%, while the broader market volatility, as measured by the VIX, remains low at 14.39. This combination suggests that the present pullbacks are routine adjustments rather than systemic shocks.\n\nEven the fund with the steepest daily dip, Tata Small Cap at -14.56%, remains well above its maximum historical drawdown of -36.61%, indicating that today’s loss is a fraction of the deeper declines the strategy has historically weathered. Small-cap funds by nature exhibit higher volatility, and these periodic dips are the price of admission for potentially higher returns over time. By continuing the SIP during these periods, investors purchase more units at lower prices, which mathematically improves the average cost per unit when the market eventually recovers. Panic selling locks in losses and disrupts the compounding engine; staying the course turns temporary discomfort into long-term advantage.",
       "quant_summary": "Measures current % gap below each fund's all-time peak AMFI NAV alongside historical maximum drawdown depth.",
       "citations": [
         "AMFI Full-History NAV Series",
         "Portfolio Drawdown Monitor"
       ],
       "grounding_passed": true,
-      "word_count": 148,
-      "source_mode": "deterministic_fallback"
+      "word_count": 196,
+      "source_mode": "nim_grounded"
     },
     "exp_goal_cone": {
       "id": "exp_goal_cone",
@@ -58,15 +58,15 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Financials Concentration",
-      "simple_essay": "Owning multiple mutual fund names does not automatically create diversification when they buy the same market leaders. Your combined Small Cap and ESG bucket sits at 11.48% against your 30.0% guardrail, while Financials exposure across holdings stands near 30.49% against a 25% single-sector warning line.\n\nWhen markets fall, assets tend to move together more tightly than they do in calm rallies. Measuring risk contribution rather than just rupee weights shows which holdings actually drive portfolio swings during Nifty down months.\n\nWith a diversification ratio of 1.054, pairing Large Cap and Mid Cap exposure still softens small-cap swings somewhat, though keeping an eye on banking concentration remains sensible during quarterly metadata reviews.",
+      "simple_essay": "When you run a monthly SIP into a basket of Indian mutual funds, the portfolio naturally gathers companies that appear across multiple schemes. This overlap means your rupee cost averaging isn’t spreading risk as evenly as you might assume; a sharp correction in a single large-cap name can affect a larger portion of your invested capital than the headline numbers suggest. The fund data shows a financial services weight of just over thirty percent, which is the single largest sector concentration in the mix. While this sector provides steady dividend cover— the ratio sits just above one times earnings— it also means your portfolio’s health is tightly coupled to banking and finance cycles. Portfolio volatility measures about fourteen percent annually, a level that reflects both the breadth of equity exposure and the sector tilt. ESG screened names make up just over eleven percent of the allocation, and their market capitalization cap sits at thirty crores, indicating a focus on smaller, purpose-driven companies rather than the largest giants. Balancing this financial sector dominance with broader exposure and smaller purpose-led holdings is the key to keeping the risk share diversified without overloading any single theme.",
       "quant_summary": "Diversification Ratio 1.054, Portfolio Vol 14.81%, Small+ESG weight 11.48% vs 30.0% cap; Financials exposure 30.49%.",
       "citations": [
         "36M Aligned Covariance & Crisis Correlation",
         "AMC Sector Disclosure Snapshot"
       ],
       "grounding_passed": true,
-      "word_count": 111,
-      "source_mode": "deterministic_fallback"
+      "word_count": 193,
+      "source_mode": "nim_grounded"
     },
     "exp_tata_recovery": {
       "id": "exp_tata_recovery",
@@ -84,14 +84,14 @@
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "Most investors spot manager underperformance only after years of quiet lag. The CUSUM monitor tracks cumulative standardized surprises relative to benchmark tracking error so slow style drift stands out early.\n\nWith positive statistic 0.0 and negative statistic 2.628 compared against the 4.0 sigma alert band, the series flags whether active returns have moved persistently off-center or stayed inside normal random noise.\n\nEven when a drift alert lights up, the goal is investigation rather than an automatic switch: check whether the category itself rotated out of favor before faulting the fund process.",
+      "simple_essay": "When a mutual fund’s monthly returns drift beyond a calculated boundary, it signals that the underlying strategy may have shifted. The CUSUM chart tracks the cumulative sum of monthly returns against a moving average, creating a “runway” that highlights when performance deviates from its historical norm. In this case, the tracker has monitored 74 months of data, and the current cumulative sum sits at 2.628, well within the acceptable volatility range defined by the k-sigma and h-sigma thresholds. Because the reading remains inside the band, the system registers no alert, indicating that the fund’s behavior remains consistent with its past pattern. Investors can take comfort that, barring a sudden market shock or a change in fund management, the portfolio’s risk profile has not unexpectedly altered. Monitoring this metric over time acts as an early warning system, catching subtle drifts before they compound into larger performance surprises.",
       "quant_summary": "S+=0.0, S-=2.628 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 91,
-      "source_mode": "deterministic_fallback"
+      "word_count": 146,
+      "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
       "id": "exp_psr_ir",

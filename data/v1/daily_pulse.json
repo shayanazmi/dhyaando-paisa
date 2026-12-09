@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:17:25Z",
+  "generated_at_utc": "2026-12-09T07:39:10Z",
   "common_amfi_date": "2026-12-08",
   "portfolio": {
     "invested": 29798.7,
@@ -183,14 +183,14 @@
     "nifty50_yf": {
       "ticker": "^NSEI",
       "as_of_date": "2026-12-09",
-      "close": 26035.25,
-      "day_pct": 0.39
+      "close": 25918.7,
+      "day_pct": -0.06
     },
     "india_vix_yf": {
       "ticker": "^INDIAVIX",
       "as_of_date": "2026-12-09",
-      "close": 14.41,
-      "day_pct": -0.12
+      "close": 14.39,
+      "day_pct": -0.26
     },
     "vix_regime": "calm"
   },

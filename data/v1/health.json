@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:17:33Z",
-  "overall_status": "degraded",
+  "generated_at_utc": "2026-12-09T07:39:41Z",
+  "overall_status": "healthy",
   "providers": {
     "amfi": {
       "provider": "amfi",
@@ -33,21 +33,37 @@
     },
     "rss": {
       "provider": "rss",
-      "status": "degraded",
+      "status": "healthy",
       "feeds_total": 23,
       "feeds_failed": [
+        "et_mf",
         "bs_markets"
       ],
-      "items_kept": 22
+      "items_kept": 22,
+      "categories_expected": [
+        "official_regulatory",
+        "indian_business_mf",
+        "india_world_news",
+        "global_macro",
+        "tech_auto_innovation"
+      ],
+      "categories_missing": [],
+      "category_counts": {
+        "official_regulatory": 3,
+        "indian_business_mf": 6,
+        "india_world_news": 5,
+        "global_macro": 3,
+        "tech_auto_innovation": 5
+      }
     },
     "nvidia_nim": {
       "provider": "nvidia_nim",
-      "model": "meta/llama-3.3-70b-instruct",
-      "status": "degraded",
+      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "status": "healthy",
       "api_key_configured": true,
       "calls_used": 8,
-      "nim_grounded_count": 0,
-      "fallback_count": 13
+      "nim_grounded_count": 4,
+      "fallback_count": 9
     }
   },
   "qual_meta_freshness": {
@@ -57,8 +73,8 @@
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 59.56,
-    "initial_bundle_gzip_kb": 16.4,
+    "initial_bundle_raw_kb": 60.89,
+    "initial_bundle_gzip_kb": 16.85,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
     "history_raw_kb": 160.52,
@@ -74,16 +90,16 @@
         "gzip_bytes": 4462
       },
       "news.json": {
-        "raw_bytes": 13189,
-        "gzip_bytes": 4913
+        "raw_bytes": 13364,
+        "gzip_bytes": 4854
       },
       "explanations.json": {
-        "raw_bytes": 14747,
-        "gzip_bytes": 4835
+        "raw_bytes": 15932,
+        "gzip_bytes": 5360
       },
       "health.json": {
-        "raw_bytes": 2247,
-        "gzip_bytes": 760
+        "raw_bytes": 2246,
+        "gzip_bytes": 756
       },
       "history_series.json": {
         "raw_bytes": 164372,
