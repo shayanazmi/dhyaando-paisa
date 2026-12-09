@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T07:39:17Z",
+  "generated_at_utc": "2026-12-09T13:33:30Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,148 +10,166 @@
   },
   "items": [
     {
-      "id": "news_23f766af6318",
+      "id": "news_db2bff8459fa",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
-      "summary": "Report of the Expert Committee on Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE) on Quantum Technology",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64154",
-      "published_utc": "2026-12-09T13:00:00Z"
+      "title": "Second Meeting of Payments Regulatory Board",
+      "summary": "The second meeting of the Payments Regulatory Board (PRB) was held today in Mumbai under the Chairmanship of Shri Sanjay Malhotra, Governor. The Board took note of the major policy changes in payment systems, developments in domestic and c…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
+      "published_utc": "2026-12-09T18:30:00Z"
     },
     {
-      "id": "news_337faa7fa87e",
+      "id": "news_810682ab9165",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahme…",
-      "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gujarat Rajya Karmachari Co-op. Bank Ltd., Ahmedabad, vide Directive No. AMD.DOS.SSM.No.S1057/11-04-083/2025-2026…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64153",
-      "published_utc": "2026-12-09T12:10:00Z"
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series VII due on De…",
+      "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated September 30, 2019 (SGB 2019-20 Series VII - Issue date December 10, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from th…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64161",
+      "published_utc": "2026-12-09T17:35:00Z"
     },
     {
-      "id": "news_6a36bcd7a6e7",
+      "id": "news_d672c69dfecd",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led i…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "published_utc": "2026-12-09T07:39:16Z"
+      "title": "Oof, tech really got expensive this year",
+      "summary": "In the early part of 2026, the Mac Mini was such a deal that it became hard to find. AI fanatics were buying them in droves, on a whim, using them to set up experimental OpenClaw machines. At $599 for the base model, it was hard to beat. B…",
+      "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes",
+      "published_utc": "2026-12-09T13:33:30Z"
     },
     {
-      "id": "news_00fad7f64088",
+      "id": "news_cfac21210ead",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-      "summary": "SEBI and WhatsApp strengthen collaboration on investment scams awareness; WhatsApp launches Scam Alert",
-      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-and-whatsapp-strengthen-collaboration-on-investment-scams-awareness-whatsapp-launches-scam-alert_106149.html",
-      "published_utc": "2026-12-09T07:39:13Z"
+      "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "summary": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "url": "https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+      "published_utc": "2026-12-09T13:33:26Z"
     },
     {
-      "id": "news_26864fa44926",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "What is India’s fifth-generation fighter aircraft project, and what is its timeline? | Explained",
-      "summary": "This is the first time a private-sector-led consortium has been selected to develop prototypes of an Indian fighter aircraft; prototypes must undergo 1,800 test flights within 7 years; production is slated to begin by 2035",
-      "url": "https://www.thehindu.com/news/national/what-is-indias-fifth-generation-fighter-aircraft-project-and-what-is-its-timeline-explained/article71794354.ece",
-      "published_utc": "2026-12-09T07:32:44Z"
-    },
-    {
-      "id": "news_105517124e8c",
+      "id": "news_d317a7f6ef30",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "Sensex today | Stock Market Live: Sensex up 100 pts, Nifty near 25,900; Eternal shares up 6%",
-      "summary": "Sensex, Nifty, Share Prices Live: Equity benchmarks Sensex and Nifty traded higher on Wednesday morning, ahead of the US Federal Reserve's policy decision due after market hours.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9-december-2026/article71791091.ece",
-      "published_utc": "2026-12-09T07:22:38Z"
+      "title": "Markets end marginally higher amid volatility ahead of Fed policy decision",
+      "summary": "The Nifty 50 gained 28.75 points, or 0.11%, to close at 25,963.35, while the BSE Sensex advanced 105.51 points, or 0.13%, to settle at 84,512.45",
+      "url": "https://www.thehindubusinessline.com/markets/markets-end-marginally-higher-amid-volatility-ahead-of-fed-policy-decision/article71795609.ece",
+      "published_utc": "2026-12-09T13:25:25Z"
     },
     {
-      "id": "news_c661f581475c",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Income tax cuts, GST 2.0, 8th Pay Commission: Kotak Mutual Fund lists 6 sectors set for ₹10 lakh crore consumption boost",
-      "summary": "Kotak Mutual Fund’s Annual Market Outlook 2027 projects a ₹10.1 lakh crore consumption boost from income tax rate cuts, GST 2.0 and 8th Pay Commission. The report identifies six sectors that could benefit from this policy-led consumption b…",
-      "url": "https://www.livemint.com/money/personal-finance/income-tax-cuts-gst-2-0-8th-pay-commission-kotak-mutual-fund-lists-6-sectors-set-for-10-lakh-crore-consumption-boost-11796791894010.html",
-      "published_utc": "2026-12-09T07:18:06Z"
-    },
-    {
-      "id": "news_62417bfb24c9",
+      "id": "news_51d7e86193dc",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "State’s civil aviation policy ensures all airports active in Karnataka: Minister M.B. Patil",
-      "summary": "Heavy and Medium Industries Minister M.B. Patil said airline companies are enthusiastic about operating flights as long as the UDAN scheme is active",
-      "url": "https://www.thehindu.com/news/national/karnataka/states-civil-aviation-policy-ensures-all-airports-active-in-karnataka-minister-mb-patil/article71792055.ece",
-      "published_utc": "2026-12-09T07:13:01Z"
+      "title": "Coast Guards of India, Oman discuss ways to bolster maritime cooperation",
+      "summary": "The discussions also underscored the need to bolster interoperability and advance coordinated efforts to ensure maritime safety and security in the Arabian Sea, says officials",
+      "url": "https://www.thehindu.com/news/national/coast-guards-of-india-oman-discuss-ways-to-bolster-maritime-cooperation/article71795718.ece",
+      "published_utc": "2026-12-09T13:21:18Z"
     },
     {
-      "id": "news_5491f2dc4e4e",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "What's driving Microsoft's latest stock market rally?",
-      "summary": "Microsoft shares gained nearly 4% as technology stocks rebounded. Renewed software buying, an AI regulatory push, increased institutional investment and collaboration with Nvidia and OpenAI boosted investor optimism.",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/whats-driving-microsofts-latest-stock-market-rally/slideshow/136583951.cms",
-      "published_utc": "2026-12-09T07:09:40Z"
-    },
-    {
-      "id": "news_b0e15a6a540e",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "XAT 2027 Registration Deadline Extended to December 11, 2026",
-      "summary": "Jamshedpur (Jharkhand) [India], December 8: The registration deadline for XAT 2027 has been extended to December 11, 2026. The earlier last date to apply was December 6, 2026. Registrations opened on July 15, 2026, and the extension gives…",
-      "url": "https://thewire.in/ptiprnews/xat-2027-registration-deadline-extended-to-december-11-2026",
-      "published_utc": "2026-12-09T06:49:28Z"
-    },
-    {
-      "id": "news_b357f9122cad",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "South Korea’s governing party files motion to impeach chief justice",
-      "summary": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
-      "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-      "published_utc": "2026-12-09T06:46:52Z"
-    },
-    {
-      "id": "news_e5a33ef2fff1",
+      "id": "news_a8115e9e6930",
       "category": "indian_business_mf",
       "source": "The Hindu Business",
-      "title": "Sensex jumps 422 points, Nifty reclaims 26,000 mark on buying in IT, banking shares",
-      "summary": "The 30-share BSE Sensex jumped 422.28 points, or 0.50%, to 84,829.22 in morning trade; The 50-share NSE Nifty climbed 76.10 points, or 0.29%, to 26,011.15",
-      "url": "https://www.thehindu.com/business/markets/sensex-jumps-422-points-nifty-reclaims-26000-mark-on-buying-in-it-banking-shares/article71794233.ece",
-      "published_utc": "2026-12-09T05:22:04Z"
+      "title": "VECV targets 15% heavy-duty truck market share, bets on new Eicher range",
+      "summary": "Eicher launches Pro 7000 Series heavy duty trucks for long-haul ecommerce, logistics segments",
+      "url": "https://www.thehindu.com/business/Industry/vecv-targets-15-heavy-duty-truck-market-share-bets-on-new-eicher-range/article71795578.ece",
+      "published_utc": "2026-12-09T13:20:31Z"
     },
     {
-      "id": "news_42a3b2523bb2",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Mutual fund industry’s push to cut fixed costs runs into depository resistance",
-      "summary": "Costs such as KYC fees, depository fees and transaction platform charges are fixed in nature. They are levied for each investor onboarded or transaction processed, regardless of the amount invested or the size of the mutual fund scheme.",
-      "url": "https://www.livemint.com/news/mutual-fund-industry-s-push-to-cut-fixed-costs-runs-into-depository-resistance-11796722044074.html",
-      "published_utc": "2026-12-09T03:30:47Z"
+      "id": "news_8b8702492245",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Meghalaya Assembly passes resolution to ratify 132nd Constitutional Amendment",
+      "summary": "The amendment has two components: 50 per cent increase in number of seats in the LS and state assemblies, and reservation of one-third of the seats for women in Parliament and state legislatures",
+      "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-assembly-passes-resolution-to-ratify-132nd-constitutional-amendment/article71795435.ece",
+      "published_utc": "2026-12-09T13:18:34Z"
     },
     {
       "id": "news_322452d54897",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
       "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
       "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "published_utc": "2026-12-09T03:01:08Z"
+      "published_utc": "2026-12-09T13:10:34Z"
     },
     {
-      "id": "news_b01b9b6b8a6f",
+      "id": "news_ddeb8a733219",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The creator of Pokémon Go has built an AI model that mirrors the real world Niantic Spatial has unvei…",
+      "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+      "published_utc": "2026-12-09T13:10:00Z"
+    },
+    {
+      "id": "news_737e601287cb",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Integrated Policy or AYUSH-First Healthcare? Minister Accused of Overstepping Regulators’ Autonomy",
+      "summary": "As per a report, the AYUSH Ministry took charge of a meeting that was supposed to be conducted by the three autonomous regulatory bodies.",
+      "url": "https://thewire.in/health/integrated-policy-or-ayush-first-healthcare-minister-accused-of-overstepping-regulators-autonomy",
+      "published_utc": "2026-12-09T13:03:35Z"
+    },
+    {
+      "id": "news_8cf637980663",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Air pollution kills 3,300 a year in Bosnia as winter smog rivals New Delhi",
+      "summary": "Toxic air costs over a fifth of GDP and stunts children’s lung growth, warn Bosnia’s Human Rights Ombudsman and UNDP.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/air-pollution-kills-3300-a-year-in-bosnia-as-winter-smog-rivals-new-delhi?traffic_source=rss",
+      "published_utc": "2026-12-09T13:02:49Z"
+    },
+    {
+      "id": "news_969a624dec26",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Iran in public shutdown over flu outbreak and gas shortages",
+      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-09T12:49:43Z"
+    },
+    {
+      "id": "news_18ea6b7ced0a",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "CBDT to share income-tax data of PPF, Sukanya Samriddhi holders with DEA: Will interest rates or tax benefits change?",
+      "summary": "CBDT has allowed income-tax data of PPF and Sukanya Samriddhi account holders to be shared with the DEA. Here's what the move means for investors.",
+      "url": "https://www.livemint.com/money/cbdt-to-share-income-tax-data-of-ppf-sukanya-samriddhi-holders-with-dea-will-interest-rates-or-tax-benefits-change-11796817947381.html",
+      "published_utc": "2026-12-09T12:49:00Z"
+    },
+    {
+      "id": "news_c4a4c6495ae1",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Bank of India among 10 stocks hitting 52-week highs; stock rallies up to 25% in a month",
+      "summary": "Ten BSE 200 stocks, including Bank of India, Bosch and Eternal, hit fresh 52-week highs on Wednesday. Bank of India led monthly gains with a nearly 25% rally.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/bank-of-india-among-10-stocks-hitting-52-week-highs-stock-rallies-up-to-25-in-a-month/slideshow/136593019.cms",
+      "published_utc": "2026-12-09T12:13:34Z"
+    },
+    {
+      "id": "news_4cec8a3419ee",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "published_utc": "2026-12-08T23:06:51Z"
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "summary": "It’s been a season of hype for physical AI, but Reflection Robotics took a quieter approach. The team closed a $12 million seed round in July, co-led by Cota Capital and Fusion Fund, with plans to train a deep-learning model that could be…",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+      "published_utc": "2026-12-09T12:00:00Z"
     },
     {
-      "id": "news_65db35145d0c",
+      "id": "news_a8502b6b4d77",
       "category": "tech_auto_innovation",
       "source": "Motor1",
-      "title": "Mercedes-AMG C53 Electric Revealed With 671 HP And Fake Gearshifts",
-      "summary": "The electric sports sedan hits 60 mph in 3.1 seconds and even mimics the sound of an AMG six-cylinder engine.",
-      "url": "https://www.motor1.com/news/818107/mercedes-amg-c53-ev-horsepower-price-details-revealed/",
-      "published_utc": "2026-12-08T23:01:00Z"
+      "title": "2027 Mazda CX-50 Gets More Hybrid Power, A Cheaper Turbo Version, And A Hybrid Off-Road Trim",
+      "summary": "The CX-50 receives a few tweaks for 2027, but in typical Mazda fashion, this isn't really a facelift.",
+      "url": "https://www.motor1.com/news/818185/2027-mazda-cx50-specs-price/",
+      "published_utc": "2026-12-09T11:30:00Z"
+    },
+    {
+      "id": "news_3045172e7652",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Woman wins capital gains tax relief: She sold her wedding gold and equity shares to buy her ₹7.5-crore Ooty bungalow",
+      "summary": "The Visakhapatnam Income Tax Appellate Tribunal granted a woman Section 54F capital gains tax relief after she bought a single Ooty bungalow from three co-owners.&nbsp;",
+      "url": "https://www.livemint.com/news/india/woman-wins-capital-gains-tax-relief-she-sold-her-wedding-gold-and-equity-shares-to-buy-her-7-5-crore-ooty-bungalow-11796803254606.html",
+      "published_utc": "2026-12-09T08:11:57Z"
     },
     {
       "id": "news_41903d8d5345",
@@ -163,33 +181,6 @@
       "published_utc": "2026-12-08T19:44:47Z"
     },
     {
-      "id": "news_7c806b5a579b",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile…",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "published_utc": "2026-12-08T17:00:00Z"
-    },
-    {
-      "id": "news_a381ac59b7e2",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-08T16:56:50Z"
-    },
-    {
-      "id": "news_288df00adfbd",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "summary": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-08T11:13:22Z"
-    },
-    {
       "id": "news_bae9ea290919",
       "category": "global_macro",
       "source": "US Federal Reserve Press",
@@ -197,6 +188,15 @@
       "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "published_utc": "2026-11-24T19:00:00Z"
+    },
+    {
+      "id": "news_db724c781e45",
+      "category": "global_macro",
+      "source": "US Federal Reserve Press",
+      "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+      "published_utc": "2026-11-18T19:00:00Z"
     },
     {
       "id": "news_27d6e721c2ed",

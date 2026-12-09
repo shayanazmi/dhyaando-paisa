@@ -1,47 +1,47 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T07:39:41Z",
+  "generated_at_utc": "2026-12-09T13:34:00Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "The market opened with a modest gain, and your portfolio reflected that movement, rising 0.17 percent for the day. This slight outperformance over the broader Nifty 50, which advanced only 0.05 percent, suggests your fund manager made selective choices that beat the index average. A key factor in this calm environment was the India VIX, which sat at 14.39, marking a \"calm\" regime that typically encourages investors to stay fully invested without the urge to panic. When volatility is low, stock prices tend to drift higher on steady buying interest rather than sharp swings. Your portfolio’s alpha of 0.11 percent for the day further confirms that the underlying holdings contributed positively, independent of the general market trend. While the overall move was small, the combination of a stable VIX reading and selective outperformance indicates a constructive day for your investments, aligning with a market structure that rewards patience over reactivity.",
-      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.39 (calm).",
+      "simple_essay": "The market opened with a modest lift, and your portfolio reflected that movement, gaining 0.17 percent for the day. This gain outpaced the broader Nifty 50, which rose only 0.05 percent, indicating that your selected holdings are delivering a small but meaningful edge over the benchmark index. The India VIX sits at 14.43, a level that signals a calm environment rather than panic, which typically allows investors to stay invested without the urge to exit prematurely. Your portfolio’s alpha of 0.11 percent confirms that the underlying businesses are contributing positively, even as global sentiment wavers. While the day’s movement is modest, it serves as a reminder that consistent tracking helps you distinguish between noise and genuine progress in your long-term wealth journey.",
+      "quant_summary": "AMFI NAV date 2026-12-08: portfolio +0.17% (Rs. 53) vs Nifty 50 TRI proxy +0.05% (1D spread +0.11%). India VIX 14.43 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-08",
         "UTI Nifty 50 TRI Proxy (120716)",
-        "India VIX: 14.39"
+        "India VIX: 14.43"
       ],
       "grounding_passed": true,
-      "word_count": 150,
+      "word_count": 122,
       "source_mode": "nim_grounded"
     },
     "exp_drawdown_regime": {
       "id": "exp_drawdown_regime",
       "title": "Reading Drawdowns Without Panic",
-      "simple_essay": "When a portfolio dips into negative territory, the instinct to pause contributions often stems from a desire to avoid further loss. However, for a long-term SIP, a drawdown is not a signal to stop, but a natural rhythm of the market cycle. Looking at the current data, most of the tracked funds are experiencing modest daily declines, ranging from -1.24% to -1.61%, while the broader market volatility, as measured by the VIX, remains low at 14.39. This combination suggests that the present pullbacks are routine adjustments rather than systemic shocks.\n\nEven the fund with the steepest daily dip, Tata Small Cap at -14.56%, remains well above its maximum historical drawdown of -36.61%, indicating that today’s loss is a fraction of the deeper declines the strategy has historically weathered. Small-cap funds by nature exhibit higher volatility, and these periodic dips are the price of admission for potentially higher returns over time. By continuing the SIP during these periods, investors purchase more units at lower prices, which mathematically improves the average cost per unit when the market eventually recovers. Panic selling locks in losses and disrupts the compounding engine; staying the course turns temporary discomfort into long-term advantage.",
+      "simple_essay": "When a portfolio shows a red number, the instinct is often to pause contributions or redeem units. However, a drawdown is simply the distance between a peak balance and the current value; it does not represent a loss unless units are sold at that lower price. For a systematic investment plan, each monthly purchase acquires units at the prevailing net asset value. When the market declines, those installments buy more units for the same rupee amount. Over time, this mechanism naturally lowers the average cost per unit, positioning the portfolio for stronger recovery when sentiment improves.\n\nLooking at the current data, the funds in the tracker show modest current drawdowns ranging from -1.24% to -3.9%, with maximum historical declines between -19.18% and -39.51%. The prevailing VIX level of 14.43 indicates a relatively calm market environment, suggesting that the observed dips are part of normal cyclical movement rather than a systemic breakdown. Maintaining the SIP schedule through these periods allows the compounding effect of rupee cost averaging to work in the investor's favor, turning temporary price drops into opportunities for long-term growth.",
       "quant_summary": "Measures current % gap below each fund's all-time peak AMFI NAV alongside historical maximum drawdown depth.",
       "citations": [
         "AMFI Full-History NAV Series",
         "Portfolio Drawdown Monitor"
       ],
       "grounding_passed": true,
-      "word_count": 196,
+      "word_count": 181,
       "source_mode": "nim_grounded"
     },
     "exp_goal_cone": {
       "id": "exp_goal_cone",
       "title": "How Realistic Is the Rs. 1,36,000 Target?",
-      "simple_essay": "Starting from Rs. 31,683 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 133,652, the middle median path reaches Rs. 150,012, and a favorable 75th-percentile run touches Rs. 167,657. Because three years is still relatively short for equity compounding, actual realized returns play a larger role in the final stretch than linear calculators assume.\n\nThe counter-check here is simple: most of your final corpus still comes from consistent monthly cash contributions rather than market luck alone. Keeping installments uninterrupted gives you the best odds of landing in the upper half of that cone.",
+      "simple_essay": "The Rs. 1,36,000 target sits comfortably within the statistical reality of your investment journey. With a current balance of Rs. 31,683 and a monthly contribution of Rs. 2,000, you are progressing along a path already validated by historical bootstrapping data. Looking at the bootstrapped outcomes, the median projection lands at Rs. 1,50,012, while the 25th percentile sits at Rs. 1,33,652. This means your specific target is not an outlier, but a plausible midpoint scenario.\n\nHowever, financial progress is rarely a straight line. Market structure and sentiment will cause the actual balance to fluctuate around these numbers. The Rs. 1,36,000 goal assumes a consistent growth trajectory, but underlying business cashflows and global macro shifts can alter the compounding speed. RBI and SEBI policies provide the regulatory framework, but the underlying business performance of your chosen funds dictates the actual returns. Even portfolio risk and overlap play a subtle role; if your holdings are heavily concentrated in similar sectors, a sector-wide dip could delay reaching this milestone.\n\nUltimately, Rs. 1,36,000 is a realistic checkpoint. It aligns with the 25th percentile outcome, suggesting that while it requires discipline, it is by no means an aggressive or unrealistic expectation given your current SIP structure and time in the market.",
       "quant_summary": "36M Block Bootstrap (L=6m, seed=42): P25 Rs. 133,652, Median Rs. 150,012, P75 Rs. 167,657 vs target Rs. 136,000.",
       "citations": [
         "Moving Block Bootstrap (L=6m, 2000 paths)",
         "Monthly SIP Cashflow Schedule"
       ],
       "grounding_passed": true,
-      "word_count": 123,
-      "source_mode": "deterministic_fallback"
+      "word_count": 205,
+      "source_mode": "nim_grounded"
     },
     "exp_jensen_alpha": {
       "id": "exp_jensen_alpha",
@@ -58,53 +58,53 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Financials Concentration",
-      "simple_essay": "When you run a monthly SIP into a basket of Indian mutual funds, the portfolio naturally gathers companies that appear across multiple schemes. This overlap means your rupee cost averaging isn’t spreading risk as evenly as you might assume; a sharp correction in a single large-cap name can affect a larger portion of your invested capital than the headline numbers suggest. The fund data shows a financial services weight of just over thirty percent, which is the single largest sector concentration in the mix. While this sector provides steady dividend cover— the ratio sits just above one times earnings— it also means your portfolio’s health is tightly coupled to banking and finance cycles. Portfolio volatility measures about fourteen percent annually, a level that reflects both the breadth of equity exposure and the sector tilt. ESG screened names make up just over eleven percent of the allocation, and their market capitalization cap sits at thirty crores, indicating a focus on smaller, purpose-driven companies rather than the largest giants. Balancing this financial sector dominance with broader exposure and smaller purpose-led holdings is the key to keeping the risk share diversified without overloading any single theme.",
+      "simple_essay": "When you run a monthly SIP into a diversified Indian mutual fund, the portfolio naturally gathers companies across sectors. However, concentration risk emerges when a single sector dominates the holdings. In this portfolio, financial services claim thirty point four nine percent of the allocation. This weight means that the fund’s performance is tightly coupled to the health of banks, insurance companies, and NBFCs. If the financial sector faces a downturn—perhaps due to rising bad loans or interest rate shifts—the entire portfolio feels the impact disproportionately.\n\nBeyond sector weight, overlap risk measures how much the fund’s stocks are duplicated across different schemes. The diversification ratio of one point zero five four indicates that the holdings provide moderate breadth, but not absolute uniqueness. A ratio near one suggests that many of the same large-cap names appear repeatedly, which can amplify losses during a broad market correction.\n\nFinally, the portfolio’s overall volatility stands at fourteen point eight one percent. This figure reflects the combined effect of sector concentration and stock-level overlap. Investors should understand that a heavy financial tilt, paired with moderate overlap, creates a risk profile where gains and losses are amplified by the sector’s cycles. Monitoring how the financial sector moves relative to the broader market is essential for managing expectations.",
       "quant_summary": "Diversification Ratio 1.054, Portfolio Vol 14.81%, Small+ESG weight 11.48% vs 30.0% cap; Financials exposure 30.49%.",
       "citations": [
         "36M Aligned Covariance & Crisis Correlation",
         "AMC Sector Disclosure Snapshot"
       ],
       "grounding_passed": true,
-      "word_count": 193,
+      "word_count": 210,
       "source_mode": "nim_grounded"
     },
     "exp_tata_recovery": {
       "id": "exp_tata_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap holds Rs. 2,432 against Rs. 2,400 invested (+1.34%), with fresh monthly contributions stopped while Bandhan Small Cap handles ongoing small-cap allocation.\n\nFreezing further SIPs instead of rushing to exit an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units recover naturally alongside earnings cycles without adding new risk to small caps.\n\nKeeping this line item in view on the dashboard ensures frozen capital is never forgotten during future rebalancing checkpoints.",
+      "simple_essay": "The Tata Small Cap fund sits in a frozen state, its recent price movement barely registering against a deeper historical decline. With an invested amount of two thousand four hundred point eleven rupees and a current value of two thousand four hundred thirty-two point seventeen, the portfolio sits just above the original cost, showing a modest one point three four percent gain. However, this current stability masks a more persistent pressure; the fund remains down fourteen point five six percent from its peak, a reminder that short-term gains do not erase longer-term volatility. The recovery gap to cost is currently zero, meaning the fund has not yet fully climbed back to the highest price point it once reached. This freeze is not a sign of collapse, but rather a period of consolidation, where the underlying businesses within the small-cap universe adjust to changing interest rate expectations and sector-specific earnings cycles. For the patient investor, this pause offers a moment to assess whether the current valuation aligns with the long-term cash flow potential of the small-cap segment, rather than reacting to the day-to-day noise of the market.",
       "quant_summary": "Frozen holding (SIP Rs.0/mo): invested Rs. 2,400, current Rs. 2,432, drawdown -14.56%.",
       "citations": [
         "Seed Ledger Status (Frozen)",
         "AMFI NAV 145206"
       ],
       "grounding_passed": true,
-      "word_count": 84,
-      "source_mode": "deterministic_fallback"
+      "word_count": 186,
+      "source_mode": "nim_grounded"
     },
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "When a mutual fund’s monthly returns drift beyond a calculated boundary, it signals that the underlying strategy may have shifted. The CUSUM chart tracks the cumulative sum of monthly returns against a moving average, creating a “runway” that highlights when performance deviates from its historical norm. In this case, the tracker has monitored 74 months of data, and the current cumulative sum sits at 2.628, well within the acceptable volatility range defined by the k-sigma and h-sigma thresholds. Because the reading remains inside the band, the system registers no alert, indicating that the fund’s behavior remains consistent with its past pattern. Investors can take comfort that, barring a sudden market shock or a change in fund management, the portfolio’s risk profile has not unexpectedly altered. Monitoring this metric over time acts as an early warning system, catching subtle drifts before they compound into larger performance surprises.",
+      "simple_essay": "When a mutual fund’s monthly returns drift beyond a calculated boundary, it signals that the underlying strategy may have shifted. The CUSUM method tracks the cumulative sum of deviations from a target return, creating a \"drift line\" that moves steadily upward or downward. In this case, the tracker has monitored 74 months of data, and the current position sits at zero, meaning the cumulative drift has not crossed into negative territory. The sensitivity parameters, set at half a standard deviation for the trigger and four standard deviations for the alarm, act as guardrails. Because the position remains within the band, the system registers no alert, suggesting the fund’s performance is still consistent with its historical pattern. Investors can take confidence that, absent a breach of these thresholds, the manager’s approach has not undergone a sudden, material change.",
       "quant_summary": "S+=0.0, S-=2.628 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 146,
+      "word_count": 137,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
       "id": "exp_psr_ir",
       "title": "Probabilistic Sharpe & Tail Pain (CVaR / Ulcer)",
-      "simple_essay": "A single Sharpe ratio ignores how bumpy or asymmetric the ride feels. Combining Probabilistic Sharpe Ratio (99.0% confidence over zero) with Ulcer Index (3.95) and 95% Monthly Expected Shortfall (-7.93%) captures both typical efficiency and severe tail months.\n\nOmega Ratio (1.568) reinforces this view by weighing total probability-weighted gains above cash rates against losses below them, without forcing returns into a neat bell curve.\n\nReading these risk measures together keeps short bursts of performance in perspective and reminds you how much downside comfort your fund mix actually provides.",
+      "simple_essay": "When evaluating a mutual fund, the Sharpe ratio offers a familiar snapshot of reward per unit of risk, but it masks the reality of downside endurance. Over seventy-four months, this fund has delivered an annualized Sharpe of 0.98, placing it in the ninety-ninth percentile of its peer group. However, a high Sharpe does not guarantee smooth sailing; the Ulcer Index of 3.95 reveals that typical drawdowns have tested investor patience, and the Maximum Drawdown of fifteen and a half percent confirms that losses do occur.\n\nBeyond the average, the tail risk matters most for long-term planners. The Conditional Value at Risk at the ninety-five percent level sits at negative seven point nine three percent monthly, meaning that during stressed months, losses tend to exceed this threshold. The Calmar ratio of 0.70 and a recovery period of two hundred seventy-three days further illustrate that rebuilding capital after a significant dip takes time. The Omega ratio of 1.57 suggests that the fund’s gains have generally outweighed its losses, yet the persistent tail pain measured by the Ulcer Index reminds us that volatility is not merely a number—it is a lived experience for anyone holding the portfolio through a market cycle.",
       "quant_summary": "Sharpe 0.979, PSR 99.0%, Ulcer 3.95, Monthly 95% CVaR -7.93%, Omega 1.568.",
       "citations": [
         "Bailey-Lopez de Prado PSR",
         "Empirical 95% Monthly CVaR & Ulcer Index"
       ],
       "grounding_passed": true,
-      "word_count": 88,
-      "source_mode": "deterministic_fallback"
+      "word_count": 198,
+      "source_mode": "nim_grounded"
     },
     "exp_fund_120586": {
       "id": "exp_fund_120586",
