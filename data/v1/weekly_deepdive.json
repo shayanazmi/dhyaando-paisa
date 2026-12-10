@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-09T04:13:59Z",
-  "common_amfi_date": "2026-12-08",
+  "generated_at_utc": "2026-12-10T19:23:12Z",
+  "common_amfi_date": "2026-12-09",
   "structural": {
     "allocation_drift": [
       {
         "scheme_code": "120586",
         "short_name": "ICICI Large Cap",
-        "actual_weight_pct": 54.43,
+        "actual_weight_pct": 54.33,
         "target_weight_pct": 50.0,
-        "drift_pct": 4.43
+        "drift_pct": 4.33
       },
       {
         "scheme_code": "118989",
         "short_name": "HDFC Mid Cap",
-        "actual_weight_pct": 34.1,
+        "actual_weight_pct": 34.16,
         "target_weight_pct": 20.0,
-        "drift_pct": 14.1
+        "drift_pct": 14.16
       },
       {
         "scheme_code": "147946",
@@ -33,16 +33,16 @@
         "drift_pct": -13.1
       }
     ],
-    "smallcap_esg_weight_pct": 11.48,
+    "smallcap_esg_weight_pct": 11.51,
     "smallcap_esg_cap_pct": 30.0,
     "smallcap_esg_within_cap": true,
     "tata_small_cap_recovery": {
       "scheme_code": "145206",
       "status": "frozen",
       "invested": 2400.11,
-      "current": 2432.17,
-      "pnl_pct": 1.34,
-      "drawdown_from_peak_pct": -14.56,
+      "current": 2445.25,
+      "pnl_pct": 1.88,
+      "drawdown_from_peak_pct": -14.1,
       "recovery_gap_to_cost_inr": 0.0
     },
     "qualitative_flags": [
@@ -79,32 +79,32 @@
     ]
   },
   "statistical_suite": {
-    "twr_ann_pct": 21.4,
-    "xirr_pct": 7.84,
-    "twr_xirr_divergence_pct": -13.56,
+    "twr_ann_pct": 21.41,
+    "xirr_pct": 7.88,
+    "twr_xirr_divergence_pct": -13.53,
     "goal_cone": {
       "target_corpus_inr": 136000.0,
       "horizon_months": 36,
-      "current_corpus_inr": 31682.96,
+      "current_corpus_inr": 31699.11,
       "monthly_sip_inr": 2000.0,
       "deterministic": {
         "p25_rate_pct": 9.18,
         "median_rate_pct": 13.23,
         "p75_rate_pct": 16.68,
-        "p25_corpus_inr": 123309.0,
-        "median_corpus_inr": 132798.0,
-        "p75_corpus_inr": 141299.0
+        "p25_corpus_inr": 123330.0,
+        "median_corpus_inr": 132822.0,
+        "p75_corpus_inr": 141325.0
       },
       "bootstrap": {
         "horizon_months": 36,
         "block_length": 6,
         "n_boot": 2000,
         "seed": 42,
-        "p10_inr": 119197.0,
-        "p25_inr": 133652.0,
-        "median_inr": 150012.0,
-        "p75_inr": 167657.0,
-        "p90_inr": 186797.0,
+        "p10_inr": 119235.0,
+        "p25_inr": 133724.0,
+        "median_inr": 150088.0,
+        "p75_inr": 167704.0,
+        "p90_inr": 186930.0,
         "paths_sample_count": 74,
         "reason": null
       },
@@ -112,36 +112,36 @@
     },
     "jensen_alpha_hac": {
       "months": 74,
-      "alpha_ann_pct": 6.46,
+      "alpha_ann_pct": 6.45,
       "beta": 0.908,
-      "t_stat_hac": 2.994,
+      "t_stat_hac": 2.987,
       "p_value_hac": 0.0028,
-      "r_squared": 0.8872,
+      "r_squared": 0.8868,
       "significant_5pct": true,
       "reason": null
     },
     "psr_ir": {
       "months": 74,
-      "sharpe_ann": 0.979,
+      "sharpe_ann": 0.98,
       "psr_pct": 99.0,
-      "information_ratio": 1.095,
-      "tracking_error_pct": 5.01,
+      "information_ratio": 1.093,
+      "tracking_error_pct": 5.02,
       "reason": null
     },
     "timing": {
       "months": 74,
       "tm_gamma": -0.923,
-      "tm_p_value": 0.0324,
+      "tm_p_value": 0.0326,
       "hm_gamma": -0.183,
-      "hm_p_value": 0.1006,
+      "hm_p_value": 0.1016,
       "reason": null
     },
     "tail_drawdown": {
       "ulcer_index": 3.95,
-      "calmar_3y": 0.697,
+      "calmar_3y": 0.699,
       "calmar_note": null,
-      "cvar_95_monthly_pct": -7.93,
-      "omega_ratio": 1.568,
+      "cvar_95_monthly_pct": -7.94,
+      "omega_ratio": 1.569,
       "max_dd_pct": -15.5,
       "recovery_days": 273,
       "reason": null
@@ -149,7 +149,7 @@
     "cusum": {
       "months": 74,
       "s_pos": 0.0,
-      "s_neg": 2.628,
+      "s_neg": 2.666,
       "k_sigma": 0.5,
       "h_sigma": 4.0,
       "alert": false,
@@ -164,18 +164,18 @@
         {
           "scheme_code": "120586",
           "short_name": "ICICI Large Cap",
-          "weight_pct": 54.42,
+          "weight_pct": 54.33,
           "ann_vol_pct": 14.52,
-          "mcr_ann_pct": 14.06,
-          "ccr_pct": 51.67
+          "mcr_ann_pct": 14.07,
+          "ccr_pct": 51.59
         },
         {
           "scheme_code": "118989",
           "short_name": "HDFC Mid Cap",
-          "weight_pct": 34.1,
-          "ann_vol_pct": 15.87,
+          "weight_pct": 34.16,
+          "ann_vol_pct": 15.86,
           "mcr_ann_pct": 15.39,
-          "ccr_pct": 35.43
+          "ccr_pct": 35.48
         },
         {
           "scheme_code": "147946",
@@ -189,17 +189,17 @@
           "scheme_code": "148516",
           "short_name": "ICICI ESG",
           "weight_pct": 1.9,
-          "ann_vol_pct": 15.84,
-          "mcr_ann_pct": 15.25,
+          "ann_vol_pct": 15.83,
+          "mcr_ann_pct": 15.24,
           "ccr_pct": 1.96
         },
         {
           "scheme_code": "145206",
           "short_name": "Tata Small Cap",
-          "weight_pct": 7.68,
+          "weight_pct": 7.71,
           "ann_vol_pct": 21.02,
-          "mcr_ann_pct": 16.78,
-          "ccr_pct": 8.7
+          "mcr_ann_pct": 16.77,
+          "ccr_pct": 8.73
         }
       ],
       "crisis_correlation": {
@@ -221,7 +221,7 @@
           [
             1.0,
             0.879,
-            0.649,
+            0.648,
             0.796,
             0.79
           ],
@@ -233,24 +233,24 @@
             0.91
           ],
           [
-            0.649,
+            0.648,
             0.783,
             1.0,
             0.717,
-            0.823
+            0.824
           ],
           [
             0.796,
             0.76,
             0.717,
             1.0,
-            0.609
+            0.61
           ],
           [
             0.79,
             0.91,
-            0.823,
-            0.609,
+            0.824,
+            0.61,
             1.0
           ]
         ],
@@ -262,11 +262,11 @@
       "recent_18m": {
         "months": 18,
         "weights_pct": {
-          "Large Cap (N100)": 66.3,
-          "Midcap 150": 32.4,
+          "Large Cap (N100)": 66.1,
+          "Midcap 150": 32.6,
           "Smallcap 250": 1.4
         },
-        "r_squared": 0.9729
+        "r_squared": 0.9728
       },
       "prior_18m": {
         "months": 18,
@@ -285,40 +285,40 @@
     "120586": {
       "scheme_code": "120586",
       "short_name": "ICICI Large Cap",
-      "cagr_3y_pct": 10.76,
-      "cagr_5y_pct": 12.51,
+      "cagr_3y_pct": 10.7,
+      "cagr_5y_pct": 12.43,
       "jensen_alpha_hac": {
         "months": 86,
-        "alpha_ann_pct": 2.47,
+        "alpha_ann_pct": 2.44,
         "beta": 0.946,
-        "t_stat_hac": 2.454,
-        "p_value_hac": 0.0141,
-        "r_squared": 0.972,
+        "t_stat_hac": 2.418,
+        "p_value_hac": 0.0156,
+        "r_squared": 0.9719,
         "significant_5pct": true,
         "reason": null
       },
       "psr_ir": {
         "months": 167,
         "sharpe_ann": 0.554,
-        "psr_pct": 97.2,
-        "information_ratio": 0.678,
+        "psr_pct": 97.19,
+        "information_ratio": 0.668,
         "tracking_error_pct": 3.03,
         "reason": null
       },
       "timing": {
         "months": 86,
-        "tm_gamma": -0.379,
-        "tm_p_value": 0.0016,
-        "hm_gamma": -0.111,
-        "hm_p_value": 0.0444,
+        "tm_gamma": -0.377,
+        "tm_p_value": 0.0018,
+        "hm_gamma": -0.11,
+        "hm_p_value": 0.0478,
         "reason": null
       },
       "tail_drawdown": {
         "ulcer_index": 6.39,
-        "calmar_3y": 0.288,
+        "calmar_3y": 0.287,
         "calmar_note": null,
         "cvar_95_monthly_pct": -7.53,
-        "omega_ratio": 1.407,
+        "omega_ratio": 1.404,
         "max_dd_pct": -37.3,
         "recovery_days": 298,
         "reason": null
@@ -357,40 +357,40 @@
     "118989": {
       "scheme_code": "118989",
       "short_name": "HDFC Mid Cap",
-      "cagr_3y_pct": 14.4,
-      "cagr_5y_pct": 18.87,
+      "cagr_3y_pct": 14.47,
+      "cagr_5y_pct": 18.84,
       "jensen_alpha_hac": {
         "months": 87,
-        "alpha_ann_pct": 1.91,
+        "alpha_ann_pct": 1.95,
         "beta": 0.915,
-        "t_stat_hac": 1.375,
-        "p_value_hac": 0.1691,
-        "r_squared": 0.9666,
+        "t_stat_hac": 1.404,
+        "p_value_hac": 0.1603,
+        "r_squared": 0.9665,
         "significant_5pct": false,
         "reason": null
       },
       "psr_ir": {
         "months": 167,
-        "sharpe_ann": 0.745,
+        "sharpe_ann": 0.746,
         "psr_pct": 99.22,
-        "information_ratio": 0.154,
+        "information_ratio": 0.164,
         "tracking_error_pct": 3.96,
         "reason": null
       },
       "timing": {
         "months": 87,
-        "tm_gamma": -0.479,
+        "tm_gamma": -0.481,
         "tm_p_value": 0.0001,
-        "hm_gamma": -0.155,
-        "hm_p_value": 0.0194,
+        "hm_gamma": -0.156,
+        "hm_p_value": 0.0182,
         "reason": null
       },
       "tail_drawdown": {
         "ulcer_index": 8.15,
-        "calmar_3y": 0.364,
+        "calmar_3y": 0.366,
         "calmar_note": null,
         "cvar_95_monthly_pct": -8.88,
-        "omega_ratio": 1.779,
+        "omega_ratio": 1.785,
         "max_dd_pct": -39.51,
         "recovery_days": 1047,
         "reason": null
@@ -429,36 +429,36 @@
     "147946": {
       "scheme_code": "147946",
       "short_name": "Bandhan Small Cap",
-      "cagr_3y_pct": 19.85,
-      "cagr_5y_pct": 20.07,
+      "cagr_3y_pct": 19.87,
+      "cagr_5y_pct": 19.93,
       "jensen_alpha_hac": {
         "months": 82,
-        "alpha_ann_pct": 9.86,
+        "alpha_ann_pct": 9.82,
         "beta": 0.716,
-        "t_stat_hac": 2.308,
-        "p_value_hac": 0.021,
-        "r_squared": 0.8405,
+        "t_stat_hac": 2.295,
+        "p_value_hac": 0.0217,
+        "r_squared": 0.8402,
         "significant_5pct": true,
         "reason": null
       },
       "psr_ir": {
         "months": 82,
-        "sharpe_ann": 1.1,
+        "sharpe_ann": 1.101,
         "psr_pct": 99.66,
-        "information_ratio": 0.457,
-        "tracking_error_pct": 10.42,
+        "information_ratio": 0.452,
+        "tracking_error_pct": 10.43,
         "reason": null
       },
       "timing": {
         "months": 82,
-        "tm_gamma": 1.009,
+        "tm_gamma": 1.01,
         "tm_p_value": 0.0,
-        "hm_gamma": 0.354,
-        "hm_p_value": 0.0222,
+        "hm_gamma": 0.356,
+        "hm_p_value": 0.0218,
         "reason": null
       },
       "tail_drawdown": {
-        "ulcer_index": 7.57,
+        "ulcer_index": 7.56,
         "calmar_3y": 0.816,
         "calmar_note": null,
         "cvar_95_monthly_pct": -9.73,
@@ -501,40 +501,40 @@
     "148516": {
       "scheme_code": "148516",
       "short_name": "ICICI ESG",
-      "cagr_3y_pct": 10.53,
-      "cagr_5y_pct": 11.04,
+      "cagr_3y_pct": 10.6,
+      "cagr_5y_pct": 11.09,
       "jensen_alpha_hac": {
         "months": 74,
-        "alpha_ann_pct": 1.32,
+        "alpha_ann_pct": 1.34,
         "beta": 0.823,
-        "t_stat_hac": 0.522,
-        "p_value_hac": 0.6019,
+        "t_stat_hac": 0.533,
+        "p_value_hac": 0.594,
         "r_squared": 0.8081,
         "significant_5pct": false,
         "reason": null
       },
       "psr_ir": {
         "months": 74,
-        "sharpe_ann": 0.622,
-        "psr_pct": 93.46,
-        "information_ratio": -0.04,
+        "sharpe_ann": 0.624,
+        "psr_pct": 93.53,
+        "information_ratio": -0.037,
         "tracking_error_pct": 6.65,
         "reason": null
       },
       "timing": {
         "months": 74,
-        "tm_gamma": -0.481,
-        "tm_p_value": 0.4969,
-        "hm_gamma": -0.071,
-        "hm_p_value": 0.6762,
+        "tm_gamma": -0.484,
+        "tm_p_value": 0.4934,
+        "hm_gamma": -0.072,
+        "hm_p_value": 0.6721,
         "reason": null
       },
       "tail_drawdown": {
         "ulcer_index": 6.5,
-        "calmar_3y": 0.549,
+        "calmar_3y": 0.553,
         "calmar_note": null,
         "cvar_95_monthly_pct": -7.71,
-        "omega_ratio": 1.286,
+        "omega_ratio": 1.289,
         "max_dd_pct": -19.18,
         "recovery_days": 595,
         "reason": null
@@ -542,7 +542,7 @@
       "cusum": {
         "months": 74,
         "s_pos": 0.0,
-        "s_neg": 0.779,
+        "s_neg": 0.706,
         "k_sigma": 0.5,
         "h_sigma": 4.0,
         "alert": false,
@@ -552,7 +552,7 @@
       "rolling_2y_sip": {
         "window_count": 51,
         "worst_pct": -8.24,
-        "p25_pct": 4.47,
+        "p25_pct": 4.58,
         "median_pct": 12.98,
         "p75_pct": 25.37,
         "best_pct": 44.24,
@@ -573,40 +573,40 @@
     "145206": {
       "scheme_code": "145206",
       "short_name": "Tata Small Cap",
-      "cagr_3y_pct": 7.28,
-      "cagr_5y_pct": 12.73,
+      "cagr_3y_pct": 7.47,
+      "cagr_5y_pct": 12.9,
       "jensen_alpha_hac": {
         "months": 87,
-        "alpha_ann_pct": 2.4,
+        "alpha_ann_pct": 2.42,
         "beta": 0.836,
-        "t_stat_hac": 0.789,
-        "p_value_hac": 0.4299,
+        "t_stat_hac": 0.798,
+        "p_value_hac": 0.425,
         "r_squared": 0.897,
         "significant_5pct": false,
         "reason": null
       },
       "psr_ir": {
         "months": 97,
-        "sharpe_ann": 0.655,
-        "psr_pct": 95.14,
-        "information_ratio": -0.024,
+        "sharpe_ann": 0.658,
+        "psr_pct": 95.21,
+        "information_ratio": -0.023,
         "tracking_error_pct": 7.95,
         "reason": null
       },
       "timing": {
         "months": 87,
-        "tm_gamma": 0.059,
-        "tm_p_value": 0.5741,
-        "hm_gamma": 0.001,
-        "hm_p_value": 0.9914,
+        "tm_gamma": 0.057,
+        "tm_p_value": 0.5817,
+        "hm_gamma": -0.001,
+        "hm_p_value": 0.9861,
         "reason": null
       },
       "tail_drawdown": {
-        "ulcer_index": 10.07,
-        "calmar_3y": 0.199,
+        "ulcer_index": 10.08,
+        "calmar_3y": 0.204,
         "calmar_note": null,
         "cvar_95_monthly_pct": -11.28,
-        "omega_ratio": 1.345,
+        "omega_ratio": 1.352,
         "max_dd_pct": -36.61,
         "recovery_days": 221,
         "reason": null
@@ -614,7 +614,7 @@
       "cusum": {
         "months": 87,
         "s_pos": 0.0,
-        "s_neg": 1.712,
+        "s_neg": 1.686,
         "k_sigma": 0.5,
         "h_sigma": 4.0,
         "alert": false,
@@ -652,8 +652,8 @@
         "aum_cr": 35204,
         "ter_pct": 0.52,
         "tenure_yrs": 3.8,
-        "cagr_3y_pct": 19.85,
-        "cagr_5y_pct": 20.07,
+        "cagr_3y_pct": 19.87,
+        "cagr_5y_pct": 19.93,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -663,8 +663,8 @@
         "aum_cr": 20250,
         "ter_pct": 0.66,
         "tenure_yrs": 16.0,
-        "cagr_3y_pct": 14.44,
-        "cagr_5y_pct": 16.58,
+        "cagr_3y_pct": 14.39,
+        "cagr_5y_pct": 16.37,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -674,8 +674,8 @@
         "aum_cr": 29230,
         "ter_pct": 0.7,
         "tenure_yrs": 3.5,
-        "cagr_3y_pct": 13.95,
-        "cagr_5y_pct": 15.79,
+        "cagr_3y_pct": 14.0,
+        "cagr_5y_pct": 15.72,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -685,8 +685,8 @@
         "aum_cr": 33800,
         "ter_pct": 0.68,
         "tenure_yrs": 6.5,
-        "cagr_3y_pct": 12.91,
-        "cagr_5y_pct": 17.92,
+        "cagr_3y_pct": 12.98,
+        "cagr_5y_pct": 17.74,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -696,8 +696,8 @@
         "aum_cr": 76900,
         "ter_pct": 0.67,
         "tenure_yrs": 9.9,
-        "cagr_3y_pct": 12.1,
-        "cagr_5y_pct": 17.81,
+        "cagr_3y_pct": 12.09,
+        "cagr_5y_pct": 17.71,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -707,8 +707,8 @@
         "aum_cr": 39200,
         "ter_pct": 0.7,
         "tenure_yrs": 13.0,
-        "cagr_3y_pct": 10.32,
-        "cagr_5y_pct": 13.06,
+        "cagr_3y_pct": 10.2,
+        "cagr_5y_pct": 12.9,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -718,8 +718,8 @@
         "aum_cr": 17900,
         "ter_pct": 0.57,
         "tenure_yrs": 3.0,
-        "cagr_3y_pct": 9.98,
-        "cagr_5y_pct": 11.68,
+        "cagr_3y_pct": 9.99,
+        "cagr_5y_pct": 11.61,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -729,8 +729,8 @@
         "aum_cr": 13130,
         "ter_pct": 0.68,
         "tenure_yrs": 7.0,
-        "cagr_3y_pct": 9.63,
-        "cagr_5y_pct": 13.57,
+        "cagr_3y_pct": 9.73,
+        "cagr_5y_pct": 13.51,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -740,8 +740,8 @@
         "aum_cr": 38960,
         "ter_pct": 0.72,
         "tenure_yrs": 12.5,
-        "cagr_3y_pct": 7.92,
-        "cagr_5y_pct": 14.07,
+        "cagr_3y_pct": 8.01,
+        "cagr_5y_pct": 13.98,
         "ethical_screen": "No formal exclusion"
       },
       {
@@ -751,8 +751,8 @@
         "aum_cr": 11827,
         "ter_pct": 0.33,
         "tenure_yrs": 8.0,
-        "cagr_3y_pct": 7.28,
-        "cagr_5y_pct": 12.73,
+        "cagr_3y_pct": 7.47,
+        "cagr_5y_pct": 12.9,
         "ethical_screen": "No formal exclusion"
       }
     ],
@@ -764,8 +764,8 @@
         "aum_cr": 543,
         "ter_pct": 1.21,
         "tenure_yrs": 4.0,
-        "cagr_3y_pct": 11.51,
-        "cagr_5y_pct": 8.25,
+        "cagr_3y_pct": 11.6,
+        "cagr_5y_pct": 8.28,
         "ethical_screen": "ESG Integration Strategy"
       },
       {
@@ -775,8 +775,8 @@
         "aum_cr": 1232,
         "ter_pct": 0.92,
         "tenure_yrs": 6.1,
-        "cagr_3y_pct": 10.53,
-        "cagr_5y_pct": 11.04,
+        "cagr_3y_pct": 10.6,
+        "cagr_5y_pct": 11.09,
         "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
       },
       {
@@ -786,20 +786,9 @@
         "aum_cr": 361,
         "ter_pct": 0.98,
         "tenure_yrs": 5.7,
-        "cagr_3y_pct": 10.0,
-        "cagr_5y_pct": 8.36,
+        "cagr_3y_pct": 10.14,
+        "cagr_5y_pct": 8.51,
         "ethical_screen": "ESG Integration Strategy"
-      },
-      {
-        "code": "119709",
-        "name": "SBI ESG Exclusionary Strategy",
-        "is_held": false,
-        "aum_cr": 5011,
-        "ter_pct": 1.13,
-        "tenure_yrs": 7.5,
-        "cagr_3y_pct": 9.53,
-        "cagr_5y_pct": 9.23,
-        "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
       },
       {
         "code": "148606",
@@ -808,8 +797,19 @@
         "aum_cr": 678,
         "ter_pct": 0.9,
         "tenure_yrs": 5.9,
-        "cagr_3y_pct": 9.46,
-        "cagr_5y_pct": 9.28,
+        "cagr_3y_pct": 9.55,
+        "cagr_5y_pct": 9.31,
+        "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
+      },
+      {
+        "code": "119709",
+        "name": "SBI ESG Exclusionary Strategy",
+        "is_held": false,
+        "aum_cr": 5011,
+        "ter_pct": 1.13,
+        "tenure_yrs": 7.5,
+        "cagr_3y_pct": 9.51,
+        "cagr_5y_pct": 9.22,
         "ethical_screen": "SEBI ESG Exclusionary (No Liquor/Tobacco/Defense)"
       },
       {
@@ -819,20 +819,9 @@
         "aum_cr": 426,
         "ter_pct": 0.9,
         "tenure_yrs": 4.5,
-        "cagr_3y_pct": 8.71,
-        "cagr_5y_pct": 9.71,
+        "cagr_3y_pct": 8.65,
+        "cagr_5y_pct": 9.59,
         "ethical_screen": "Shariah/Ethical (No Liquor/Tobacco/Defense/Interest-Banks)"
-      },
-      {
-        "code": "147372",
-        "name": "Quantum ESG Best In Class",
-        "is_held": false,
-        "aum_cr": 83,
-        "ter_pct": 0.63,
-        "tenure_yrs": 7.3,
-        "cagr_3y_pct": 7.98,
-        "cagr_5y_pct": 8.22,
-        "ethical_screen": "SEBI ESG Best-in-Class + Sin-Stock Screen"
       },
       {
         "code": "148574",
@@ -841,9 +830,20 @@
         "aum_cr": 145,
         "ter_pct": 0.45,
         "tenure_yrs": 6.0,
-        "cagr_3y_pct": 7.96,
-        "cagr_5y_pct": 7.91,
+        "cagr_3y_pct": 8.03,
+        "cagr_5y_pct": 7.95,
         "ethical_screen": "Nifty 100 ESG Sector Leaders Index (Passive)"
+      },
+      {
+        "code": "147372",
+        "name": "Quantum ESG Best In Class",
+        "is_held": false,
+        "aum_cr": 83,
+        "ter_pct": 0.63,
+        "tenure_yrs": 7.3,
+        "cagr_3y_pct": 7.9,
+        "cagr_5y_pct": 8.15,
+        "ethical_screen": "SEBI ESG Best-in-Class + Sin-Stock Screen"
       },
       {
         "code": "147928",
@@ -852,8 +852,8 @@
         "aum_cr": 963,
         "ter_pct": 1.2,
         "tenure_yrs": 4.5,
-        "cagr_3y_pct": 7.16,
-        "cagr_5y_pct": 5.78,
+        "cagr_3y_pct": 7.27,
+        "cagr_5y_pct": 5.83,
         "ethical_screen": "ESG Integration (Global + Domestic)"
       },
       {
@@ -863,8 +863,8 @@
         "aum_cr": 3706,
         "ter_pct": 0.61,
         "tenure_yrs": 5.2,
-        "cagr_3y_pct": 5.06,
-        "cagr_5y_pct": 7.14,
+        "cagr_3y_pct": 5.29,
+        "cagr_5y_pct": 7.25,
         "ethical_screen": "Shariah/Ethical (No Liquor/Tobacco/Defense/Interest-Banks)"
       }
     ]

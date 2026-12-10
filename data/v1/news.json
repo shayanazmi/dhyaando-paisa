@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-10T15:58:25Z",
+  "generated_at_utc": "2026-12-10T19:23:19Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,6 +10,42 @@
   },
   "items": [
     {
+      "id": "news_9a5b6afb9c7d",
+      "category": "tech_auto_innovation",
+      "source": "The Verge",
+      "title": "Cryptography for normies",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases,…",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "published_utc": "2026-12-10T19:23:19Z"
+    },
+    {
+      "id": "news_48af5627e3f8",
+      "category": "official_regulatory",
+      "source": "SEBI Releases",
+      "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under C…",
+      "summary": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
+      "published_utc": "2026-12-10T19:23:14Z"
+    },
+    {
+      "id": "news_0a68c07fb1cd",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Allstate’s website is down again, while agents complain of continued outages",
+      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
+      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
+      "published_utc": "2026-12-10T19:18:10Z"
+    },
+    {
+      "id": "news_dbcabd726665",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+      "published_utc": "2026-12-10T18:26:24Z"
+    },
+    {
       "id": "news_67d14434c125",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
@@ -17,6 +53,33 @@
       "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of is…",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
       "published_utc": "2026-12-10T18:25:00Z"
+    },
+    {
+      "id": "news_446850ab8fdc",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Gut bacteria may hold key to conserving India’s Slender Loris",
+      "summary": "Gut bacteria may hold key to conserving India’s Slender Loris",
+      "url": "https://www.thehindu.com/news/national/telangana/gut-bacteria-may-hold-key-to-conserving-indias-slender-loris/article71798952.ece",
+      "published_utc": "2026-12-10T18:22:23Z"
+    },
+    {
+      "id": "news_b2f921e79f66",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "NFO alert: Tata Mutual Fund launches 2 new sectoral index funds – Check minimum Investment, closing date, fund category",
+      "summary": "Both schemes are passively managed index funds designed to track their respective benchmark indices",
+      "url": "https://www.livemint.com/money/personal-finance/nfo-alert-tata-mutual-fund-launches-2-new-sectoral-index-funds-check-minimum-investment-closing-date-fund-category-11796920585830.html",
+      "published_utc": "2026-12-10T18:12:36Z"
+    },
+    {
+      "id": "news_06d2bbf84147",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "French firm Saint-Gobain, Bengaluru Airport City to open a lab for sustainable urbanism",
+      "summary": "The facility will function as a living laboratory for research, experimentation and testing of energy-efficient construction technologies",
+      "url": "https://www.thehindu.com/news/cities/bangalore/french-firm-saint-gobain-bengaluru-airport-city-to-open-a-lab-for-sustainable-urbanism/article71801099.ece",
+      "published_utc": "2026-12-10T18:07:18Z"
     },
     {
       "id": "news_2af1556f2515",
@@ -28,94 +91,67 @@
       "published_utc": "2026-12-10T18:00:00Z"
     },
     {
-      "id": "news_cc71663c26a4",
-      "category": "tech_auto_innovation",
-      "source": "The Verge",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single…",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "published_utc": "2026-12-10T15:58:25Z"
-    },
-    {
-      "id": "news_48af5627e3f8",
-      "category": "official_regulatory",
-      "source": "SEBI Releases",
-      "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under C…",
-      "summary": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
-      "published_utc": "2026-12-10T15:58:19Z"
-    },
-    {
-      "id": "news_3527b4afe175",
+      "id": "news_f31637fe71f4",
       "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "After a two-year-long stall, work to resume on key Kochi-Munnar stretch",
-      "summary": "Road-widening work on Neriamangalam-Valara stretch of the Kochi-Dhanushkodi National Highway to resume after the Kerala High Court dismissed a petition filed by an environmentalist",
-      "url": "https://www.thehindu.com/news/national/kerala/after-a-two-year-long-stall-work-to-resume-on-key-kochi-munnar-stretch/article71799848.ece",
-      "published_utc": "2026-12-10T15:51:24Z"
+      "source": "The Wire",
+      "title": "Delimitation Bill Vote Opened New Doors for Congress in Bihar, Maharashtra, Says Rahul Gandhi at CWC Meet",
+      "summary": "The CWC meeting came days after Parliament passed the Modi government’s delimitation Bill package, which saw the NCP(SP) and RJD breaking ranks with the INDIA bloc to vote in favour of the government.",
+      "url": "https://thewire.in/politics/delimitation-bill-vote-opened-new-doors-for-congress-in-bihar-maharashtra-says-rahul-gandhi-at-cwc-meet",
+      "published_utc": "2026-12-10T17:52:48Z"
     },
     {
-      "id": "news_305b4f3af825",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-      "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
-      "published_utc": "2026-12-10T15:43:29Z"
+      "id": "news_5aa44fd35b98",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Veritas Finance to expand in South India; focus on under-served MSME segment",
+      "summary": "The company is raising ₹900 crore of fresh capital through its ₹1,100 crore IPO to augment its capital base to meet future business requirements towards onward lending",
+      "url": "https://www.thehindu.com/business/veritas-finance-to-expand-in-south-india-focus-on-under-served-msme-segment/article71800495.ece",
+      "published_utc": "2026-12-10T17:41:01Z"
     },
     {
-      "id": "news_414aa22caeb8",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Two BC hostels equipped with rooftop solar power plants under CSR initiative in Sri Sathya Sai district",
-      "summary": "Two BC hostels equipped with rooftop solar power plants under CSR initiative in Sri Sathya Sai district",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/two-bc-hostels-equipped-with-rooftop-solar-power-plants-under-csr-initiative-in-sri-sathya-sai-district/article71800081.ece",
-      "published_utc": "2026-12-10T15:43:23Z"
-    },
-    {
-      "id": "news_4c689b7461a6",
+      "id": "news_f839e63aa36b",
       "category": "indian_business_mf",
       "source": "Economic Times Markets",
-      "title": "Julius Baer appoints Aditya Mishra as designated CEO effective March 1, 2027",
-      "summary": "Julius Baer Wealth Advisors has announced the appointment of Aditya Mishra as the new Market Head and CEO for India, effective from March 1, 2027. With a robust background in wealth management and international private banking, Mishra is s…",
-      "url": "https://economictimes.indiatimes.com/markets/companies/julius-baer-appoints-aditya-mishra-as-designated-ceo-effective-march-1-2027/articleshow/136629502.cms",
-      "published_utc": "2026-12-10T15:36:59Z"
+      "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
+      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from bo…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
+      "published_utc": "2026-12-10T17:36:57Z"
     },
     {
-      "id": "news_5c3d81e25484",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published_utc": "2026-12-10T15:20:13Z"
-    },
-    {
-      "id": "news_de25308220d0",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Gold loan crisis: Traders' body urges RBI to halt jewellery auctions, seeks 6-month relief as 5.6 cr families face risk",
-      "summary": "The Chamber of Trade and Industry has urged the RBI to halt gold jewellery auctions and grant borrowers six months of relief as falling prices put 5.6 crore families at risk. It estimates 40% of gold loan accounts have breached LTV limits…",
-      "url": "https://www.livemint.com/money/gold-loan-crisis-traders-body-urges-rbi-to-halt-jewellery-auctions-seeks-6-month-relief-as-5-6-cr-families-face-risk-11796903853689.html",
-      "published_utc": "2026-12-10T15:18:07Z"
-    },
-    {
-      "id": "news_0ffddf651d4a",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "SEBI proposes easing ESG rating norms, entry of global players",
-      "summary": "The regulator has proposed lower net worth requirements and greater flexibility in business models to ease entry barriers",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-proposes-easing-esg-rating-norms-entry-of-global-players/article71800103.ece",
-      "published_utc": "2026-12-10T15:00:05Z"
-    },
-    {
-      "id": "news_d46299ff5873",
+      "id": "news_6be4778d0819",
       "category": "tech_auto_innovation",
       "source": "Ars Technica",
-      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-      "published_utc": "2026-12-10T15:00:00Z"
+      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "published_utc": "2026-12-10T17:25:57Z"
+    },
+    {
+      "id": "news_6a65d5e584d9",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Atomberg raises ₹596.41 crore from 38 anchor investors ahead of its IPO",
+      "summary": "The consumer appliances maker allocated shares to 38 anchor investors, including Fidelity, BlackRock and SBI Mutual Fund, at ₹127 apiece, the upper end of its ₹120-127 price band",
+      "url": "https://www.business-standard.com/markets/ipo/atomberg-raises-596-41-crore-from-38-anchor-investors-ahead-of-its-ipo-126121001539_1.html",
+      "published_utc": "2026-12-10T17:10:46Z"
+    },
+    {
+      "id": "news_d752bdc61bac",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+      "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
+      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "published_utc": "2026-12-10T17:06:47Z"
+    },
+    {
+      "id": "news_1219b4c50453",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Tata Sons submits IPO roadmap to RBI",
+      "summary": "In a letter sent on Thursday, Tata Sons shared details of the board resolution approving the proposed listing and provided an indicative timeline for the initial public offering (IPO)",
+      "url": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece",
+      "published_utc": "2026-12-10T16:14:21Z"
     },
     {
       "id": "news_ba7d081d8e97",
@@ -127,24 +163,6 @@
       "published_utc": "2026-12-10T15:00:00Z"
     },
     {
-      "id": "news_6c5df0899e98",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published_utc": "2026-12-10T14:38:40Z"
-    },
-    {
-      "id": "news_05bc381fc855",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Over Half of India’s Districts Exceed Safe PM2.5 Limits: Study",
-      "summary": "A new CREA study finds that 51% of India's districts exceeded the national PM2.5 limit, with Uttar Pradesh having the highest number of non-compliant districts; 55 of its 75 districts exceeded the annual limit.",
-      "url": "https://thewire.in/environment/over-half-of-indias-districts-exceed-safe-pm2-5-limits-study",
-      "published_utc": "2026-12-10T14:12:29Z"
-    },
-    {
       "id": "news_47466a1e3260",
       "category": "indian_business_mf",
       "source": "LiveMint News",
@@ -152,15 +170,6 @@
       "summary": "The RBI has recommended a comprehensive framework covering AI governance, risk management, innovation, customer protection and third-party dependencies.",
       "url": "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
       "published_utc": "2026-12-10T13:54:13Z"
-    },
-    {
-      "id": "news_06d0e60c473e",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike",
-      "summary": "The benchmark Nifty 50 slipped 0.94 per cent to close at 25,719.45, while the BSE Sensex closed 0.8 per cent down at 83,839.77",
-      "url": "https://www.business-standard.com/markets/news/it-selloff-reliance-decline-drag-nifty-nearly-1-lower-after-fed-rate-hike-126121001053_1.html",
-      "published_utc": "2026-12-10T13:10:24Z"
     },
     {
       "id": "news_6c3db468630d",
@@ -197,15 +206,6 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_27d6e721c2ed",
-      "category": "indian_business_mf",
-      "source": "Moneycontrol Mutual Funds",
-      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
-      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
-      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
-      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-10T15:58:51Z",
+  "generated_at_utc": "2026-12-10T19:24:05Z",
   "overall_status": "healthy",
   "providers": {
     "amfi": {
       "provider": "amfi",
       "status": "healthy",
-      "schemes_requested": 9,
-      "schemes_loaded": 9,
+      "schemes_requested": 26,
+      "schemes_loaded": 26,
       "mfapi_failed_codes": [],
       "navall_fallback_used": false,
       "sources": {
@@ -19,7 +19,24 @@
         "120716": "api.mfapi.in",
         "147666": "api.mfapi.in",
         "147622": "api.mfapi.in",
-        "147623": "api.mfapi.in"
+        "147623": "api.mfapi.in",
+        "118778": "api.mfapi.in",
+        "120828": "api.mfapi.in",
+        "125497": "api.mfapi.in",
+        "130503": "api.mfapi.in",
+        "125354": "api.mfapi.in",
+        "120164": "api.mfapi.in",
+        "146130": "api.mfapi.in",
+        "119212": "api.mfapi.in",
+        "119709": "api.mfapi.in",
+        "148606": "api.mfapi.in",
+        "147372": "api.mfapi.in",
+        "147928": "api.mfapi.in",
+        "148637": "api.mfapi.in",
+        "148751": "api.mfapi.in",
+        "148574": "api.mfapi.in",
+        "119172": "api.mfapi.in",
+        "118876": "api.mfapi.in"
       }
     },
     "yfinance": {
@@ -36,7 +53,8 @@
       "status": "healthy",
       "feeds_total": 23,
       "feeds_failed": [
-        "et_mf"
+        "et_mf",
+        "mc_mf"
       ],
       "items_kept": 22,
       "categories_expected": [
@@ -60,20 +78,20 @@
       "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
       "status": "healthy",
       "api_key_configured": true,
-      "calls_used": 8,
-      "nim_grounded_count": 6,
-      "fallback_count": 7
+      "calls_used": 13,
+      "nim_grounded_count": 4,
+      "fallback_count": 9
     }
   },
   "qual_meta_freshness": {
     "metadata_updated_at": "2026-12-08",
-    "age_days": 2,
+    "age_days": 3,
     "stale_threshold_days": 100,
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 61.61,
-    "initial_bundle_gzip_kb": 17.21,
+    "initial_bundle_raw_kb": 61.06,
+    "initial_bundle_gzip_kb": 17.09,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
     "history_raw_kb": 160.43,
@@ -81,24 +99,24 @@
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 7972,
-        "gzip_bytes": 1828
+        "raw_bytes": 7971,
+        "gzip_bytes": 1819
       },
       "weekly_deepdive.json": {
-        "raw_bytes": 22842,
-        "gzip_bytes": 4462
+        "raw_bytes": 22840,
+        "gzip_bytes": 4464
       },
       "news.json": {
-        "raw_bytes": 13114,
-        "gzip_bytes": 4898
+        "raw_bytes": 12737,
+        "gzip_bytes": 4710
       },
       "explanations.json": {
-        "raw_bytes": 16477,
-        "gzip_bytes": 5550
+        "raw_bytes": 16314,
+        "gzip_bytes": 5641
       },
       "health.json": {
-        "raw_bytes": 2681,
-        "gzip_bytes": 883
+        "raw_bytes": 2659,
+        "gzip_bytes": 870
       },
       "history_series.json": {
         "raw_bytes": 164281,
