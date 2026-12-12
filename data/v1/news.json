@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-10T19:23:19Z",
+  "generated_at_utc": "2026-12-12T16:02:31Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,193 +10,166 @@
   },
   "items": [
     {
-      "id": "news_9a5b6afb9c7d",
+      "id": "news_ad3378ff78c8",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases,…",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "published_utc": "2026-12-10T19:23:19Z"
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produce…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "published_utc": "2026-12-12T16:02:30Z"
     },
     {
-      "id": "news_48af5627e3f8",
+      "id": "news_2299ab1ec68c",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under C…",
-      "summary": "Release Order – Priyanka Jain [Defaulter] PAN: BAZPJ9596E in the matter of Vedic Ayurveda Ltd (formerly known as KD Leisures Ltd.): under Certificate No. 9318 of 2026.",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-priyanka-jain-defaulter-pan-bazpj9596e-in-the-matter-of-vedic-ayurveda-ltd-formerly-known-as-kd-leisures-ltd-under-certificate-no-9318-of-2026-_106207.html",
-      "published_utc": "2026-12-10T19:23:14Z"
+      "title": "Final Order in respect of Oro Financial Consultants Private Limited",
+      "summary": "Final Order in respect of Oro Financial Consultants Private Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
+      "published_utc": "2026-12-12T16:02:26Z"
     },
     {
-      "id": "news_0a68c07fb1cd",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "summary": "Allstate's tech outage continues, as its website goes down again. Agents said their internal software is still impacted.",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages/",
-      "published_utc": "2026-12-10T19:18:10Z"
+      "id": "news_cfcd40faa146",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Kerala High Court stays Mala Carnival at Jewish cemetery",
+      "summary": "Court order restrains panchayat and Muziris Projects from holding carnival or other activities at the site",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-stays-mala-carnival-at-jewish-cemetery/article71808153.ece",
+      "published_utc": "2026-12-12T15:47:32Z"
     },
     {
-      "id": "news_dbcabd726665",
+      "id": "news_5782c6420c4c",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "4,881 vehicles, 12,972 personnel to power Bengaluru’s revamped waste collection system",
+      "summary": "The new fleet will also increase the city’s waste collection capacity to nearly 9,000 tonnes a day, about 3,000 tonnes more than the volume of waste currently generated every day",
+      "url": "https://www.thehindu.com/news/cities/bangalore/4881-vehicles-12972-personnel-to-power-bengalurus-revamped-waste-collection-system/article71807798.ece",
+      "published_utc": "2026-12-12T15:30:32Z"
+    },
+    {
+      "id": "news_f7fa9b4c0052",
       "category": "india_world_news",
       "source": "Al Jazeera",
-      "title": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-      "summary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
-      "url": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-      "published_utc": "2026-12-10T18:26:24Z"
+      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
+      "summary": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
+      "published_utc": "2026-12-12T14:39:43Z"
     },
     {
-      "id": "news_67d14434c125",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2019-20 Series I due on Dece…",
-      "summary": "In terms of GOI notification F.No. 4(7)-B(W&M)/2019 dated May 30, 2019 (SGB 2019-20 Series I - Issue date June 11, 2019) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of is…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
-      "published_utc": "2026-12-10T18:25:00Z"
-    },
-    {
-      "id": "news_446850ab8fdc",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Gut bacteria may hold key to conserving India’s Slender Loris",
-      "summary": "Gut bacteria may hold key to conserving India’s Slender Loris",
-      "url": "https://www.thehindu.com/news/national/telangana/gut-bacteria-may-hold-key-to-conserving-indias-slender-loris/article71798952.ece",
-      "published_utc": "2026-12-10T18:22:23Z"
-    },
-    {
-      "id": "news_b2f921e79f66",
+      "id": "news_638322053c5f",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "NFO alert: Tata Mutual Fund launches 2 new sectoral index funds – Check minimum Investment, closing date, fund category",
-      "summary": "Both schemes are passively managed index funds designed to track their respective benchmark indices",
-      "url": "https://www.livemint.com/money/personal-finance/nfo-alert-tata-mutual-fund-launches-2-new-sectoral-index-funds-check-minimum-investment-closing-date-fund-category-11796920585830.html",
-      "published_utc": "2026-12-10T18:12:36Z"
+      "title": "Small-cap mutual funds: What Nippon India, SBI, HDFC and Bandhan bought and sold in November",
+      "summary": "Nippon India Small Cap Fund continues to sit well ahead of peers by size, managing an AUM of ₹83,583.66 crore as of December 9, according to AMFI data.",
+      "url": "https://www.livemint.com/money/personal-finance/smallcap-mutual-funds-what-nippon-india-sbi-hdfc-and-bandhan-bought-and-sold-in-november-11797081067883.html",
+      "published_utc": "2026-12-12T14:18:28Z"
     },
     {
-      "id": "news_06d2bbf84147",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "French firm Saint-Gobain, Bengaluru Airport City to open a lab for sustainable urbanism",
-      "summary": "The facility will function as a living laboratory for research, experimentation and testing of energy-efficient construction technologies",
-      "url": "https://www.thehindu.com/news/cities/bangalore/french-firm-saint-gobain-bengaluru-airport-city-to-open-a-lab-for-sustainable-urbanism/article71801099.ece",
-      "published_utc": "2026-12-10T18:07:18Z"
-    },
-    {
-      "id": "news_2af1556f2515",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Final Directions on Concentration Norms of RCBs",
-      "summary": "Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: Draft Reserve Bank…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
-      "published_utc": "2026-12-10T18:00:00Z"
-    },
-    {
-      "id": "news_f31637fe71f4",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Delimitation Bill Vote Opened New Doors for Congress in Bihar, Maharashtra, Says Rahul Gandhi at CWC Meet",
-      "summary": "The CWC meeting came days after Parliament passed the Modi government’s delimitation Bill package, which saw the NCP(SP) and RJD breaking ranks with the INDIA bloc to vote in favour of the government.",
-      "url": "https://thewire.in/politics/delimitation-bill-vote-opened-new-doors-for-congress-in-bihar-maharashtra-says-rahul-gandhi-at-cwc-meet",
-      "published_utc": "2026-12-10T17:52:48Z"
-    },
-    {
-      "id": "news_5aa44fd35b98",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Veritas Finance to expand in South India; focus on under-served MSME segment",
-      "summary": "The company is raising ₹900 crore of fresh capital through its ₹1,100 crore IPO to augment its capital base to meet future business requirements towards onward lending",
-      "url": "https://www.thehindu.com/business/veritas-finance-to-expand-in-south-india-focus-on-under-served-msme-segment/article71800495.ece",
-      "published_utc": "2026-12-10T17:41:01Z"
-    },
-    {
-      "id": "news_f839e63aa36b",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "AU Small Finance Bk raises Rs 6,000 cr via QIP",
-      "summary": "AU Small Finance has successfully launched a Rs 6,000-crore qualified institutional placement to strengthen its capital base. The bank aimed to raise Rs 4,000 crore, but demand prompted an additional Rs 2,000 crore. Strong interest from bo…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms",
-      "published_utc": "2026-12-10T17:36:57Z"
-    },
-    {
-      "id": "news_6be4778d0819",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "published_utc": "2026-12-10T17:25:57Z"
-    },
-    {
-      "id": "news_6a65d5e584d9",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Atomberg raises ₹596.41 crore from 38 anchor investors ahead of its IPO",
-      "summary": "The consumer appliances maker allocated shares to 38 anchor investors, including Fidelity, BlackRock and SBI Mutual Fund, at ₹127 apiece, the upper end of its ₹120-127 price band",
-      "url": "https://www.business-standard.com/markets/ipo/atomberg-raises-596-41-crore-from-38-anchor-investors-ahead-of-its-ipo-126121001539_1.html",
-      "published_utc": "2026-12-10T17:10:46Z"
-    },
-    {
-      "id": "news_d752bdc61bac",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-      "summary": "Trump's latest comments on the Fed's interest rate decision show him standing by Chairman Kevin Warsh, even as he hints at new shades of discontent.",
-      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
-      "published_utc": "2026-12-10T17:06:47Z"
-    },
-    {
-      "id": "news_1219b4c50453",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Tata Sons submits IPO roadmap to RBI",
-      "summary": "In a letter sent on Thursday, Tata Sons shared details of the board resolution approving the proposed listing and provided an indicative timeline for the initial public offering (IPO)",
-      "url": "https://www.thehindubusinessline.com/markets/tata-sons-submits-ipo-roadmap-to-rbi/article71800952.ece",
-      "published_utc": "2026-12-10T16:14:21Z"
-    },
-    {
-      "id": "news_ba7d081d8e97",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
-      "summary": "Toyota took a gamble making the Sienna hybrid-only. Demand has remained strong, with dealers struggling to keep the minivan in stock.",
-      "url": "https://www.motor1.com/news/818130/toyota-sienna-hybrid-success/",
-      "published_utc": "2026-12-10T15:00:00Z"
-    },
-    {
-      "id": "news_47466a1e3260",
+      "id": "news_958d43d8edff",
       "category": "indian_business_mf",
       "source": "LiveMint News",
-      "title": "RBI asks banks to put boards in charge of AI adoption, tighten cyber safeguards",
-      "summary": "The RBI has recommended a comprehensive framework covering AI governance, risk management, innovation, customer protection and third-party dependencies.",
-      "url": "https://www.livemint.com/news/rbi-asks-banks-to-put-boards-in-charge-of-ai-adoption-tighten-cyber-safeguards-11796901245037.html",
-      "published_utc": "2026-12-10T13:54:13Z"
+      "title": "What is the Yamuna Expressway Tolling case? ED probes ₹600-crore loan deal involving Rana Kapoor and Sudhir Valia",
+      "summary": "The Enforcement Directorate is investigating allegations that former Yes Bank chief Rana Kapoor and businessman Sudhir Valia arranged the transfer of a ₹617.40-crore Yamuna Expressway Tolling loan to Suraksha ARC. The allegations have not…",
+      "url": "https://www.livemint.com/news/india/what-is-the-yamuna-expressway-tolling-case-ed-probes-600-crore-loan-deal-involving-rana-kapoor-and-sudhir-valia-11797077783483.html",
+      "published_utc": "2026-12-12T13:41:14Z"
     },
     {
-      "id": "news_6c3db468630d",
+      "id": "news_4e438810e323",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+      "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
+      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
+      "published_utc": "2026-12-12T13:01:01Z"
+    },
+    {
+      "id": "news_df9ed5d64e99",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Gautam Gambhir: The Main Character Man",
+      "summary": "Gambhir in his India coach avatar is chasing something he never fully became as player.",
+      "url": "https://thewire.in/sport/gautam-gambhir-the-main-character-man",
+      "published_utc": "2026-12-12T12:37:58Z"
+    },
+    {
+      "id": "news_63db5d3aa691",
       "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures…",
-      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "published_utc": "2026-12-10T13:10:00Z"
+      "source": "Ars Technica",
+      "title": "For sale: Custom space program, ready to launch",
+      "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
+      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+      "published_utc": "2026-12-12T12:11:14Z"
     },
     {
-      "id": "news_4c2ada24d037",
+      "id": "news_44e81a8b4901",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
+      "summary": "SEBI disposed of 5,077 investor complaints through SCORES in November 2026, as 5,154 new complaints arrived. Pending complaints rose 1.31 per cent to 5,976 by month-end, compared with 5,899 recorded at October’s close. Average response tim…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
+      "published_utc": "2026-12-12T11:38:44Z"
+    },
+    {
+      "id": "news_156763c895df",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
+      "summary": "The ₹3,350-crore IPO opens Dec 11 and closes Dec 15, consisting entirely of a fresh issue with no sale by existing shareholders",
+      "url": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece",
+      "published_utc": "2026-12-12T11:02:10Z"
+    },
+    {
+      "id": "news_561de33704ec",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-      "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-10T11:20:41Z"
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-12T03:54:14Z"
     },
     {
-      "id": "news_afd20b1e2e32",
+      "id": "news_5465bcc2f82c",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published_utc": "2026-12-12T00:11:21Z"
+    },
+    {
+      "id": "news_c3e460494a32",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Owners Are Happiest The Most With These 10 Cars: Study",
+      "summary": "From electric vehicles to sports cars and pickups, these are the 10 cars owners love most.",
+      "url": "https://www.motor1.com/news/818607/cars-with-highest-owner-satisfaction/",
+      "published_utc": "2026-12-11T21:00:00Z"
+    },
+    {
+      "id": "news_b0e01efb165f",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mind…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "published_utc": "2026-12-11T18:23:07Z"
+    },
+    {
+      "id": "news_fad96cf3970d",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Markets log weekly gains amid inflation concerns as oil prices decline",
+      "summary": "Bourse gained despite FPI sell-off as DII buying picked up",
+      "url": "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
+      "published_utc": "2026-12-11T17:22:28Z"
+    },
+    {
+      "id": "news_97d3c2ee2a25",
       "category": "global_macro",
       "source": "BBC Business",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "summary": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-10T00:00:10Z"
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-11T13:53:36Z"
     },
     {
       "id": "news_b4e1d7e549e8",
@@ -206,6 +179,33 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "news_4420c284cbd6",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on Nove…",
+      "summary": "In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated May 12, 2021 (SGB 2021-22 Series I - Issue date May 25, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of is…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+      "published_utc": "2026-11-23T18:10:00Z"
+    },
+    {
+      "id": "news_14e67e38102b",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Auction of Government of India Dated Securities",
+      "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+      "published_utc": "2026-11-23T17:45:00Z"
+    },
+    {
+      "id": "news_27d6e721c2ed",
+      "category": "indian_business_mf",
+      "source": "Moneycontrol Mutual Funds",
+      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
+      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
+      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
+      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }
