@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-12T16:02:31Z",
+  "generated_at_utc": "2026-12-13T14:58:32Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,13 @@
   },
   "items": [
     {
-      "id": "news_ad3378ff78c8",
+      "id": "news_63e67feba232",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produce…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "published_utc": "2026-12-12T16:02:30Z"
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "published_utc": "2026-12-13T14:58:31Z"
     },
     {
       "id": "news_2299ab1ec68c",
@@ -25,70 +25,115 @@
       "title": "Final Order in respect of Oro Financial Consultants Private Limited",
       "summary": "Final Order in respect of Oro Financial Consultants Private Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-      "published_utc": "2026-12-12T16:02:26Z"
+      "published_utc": "2026-12-13T14:58:26Z"
     },
     {
-      "id": "news_cfcd40faa146",
+      "id": "news_1bc921310ece",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Kerala High Court stays Mala Carnival at Jewish cemetery",
-      "summary": "Court order restrains panchayat and Muziris Projects from holding carnival or other activities at the site",
-      "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-stays-mala-carnival-at-jewish-cemetery/article71808153.ece",
-      "published_utc": "2026-12-12T15:47:32Z"
+      "title": "Prisoner caught with suspected hashish oil at Kannur jail",
+      "summary": "Prisoner caught with suspected hashish oil at Kannur jail",
+      "url": "https://www.thehindu.com/news/national/kerala/prisoner-caught-with-suspected-hashish-oil-at-kannur-jail/article71810322.ece",
+      "published_utc": "2026-12-13T14:54:04Z"
     },
     {
-      "id": "news_5782c6420c4c",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "4,881 vehicles, 12,972 personnel to power Bengaluru’s revamped waste collection system",
-      "summary": "The new fleet will also increase the city’s waste collection capacity to nearly 9,000 tonnes a day, about 3,000 tonnes more than the volume of waste currently generated every day",
-      "url": "https://www.thehindu.com/news/cities/bangalore/4881-vehicles-12972-personnel-to-power-bengalurus-revamped-waste-collection-system/article71807798.ece",
-      "published_utc": "2026-12-12T15:30:32Z"
-    },
-    {
-      "id": "news_f7fa9b4c0052",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Iraq denies it is seeking to buy Russian S-400 air defences",
-      "summary": "Baghdad says reports 'unfounded' after US President Trump suggests Iraq is 'looking at' buying the systems from Turkiye.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/iraq-denies-it-is-seeking-to-buy-russian-s-400-air-defences?traffic_source=rss",
-      "published_utc": "2026-12-12T14:39:43Z"
-    },
-    {
-      "id": "news_638322053c5f",
+      "id": "news_a70c2737fc1c",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "Small-cap mutual funds: What Nippon India, SBI, HDFC and Bandhan bought and sold in November",
-      "summary": "Nippon India Small Cap Fund continues to sit well ahead of peers by size, managing an AUM of ₹83,583.66 crore as of December 9, according to AMFI data.",
-      "url": "https://www.livemint.com/money/personal-finance/smallcap-mutual-funds-what-nippon-india-sbi-hdfc-and-bandhan-bought-and-sold-in-november-11797081067883.html",
-      "published_utc": "2026-12-12T14:18:28Z"
+      "title": "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers' family jewellery at risk",
+      "summary": "Falling gold prices are putting pressure on India's ₹23.3 lakh crore gold-loan market, with lenders initiating jewellery auctions as borrowers struggle to repay dues. Rising early delinquencies highlight the growing risks for households.",
+      "url": "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html",
+      "published_utc": "2026-12-13T14:52:43Z"
     },
     {
-      "id": "news_958d43d8edff",
+      "id": "news_060754be0b70",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Protests force archaeologist K.K. Muhammed to withdraw from Keralam Nalanda Dialogue 2026 at GIFT",
+      "summary": "Archaeologist withdraws after protests by Democratic Youth Federation of India. The Congress-led United Democratic Front government distances itself from the event, saying it had nothing to do with the Keralam-Nalanda Dialogue 2026.",
+      "url": "https://www.thehindu.com/news/national/kerala/protests-force-archaeologist-kk-muhammed-to-withdraw-from-keralam-nalanda-dialogue-2026-at-gift/article71810974.ece",
+      "published_utc": "2026-12-13T14:42:55Z"
+    },
+    {
+      "id": "news_5b19cddfde5c",
       "category": "indian_business_mf",
       "source": "LiveMint News",
-      "title": "What is the Yamuna Expressway Tolling case? ED probes ₹600-crore loan deal involving Rana Kapoor and Sudhir Valia",
-      "summary": "The Enforcement Directorate is investigating allegations that former Yes Bank chief Rana Kapoor and businessman Sudhir Valia arranged the transfer of a ₹617.40-crore Yamuna Expressway Tolling loan to Suraksha ARC. The allegations have not…",
-      "url": "https://www.livemint.com/news/india/what-is-the-yamuna-expressway-tolling-case-ed-probes-600-crore-loan-deal-involving-rana-kapoor-and-sudhir-valia-11797077783483.html",
-      "published_utc": "2026-12-12T13:41:14Z"
+      "title": "Reliance partners with TIME for TIME100 Next India event in Mumbai, attended by Nita Ambani: What does the deal mean?",
+      "summary": "Reliance has partnered with global media company TIME to bring its TIME100 Next platform to India for the first time. The partnership gives TIME a new market for its global franchise and Reliance a chance to build its international profile.",
+      "url": "https://www.livemint.com/news/india/reliance-partners-with-time-for-time100-next-india-event-in-mumbai-attended-by-nita-ambani-what-does-the-deal-mean-11797170200642.html",
+      "published_utc": "2026-12-13T14:36:33Z"
     },
     {
-      "id": "news_4e438810e323",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-      "summary": "CNBC's All-America Economic Survey found voter approval of Trump's handling of inflation and the cost of living fell to a record low.",
-      "url": "https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html",
-      "published_utc": "2026-12-12T13:01:01Z"
+      "id": "news_7b98656ac8c4",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
+      "summary": "Gold and silver may see consolidation as investors track US CPI data, the dollar, Fed guidance and monetary policy decisions by major central banks.",
+      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
+      "published_utc": "2026-12-13T14:14:10Z"
     },
     {
-      "id": "news_df9ed5d64e99",
+      "id": "news_854229c4cb1a",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Trump, Obama and the fight over racial segregation in US",
+      "summary": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights.",
+      "url": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss",
+      "published_utc": "2026-12-13T14:06:03Z"
+    },
+    {
+      "id": "news_15c788b2c96b",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "SEBI’s ESG rating overhaul may open new market among unlisted companies",
+      "summary": "Global players could intensify competition for domestic rating providers, while concerns over rating independence and reliability of assessments remain",
+      "url": "https://www.thehindubusinessline.com/markets/sebis-esg-rating-overhaul-may-open-new-market-among-unlisted-companies/article71810485.ece",
+      "published_utc": "2026-12-13T11:55:16Z"
+    },
+    {
+      "id": "news_1933b3da9001",
       "category": "india_world_news",
       "source": "The Wire",
-      "title": "Gautam Gambhir: The Main Character Man",
-      "summary": "Gambhir in his India coach avatar is chasing something he never fully became as player.",
-      "url": "https://thewire.in/sport/gautam-gambhir-the-main-character-man",
-      "published_utc": "2026-12-12T12:37:58Z"
+      "title": "India’s New Assault Rifle: Sher in Name, Russian by Design",
+      "summary": "The AK-203 joint venture will give India a production line and an assured supply of rifles but it is hardly the culmination of indigenous achievement that officialdom and its more uncritical media cheerleaders would have us believe.",
+      "url": "https://thewire.in/security/indias-new-assault-rifle-sher-in-name-russian-by-design",
+      "published_utc": "2026-12-13T11:45:33Z"
+    },
+    {
+      "id": "news_dfed463bdf0c",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
+      "summary": "The Nifty extended its recovery for a third consecutive week, gaining 0.87%, but continues to face resistance around 26,000-26,100. A sustained move above 26,150 could open the way towards 26,300, while a break below 25,550 may weaken the…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
+      "published_utc": "2026-12-13T08:31:16Z"
+    },
+    {
+      "id": "news_0dfad0088b76",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-13T00:13:23Z"
+    },
+    {
+      "id": "news_34aa90da087b",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published_utc": "2026-12-12T20:50:56Z"
+    },
+    {
+      "id": "news_dacb7235e493",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "published_utc": "2026-12-12T20:28:14Z"
     },
     {
       "id": "news_63db5d3aa691",
@@ -98,42 +143,6 @@
       "summary": "Countries no longer need a national space program. What does that mean for geopolitics?",
       "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
       "published_utc": "2026-12-12T12:11:14Z"
-    },
-    {
-      "id": "news_44e81a8b4901",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Sebi disposes of 5,077 investor complaints in November, pending cases rise marginally",
-      "summary": "SEBI disposed of 5,077 investor complaints through SCORES in November 2026, as 5,154 new complaints arrived. Pending complaints rose 1.31 per cent to 5,976 by month-end, compared with 5,899 recorded at October’s close. Average response tim…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-disposes-of-5077-investor-complaints-in-november-pending-cases-rise-marginally/articleshow/136679459.cms",
-      "published_utc": "2026-12-12T11:38:44Z"
-    },
-    {
-      "id": "news_156763c895df",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Marriott among investors in OYO parent PRISM's ₹3,350-crore IPO: Sources",
-      "summary": "The ₹3,350-crore IPO opens Dec 11 and closes Dec 15, consisting entirely of a fresh issue with no sale by existing shareholders",
-      "url": "https://www.thehindubusinessline.com/markets/marriott-among-investors-in-oyo-parent-prisms-3350-crore-ipo-sources/article71807477.ece",
-      "published_utc": "2026-12-12T11:02:10Z"
-    },
-    {
-      "id": "news_561de33704ec",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-12T03:54:14Z"
-    },
-    {
-      "id": "news_5465bcc2f82c",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "published_utc": "2026-12-12T00:11:21Z"
     },
     {
       "id": "news_c3e460494a32",
@@ -152,15 +161,6 @@
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mind…",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "published_utc": "2026-12-11T18:23:07Z"
-    },
-    {
-      "id": "news_fad96cf3970d",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Markets log weekly gains amid inflation concerns as oil prices decline",
-      "summary": "Bourse gained despite FPI sell-off as DII buying picked up",
-      "url": "https://www.business-standard.com/markets/news/markets-log-weekly-gains-amid-inflation-concerns-as-oil-prices-decline-126121101327_1.html",
-      "published_utc": "2026-12-11T17:22:28Z"
     },
     {
       "id": "news_97d3c2ee2a25",

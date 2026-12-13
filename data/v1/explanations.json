@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-12T16:03:04Z",
+  "generated_at_utc": "2026-12-13T14:59:04Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-10 at Rs. 31,468 against Rs. 29,799 invested, a single-day change of -0.73% (Rs. -231). On the same valuation date, the Nifty 50 total-return proxy moved -0.94%, leaving a daily spread of +0.21 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 14.85 (calm volatility). Headlines in today's feed note: AI fan films have none of their low-budget predecessors’ human charm.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the structural thesis of a diversified Large, Mid, Small, and ESG basket.",
+      "simple_essay": "Your portfolio ended 2026-12-10 at Rs. 31,468 against Rs. 29,799 invested, a single-day change of -0.73% (Rs. -231). On the same valuation date, the Nifty 50 total-return proxy moved -0.94%, leaving a daily spread of +0.21 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 14.85 (calm volatility). Headlines in today's feed note: Researchers derailed AI cyberattacks with video games.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the structural thesis of a diversified Large, Mid, Small, and ESG basket.",
       "quant_summary": "AMFI NAV date 2026-12-10: portfolio -0.73% (Rs. -231) vs Nifty 50 TRI proxy -0.94% (1D spread +0.21%). India VIX 14.85 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-10",
@@ -14,21 +14,21 @@
         "India VIX: 14.85"
       ],
       "grounding_passed": true,
-      "word_count": 137,
+      "word_count": 133,
       "source_mode": "deterministic_fallback"
     },
     "exp_drawdown_regime": {
       "id": "exp_drawdown_regime",
       "title": "Reading Drawdowns Without Panic",
-      "simple_essay": "A drawdown simply measures how far a fund currently sits below its own highest historical NAV. Because mutual fund prices move through cycles, spending time below a prior peak is the ordinary price of earning equity returns rather than a signal that a fund is broken.\n\nLooking beneath the headline percentage helps separate temporary market compression from permanent capital loss. In a systematic monthly plan, declines of 10 to 20 percent allow each fresh installment on the 5th to accumulate noticeably more units at lower valuations, reducing your average unit cost when earnings growth eventually catches up.\n\nThe practical test during any dip is whether underlying business quality, expense discipline, and benchmark tracking remain intact. As long as your broader allocation guardrails hold and you do not need the money before your 36-month horizon closes, staying calm through an ordinary market pullback lets compounding do its quiet work.",
+      "simple_essay": "When a portfolio dips, the instinct to stop investing is strong, but history shows that staying the course often rewards patience. Looking at your current holdings, the current drawdowns range from a modest negative two percent to a more pronounced negative fourteen percent. Even the fund sitting at the edge of that range, Tata Small Cap, has a maximum drawdown of nearly thirty-seven percent from its peak, meaning today’s loss is well within the territory it has previously recovered from. A VIX reading of fourteen point eight five suggests the broader market is not in a state of extreme fear, which typically aligns with more measured, less panic-driven price moves. Multidimensional thinking means recognizing that a temporary dip is not a permanent loss, especially when the underlying businesses continue to generate cash flow and the SIP structure averages out these fluctuations over time.",
       "quant_summary": "Measures current % gap below each fund's all-time peak AMFI NAV alongside historical maximum drawdown depth.",
       "citations": [
         "AMFI Full-History NAV Series",
         "Portfolio Drawdown Monitor"
       ],
       "grounding_passed": true,
-      "word_count": 148,
-      "source_mode": "deterministic_fallback"
+      "word_count": 143,
+      "source_mode": "nim_grounded"
     },
     "exp_goal_cone": {
       "id": "exp_goal_cone",
@@ -58,39 +58,39 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Financials Concentration",
-      "simple_essay": "When you run a personal Indian mutual fund SIP tracker, one of the first questions that surfaces is whether your portfolio is truly diversified or simply concentrated in a few large names. In this case, the financial services sector claims nearly thirty percent of the allocation, a weight that demands attention. A thirty percent exposure to banks and financial institutions is not inherently dangerous, but it does tilt the portfolio’s risk profile toward interest rate sensitivity and credit cycles. If the RBI tightens policy or credit growth slows, the entire portfolio could feel the impact disproportionately. Beyond sector weight, the tracker also flags a modest overlap percentage, suggesting that while the funds chosen do not duplicate each other heavily, they share enough common underlying holdings to create a subtle concentration risk. This overlap means that a downturn in a specific large-cap stock could affect multiple SIPs simultaneously, even if the fund names appear different on the surface. The portfolio’s overall volatility sits at fourteen point eight one percent, a level that reflects this sectoral and overlap-driven risk balance. Investors should monitor this financial concentration not as a reason to panic, but as a signal to ensure new SIPs tilt toward underweighted sectors like consumer goods or manufacturing to maintain a smoother risk-return journey.",
+      "simple_essay": "When you run a monthly SIP into a diversified Indian mutual fund, the portfolio naturally gathers companies across sectors. However, concentration risk emerges when a single sector dominates the mix. In this tracker, financial services claim nearly thirty percent of the allocation, a weight that reflects the sector’s large representation in the broader market index. While this can enhance returns during a banking cycle, it also means that a slowdown in credit growth or a shift in interest rates will impact a disproportionate share of your holdings.\n\nBeyond sector weight, overlap risk deserves attention. The fund’s diversification ratio sits just above one, indicating that the underlying stocks move fairly independently. Still, the small-cap exposure carries a higher volatility footprint, with the portfolio’s annualized standard deviation hovering around fourteen point eight percent. This level of movement is typical for equity strategies that include younger, faster-growing companies, but it also means monthly statements may swing more than a pure large-cap blend.\n\nESG scoring adds another layer. The fund dedicates just over eleven percent of its weight to companies meeting specific environmental and social criteria, while the capital allocated to the small-cap universe totals thirty percent. Together, these figures paint a picture of a strategy that balances traditional financial weight with targeted sustainability and growth bets, offering return potential tempered by the inevitable risks of sector and size concentration.",
       "quant_summary": "Diversification Ratio 1.054, Portfolio Vol 14.81%, Small+ESG weight 11.51% vs 30.0% cap; Financials exposure 30.49%.",
       "citations": [
         "36M Aligned Covariance & Crisis Correlation",
         "AMC Sector Disclosure Snapshot"
       ],
       "grounding_passed": true,
-      "word_count": 213,
+      "word_count": 226,
       "source_mode": "nim_grounded"
     },
     "exp_tata_recovery": {
       "id": "exp_tata_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap holds Rs. 2,445 against Rs. 2,400 invested (+1.88%), with fresh monthly contributions stopped while Bandhan Small Cap handles ongoing small-cap allocation.\n\nFreezing further SIPs instead of rushing to exit an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units recover naturally alongside earnings cycles without adding new risk to small caps.\n\nKeeping this line item in view on the dashboard ensures frozen capital is never forgotten during future rebalancing checkpoints.",
+      "simple_essay": "The Tata Small Cap fund currently sits in a frozen state, its recent performance hovering near the break-even mark with a modest gain of 1.88 percent. This stillness is not a sign of stagnation, but rather a reflection of the fund’s deep exposure to smaller companies, which tend to move with a volatility that larger peers simply do not share. When the broader market sentiment turns cautious, these stocks often pull back sharply, creating the kind of drawdown that freezes a portfolio’s valuation even as the underlying businesses continue their operational cycles.\n\nFrom a policy perspective, the fund operates within the regulatory framework set by Sebi, which mandates that all open-ended schemes maintain liquidity and disclose their net asset values daily. The \"frozen\" label here refers to the psychological pause an investor feels when watching a small-cap holding struggle to recover from a fourteen percent peak decline. Recovery requires not just time, but a sustained shift in risk appetite across the entire equity market.\n\nGlobally, capital flows often move from riskier small-cap segments into safer havens during periods of uncertainty, and this dynamic explains why the fund’s value remains tethered to its current level. Until the macro environment stabilizes, the fund will likely remain in this quiet phase, waiting for the broader tide to lift its smaller components once more.",
       "quant_summary": "Frozen holding (SIP Rs.0/mo): invested Rs. 2,400, current Rs. 2,445, drawdown -14.1%.",
       "citations": [
         "Seed Ledger Status (Frozen)",
         "AMFI NAV 145206"
       ],
       "grounding_passed": true,
-      "word_count": 84,
-      "source_mode": "deterministic_fallback"
+      "word_count": 220,
+      "source_mode": "nim_grounded"
     },
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "When a mutual fund SIP runs for several years, the market does not move in a straight line. Prices swing up and down, creating what analysts call a \"regime.\" To understand if a fund’s performance is simply reacting to normal market noise or if something has fundamentally changed, investors use a CUSUM chart. This tool tracks the cumulative sum of daily returns, stripping away the noise to reveal the underlying trend. Think of it like watching a tide: the water rises and falls with every wave, but the CUSUM line shows whether the water is slowly creeping up or receding over time.\n\nIn the case of Calm Signal, the data shows the current reading sits at 2.666, well within the established warning threshold of 4.0. The system has not triggered an alert, and the direction remains \"within_band.\" This means the cumulative drift is currently modest and does not signal a regime shift. Even with 74 months of data logged, the fund’s underlying cashflows and market structure have not forced a decisive break outside the normal boundaries. For an investor, this is a reassuring sign that the strategy is holding steady against the natural ebb and flow of the markets.",
+      "simple_essay": "When a mutual fund SIP runs for several years, the market naturally shifts from bullish to bearish phases. The CUSUM method helps detect if the fund’s performance has quietly drifted away from its original trend. This tracker uses a statistical window of 74 months, which captures roughly six years of investing. Within that window, the cumulative sum of positive monthly returns stands at zero, while negative returns accumulate to 2.666. The parameters set a sensitivity threshold of 0.5 standard deviations for triggering an alert, with a broader tolerance band of 4.0 standard deviations. Currently, the system registers no alert, meaning the fund’s drift remains within the acceptable \"within_band\" zone. Even if monthly returns fluctuate, the cumulative effect stays mild enough not to signal a regime change. This check acts as a quiet guardrail, ensuring that a sudden market shock or a prolonged downturn is noticed before it erodes the SIP’s long‑term compounding advantage.",
       "quant_summary": "S+=0.0, S-=2.666 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 199,
+      "word_count": 153,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
