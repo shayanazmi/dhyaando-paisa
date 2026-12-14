@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-13T14:58:32Z",
+  "generated_at_utc": "2026-12-14T04:34:15Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,22 @@
   },
   "items": [
     {
-      "id": "news_63e67feba232",
+      "id": "news_16f0f07fffb8",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 11, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,40,457.44 5.83 4.50-7.75 I. Call Money 12,124.17 5.89 4.80-5.95 II. Triparty Repo 5,26,065.15 5.82 5.43-…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64190",
+      "published_utc": "2026-12-14T09:00:00Z"
+    },
+    {
+      "id": "news_d31272bc1fc0",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "published_utc": "2026-12-13T14:58:31Z"
+      "title": "Justice made more music for GTA VI than the rest of their albums combined",
+      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI, scored the biggest hit o…",
+      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+      "published_utc": "2026-12-14T04:34:15Z"
     },
     {
       "id": "news_2299ab1ec68c",
@@ -25,115 +34,133 @@
       "title": "Final Order in respect of Oro Financial Consultants Private Limited",
       "summary": "Final Order in respect of Oro Financial Consultants Private Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-      "published_utc": "2026-12-13T14:58:26Z"
+      "published_utc": "2026-12-14T04:34:11Z"
     },
     {
-      "id": "news_1bc921310ece",
+      "id": "news_7c533a013cec",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Prisoner caught with suspected hashish oil at Kannur jail",
-      "summary": "Prisoner caught with suspected hashish oil at Kannur jail",
-      "url": "https://www.thehindu.com/news/national/kerala/prisoner-caught-with-suspected-hashish-oil-at-kannur-jail/article71810322.ece",
-      "published_utc": "2026-12-13T14:54:04Z"
+      "title": "India, Germany discuss ‘ambitious roadmap’ for bilateral strategic partnership",
+      "summary": "German Chancellor Friedrich Merz said, “It was a great meeting, as always with your Prime Minister. I really enjoyed that, and we have very close cooperation”",
+      "url": "https://www.thehindu.com/news/national/india-germany-discuss-ambitious-roadmap-for-bilateral-strategic-partnership/article71812755.ece",
+      "published_utc": "2026-12-14T04:13:48Z"
     },
     {
-      "id": "news_a70c2737fc1c",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Pledged your gold for a loan? Falling prices and rising defaults put thousands of borrowers' family jewellery at risk",
-      "summary": "Falling gold prices are putting pressure on India's ₹23.3 lakh crore gold-loan market, with lenders initiating jewellery auctions as borrowers struggle to repay dues. Rising early delinquencies highlight the growing risks for households.",
-      "url": "https://www.livemint.com/money/personal-finance/pledged-your-gold-for-a-loan-falling-prices-and-rising-defaults-put-thousands-of-borrowers-family-jewellery-at-risk-11797171324415.html",
-      "published_utc": "2026-12-13T14:52:43Z"
-    },
-    {
-      "id": "news_060754be0b70",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Protests force archaeologist K.K. Muhammed to withdraw from Keralam Nalanda Dialogue 2026 at GIFT",
-      "summary": "Archaeologist withdraws after protests by Democratic Youth Federation of India. The Congress-led United Democratic Front government distances itself from the event, saying it had nothing to do with the Keralam-Nalanda Dialogue 2026.",
-      "url": "https://www.thehindu.com/news/national/kerala/protests-force-archaeologist-kk-muhammed-to-withdraw-from-keralam-nalanda-dialogue-2026-at-gift/article71810974.ece",
-      "published_utc": "2026-12-13T14:42:55Z"
-    },
-    {
-      "id": "news_5b19cddfde5c",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Reliance partners with TIME for TIME100 Next India event in Mumbai, attended by Nita Ambani: What does the deal mean?",
-      "summary": "Reliance has partnered with global media company TIME to bring its TIME100 Next platform to India for the first time. The partnership gives TIME a new market for its global franchise and Reliance a chance to build its international profile.",
-      "url": "https://www.livemint.com/news/india/reliance-partners-with-time-for-time100-next-india-event-in-mumbai-attended-by-nita-ambani-what-does-the-deal-mean-11797170200642.html",
-      "published_utc": "2026-12-13T14:36:33Z"
-    },
-    {
-      "id": "news_7b98656ac8c4",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Gold, silver may stay volatile ahead of US inflation data, Fed guidance",
-      "summary": "Gold and silver may see consolidation as investors track US CPI data, the dollar, Fed guidance and monetary policy decisions by major central banks.",
-      "url": "https://www.business-standard.com/markets/news/gold-silver-may-stay-volatile-ahead-of-us-inflation-data-fed-guidance-126121300715_1.html",
-      "published_utc": "2026-12-13T14:14:10Z"
-    },
-    {
-      "id": "news_854229c4cb1a",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Trump, Obama and the fight over racial segregation in US",
-      "summary": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights.",
-      "url": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss",
-      "published_utc": "2026-12-13T14:06:03Z"
-    },
-    {
-      "id": "news_15c788b2c96b",
+      "id": "news_9fb3abe3b96a",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "SEBI’s ESG rating overhaul may open new market among unlisted companies",
-      "summary": "Global players could intensify competition for domestic rating providers, while concerns over rating independence and reliability of assessments remain",
-      "url": "https://www.thehindubusinessline.com/markets/sebis-esg-rating-overhaul-may-open-new-market-among-unlisted-companies/article71810485.ece",
-      "published_utc": "2026-12-13T11:55:16Z"
+      "title": "Sensex today | Stock Market Live Updates: Sensex declines 131.93 points; Nifty skids 24.65 points to 25,897.15",
+      "summary": "Sensex, Nifty, Share Prices Live: Sensex declines 131.93 points to 84,473.26 in early trade; Nifty skids 24.65 points to 25,897.15.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-14-december-2026/article71810419.ece",
+      "published_utc": "2026-12-14T04:10:37Z"
     },
     {
-      "id": "news_1933b3da9001",
+      "id": "news_0c3e0ebf2cf3",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+      "summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+      "published_utc": "2026-12-14T03:52:09Z"
+    },
+    {
+      "id": "news_af28705c476b",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Carlsberg India sets IPO price band, seeks valuation of up to $2.65 bn",
+      "summary": "The owner of Tuborg and ‌Carlsberg beer brands set a price band of ₹404-₹425 per share, a filing showed on Monday",
+      "url": "https://www.business-standard.com/companies/news/carlsberg-india-sets-ipo-price-band-seeks-valuation-of-up-to-2-65-bn-126121400092_1.html",
+      "published_utc": "2026-12-14T03:49:53Z"
+    },
+    {
+      "id": "news_2c851c92ae68",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-14T03:42:45Z"
+    },
+    {
+      "id": "news_ab5c4f264058",
       "category": "india_world_news",
       "source": "The Wire",
-      "title": "India’s New Assault Rifle: Sher in Name, Russian by Design",
-      "summary": "The AK-203 joint venture will give India a production line and an assured supply of rifles but it is hardly the culmination of indigenous achievement that officialdom and its more uncritical media cheerleaders would have us believe.",
-      "url": "https://thewire.in/security/indias-new-assault-rifle-sher-in-name-russian-by-design",
-      "published_utc": "2026-12-13T11:45:33Z"
+      "title": "Sri Lankan President Anura Kumara Dissanayake to Be Chief Guest for 2027 Republic Day",
+      "summary": "Dissanayake's visit to India in 2024, when he was still the leader of the National People's Power alliance, had surprised many in Sri Lanka.",
+      "url": "https://thewire.in/south-asia/sri-lankan-president-anura-kumara-dissanayake-to-be-chief-guest-for-2027-republic-day",
+      "published_utc": "2026-12-14T03:41:19Z"
     },
     {
-      "id": "news_dfed463bdf0c",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Market Outlook: Can Nifty bulls reclaim 26,300 this week?",
-      "summary": "The Nifty extended its recovery for a third consecutive week, gaining 0.87%, but continues to face resistance around 26,000-26,100. A sustained move above 26,150 could open the way towards 26,300, while a break below 25,550 may weaken the…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-outlook-can-nifty-bulls-reclaim-26300-this-week/articleshow/136697015.cms",
-      "published_utc": "2026-12-13T08:31:16Z"
-    },
-    {
-      "id": "news_0dfad0088b76",
+      "id": "news_670687930130",
       "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-13T00:13:23Z"
+      "source": "The Hindu National",
+      "title": "‘Price of Modi’s Canadian welcome’: Congress raises questions over PM’s diaspora event",
+      "summary": "Congress' media and publicity department head Pawan Khera asked what the ‘price of Modi's Canadian welcome’ and said it was ‘India's family jewels’",
+      "url": "https://www.thehindu.com/news/national/price-of-modis-canadian-welcome-congress-raises-questions-over-pms-diaspora-event/article71811755.ece",
+      "published_utc": "2026-12-14T03:26:35Z"
     },
     {
-      "id": "news_34aa90da087b",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "published_utc": "2026-12-12T20:50:56Z"
-    },
-    {
-      "id": "news_dacb7235e493",
+      "id": "news_1d779528a54e",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "published_utc": "2026-12-12T20:28:14Z"
+      "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "summary": "Sun PhuQuoc Airways ordered up to 20 Boeing 777-9 jets ahead of the expected signing of a U.S.-Vietnam trade agreement.",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "published_utc": "2026-12-14T03:13:05Z"
+    },
+    {
+      "id": "news_2a94eb03dba1",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "India rate swaps signal traders see end to RBI’s hiking cycle",
+      "summary": "Indian traders expect that the RBI’s rate hike this month may signal a pause in tightening. Swaps spreads inverted at some maturities, as traders anticipate borrowing costs falling when inflation eases. RBI raised rates by half a percentag…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-rate-swaps-signal-traders-see-end-to-rbis-hiking-cycle/articleshow/136714051.cms",
+      "published_utc": "2026-12-14T02:59:18Z"
+    },
+    {
+      "id": "news_d68f026a227d",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Bank holidays this week: SBI, HDFC branches in these states will be closed from 14-20 Dec. See week ahead",
+      "summary": "Bank holidays next week: SBI, HDFC, ICICI and other lenders will be closed on 17 days for national, regional offs and Saturday and Sunday weekend leaves. You can check the full RBI calendar here…",
+      "url": "https://www.livemint.com/money/bank-holidays-this-week-sbi-hdfc-icici-axis-branch-goa-liberation-meghalaya-u-soso-tham-states-closeclosed-14-20-dec-rbi-11797212985977.html",
+      "published_utc": "2026-12-14T02:06:50Z"
+    },
+    {
+      "id": "news_91a38f1d49ba",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "published_utc": "2026-12-13T21:51:05Z"
+    },
+    {
+      "id": "news_6094731fc602",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-13T20:10:42Z"
+    },
+    {
+      "id": "news_4ab7204d3441",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "This Dodge Challenger Hellcat Flew 65 Feet Through the Air. It Somehow Survived",
+      "summary": "Stunt driver Ethen Roberts launched a Dodge Challenger Hellcat off a massive sand dune. The muscle car even drove away from the landing.",
+      "url": "https://www.motor1.com/news/818571/dodge-challenger-hellcat-dune-jump/",
+      "published_utc": "2026-12-13T19:00:00Z"
+    },
+    {
+      "id": "news_bacf8a94ca3b",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Why the RBI may raise rates further",
+      "summary": "RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’…",
+      "url": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece",
+      "published_utc": "2026-12-13T18:06:41Z"
     },
     {
       "id": "news_63db5d3aa691",
@@ -145,13 +172,13 @@
       "published_utc": "2026-12-12T12:11:14Z"
     },
     {
-      "id": "news_c3e460494a32",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Owners Are Happiest The Most With These 10 Cars: Study",
-      "summary": "From electric vehicles to sports cars and pickups, these are the 10 cars owners love most.",
-      "url": "https://www.motor1.com/news/818607/cars-with-highest-owner-satisfaction/",
-      "published_utc": "2026-12-11T21:00:00Z"
+      "id": "news_4c182ab1b195",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+      "summary": "On a review of current and evolving liquidity conditions in the near term, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 14, 2026, as under: Sl. No. Notified Amount(₹ crore) Tenor (day) Window Timing…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+      "published_utc": "2026-12-11T19:10:00Z"
     },
     {
       "id": "news_b0e01efb165f",
@@ -163,15 +190,6 @@
       "published_utc": "2026-12-11T18:23:07Z"
     },
     {
-      "id": "news_97d3c2ee2a25",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-11T13:53:36Z"
-    },
-    {
       "id": "news_b4e1d7e549e8",
       "category": "global_macro",
       "source": "US Federal Reserve Press",
@@ -179,24 +197,6 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_4420c284cbd6",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2021-22 Series I due on Nove…",
-      "summary": "In terms of GOI notification F. No. 4(5)-B(W&M)/2021 dated May 12, 2021 (SGB 2021-22 Series I - Issue date May 25, 2021) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of is…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
-      "published_utc": "2026-11-23T18:10:00Z"
-    },
-    {
-      "id": "news_14e67e38102b",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Auction of Government of India Dated Securities",
-      "summary": "Government of India (GoI) has announced the sale (re-issue) of four dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
-      "published_utc": "2026-11-23T17:45:00Z"
     },
     {
       "id": "news_27d6e721c2ed",
