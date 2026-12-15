@@ -78,6 +78,8 @@ def build_daily_pulse(
         h = holdings[code]
         cfg_f = cfg_map.get(code, {})
         series = amfi_series[code].loc[:common_amfi_date]
+        if series.empty:
+            raise ValueError(f"Cannot build daily_pulse: {code} has no NAV on or before {common_amfi_date}")
         latest_nav = float(series.iloc[-1])
         prev_nav = float(series.iloc[-2]) if len(series) >= 2 else latest_nav
 
@@ -175,23 +177,28 @@ def build_daily_pulse(
     if tri50_s is not None and len(tri50_s) >= 2:
         pair_dt = min(common_amfi_date, tri50_s.index[-1].strftime("%Y-%m-%d"))
         tri_cut = tri50_s.loc[:pair_dt]
-        tri_day = ((float(tri_cut.iloc[-1]) / float(tri_cut.iloc[-2])) - 1.0) * 100.0
-        p_curr = sum(funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-1]) for c in funds_out)
-        p_prev = sum(
-            funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-2])
-            for c in funds_out
-            if len(amfi_series[c].loc[:pair_dt]) >= 2
-        )
-        p_day = ((p_curr / p_prev) - 1.0) * 100.0 if p_prev > 0 else 0.0
-        bench_block["nifty50_tri"] = {
-            "scheme_code": "120716",
-            "name": "UTI Nifty 50 Index Direct Growth [TRI Proxy]",
-            "as_of_date": tri_cut.index[-1].strftime("%Y-%m-%d"),
-            "day_pct": safe_round(tri_day, 2),
-            "portfolio_same_date_day_pct": safe_round(p_day, 2),
-            "alpha_1d_pct": safe_round(p_day - tri_day, 2),
-            "ret_1y_pct": period_return_pct(tri_cut, 365),
-        }
+        if len(tri_cut) >= 2:
+            tri_day = ((float(tri_cut.iloc[-1]) / float(tri_cut.iloc[-2])) - 1.0) * 100.0
+            p_curr = sum(
+                funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-1])
+                for c in funds_out
+                if not amfi_series[c].loc[:pair_dt].empty
+            )
+            p_prev = sum(
+                funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-2])
+                for c in funds_out
+                if len(amfi_series[c].loc[:pair_dt]) >= 2
+            )
+            p_day = ((p_curr / p_prev) - 1.0) * 100.0 if p_prev > 0 else 0.0
+            bench_block["nifty50_tri"] = {
+                "scheme_code": "120716",
+                "name": "UTI Nifty 50 Index Direct Growth [TRI Proxy]",
+                "as_of_date": tri_cut.index[-1].strftime("%Y-%m-%d"),
+                "day_pct": safe_round(tri_day, 2),
+                "portfolio_same_date_day_pct": safe_round(p_day, 2),
+                "alpha_1d_pct": safe_round(p_day - tri_day, 2),
+                "ret_1y_pct": period_return_pct(tri_cut, 365),
+            }
 
     live_regime = _build_live_regime_block(yf_dfs)
 

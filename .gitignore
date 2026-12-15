@@ -11,6 +11,8 @@ __pycache__/
 # Local secrets & transient state
 .env
 .env.*
+!.env.example
+.vercel/
 *.log
 .DS_Store
 

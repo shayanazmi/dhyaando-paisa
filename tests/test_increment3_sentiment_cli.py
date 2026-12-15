@@ -314,3 +314,72 @@ def test_rss_health_gate_category_outage_vs_redundant_feed(tmp_path: Path) -> No
     )
     assert health["overall_status"] == "degraded"
     atomic_write_json(health, tmp_path / "health.json", "health.schema.json")
+
+
+def test_navall_1row_newer_date_preserves_prior_daily_pulse(tmp_path: Path) -> None:
+    """1-row NAVAll fallback newer than other funds must not crash with IndexError; prior snapshot stays intact."""
+    import pandas as pd
+
+    out_dir = tmp_path / "v1"
+    prior_daily = {
+        "schema_version": "1.0",
+        "generated_at_utc": "2026-12-10T01:37:00Z",
+        "common_amfi_date": "2026-12-09",
+        "portfolio": {
+            "invested": 27000,
+            "current": 29000,
+            "pnl": 2000,
+            "pnl_pct": 7.41,
+            "day_inr": 100,
+            "day_pct": 0.35,
+            "xirr_pct": 7.5,
+            "monthly_sip_total_inr": 2000,
+        },
+        "funds": {},
+        "benchmarks": {},
+        "live_regime": {},
+        "signals": [{"id": "s1", "severity": "calm", "title": "Prior intact", "metric_key": "day_pct", "explanation_id": "exp_daily_move"}],
+    }
+    atomic_write_json(prior_daily, out_dir / "daily_pulse.json", "daily_pulse.schema.json")
+
+    hist_idx = pd.to_datetime(["2026-12-09", "2026-12-10"])
+    one_row_idx = pd.to_datetime(["2026-12-11"])
+    amfi_map = {
+        "120586": pd.Series([100.0, 101.0], index=hist_idx, name="120586"),
+        "118989": pd.Series([200.0, 202.0], index=hist_idx, name="118989"),
+        "130503": pd.Series([50.0, 50.5], index=hist_idx, name="130503"),
+        "148516": pd.Series([25.0], index=one_row_idx, name="148516"),
+        "120716": pd.Series([150.0, 151.0], index=hist_idx, name="120716"),
+    }
+
+    with (
+        patch("calm_signal.cli.fetch_all_amfi_schemes", return_value=(amfi_map, {"provider": "amfi", "status": "degraded"})),
+        patch("calm_signal.cli.fetch_market_regime", return_value=({}, {"provider": "yfinance", "status": "failed"})),
+        patch("calm_signal.cli.fetch_balanced_news", return_value=({"schema_version": "1.0", "generated_at_utc": "2026-12-11T00:00:00Z", "category_counts": {}, "items": []}, {"provider": "rss", "status": "failed"})),
+    ):
+        health = run_pipeline(mode="daily", out_dir=out_dir, cache_dir=tmp_path / "cache")
+
+    assert health["providers"]["amfi"]["status"] == "degraded"
+    preserved = json.loads((out_dir / "daily_pulse.json").read_text())
+    assert preserved["common_amfi_date"] == "2026-12-09"
+
+
+def test_daily_pulse_empty_slice_guard() -> None:
+    """build_daily_pulse must raise ValueError (not IndexError) when a fund has no NAV <= common_amfi_date."""
+    import pandas as pd
+    import pytest
+
+    from calm_signal.analytics.daily import build_daily_pulse
+
+    ledger = {
+        "holdings": {
+            "120586": {"lots": [], "short_name": "Fund A"},
+            "148516": {"lots": [], "short_name": "Fund B"},
+        }
+    }
+    amfi_map = {
+        "120586": pd.Series([100.0, 101.0], index=pd.to_datetime(["2026-12-09", "2026-12-10"])),
+        "148516": pd.Series([25.0], index=pd.to_datetime(["2026-12-11"])),
+    }
+    with pytest.raises(ValueError, match="has no NAV on or before 2026-12-10"):
+        build_daily_pulse(ledger, amfi_map, {}, {"funds": []})

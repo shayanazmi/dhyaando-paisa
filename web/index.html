@@ -13,6 +13,11 @@
     <span id="meta-freshness-banner" class="freshness-inline">Checking data freshness…</span>
   </div>
 
+  <div id="demo-mode-banner" class="demo-banner" hidden>
+    <span id="demo-banner-text">Demo Portfolio — Sign in to upload your CAS PDF, CSV, or connect Gmail.</span>
+    <button type="button" id="demo-connect-btn" class="btn-secondary">Connect My Portfolio</button>
+  </div>
+
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
@@ -33,6 +38,10 @@
           <button type="button" class="seg-btn active" data-mode="simple">Simple</button>
           <button type="button" class="seg-btn" data-mode="quant">Quant</button>
         </nav>
+
+        <button type="button" id="privacy-lock-btn" class="health-pill" aria-pressed="false" title="Mask ₹ amounts">Hide ₹</button>
+
+        <button type="button" id="auth-portal-btn" class="health-pill">Sign in / My Portfolio</button>
 
         <button type="button" id="health-toggle-btn" class="health-pill" aria-expanded="false">
           <span class="dot"></span>
@@ -116,7 +125,7 @@
               <div id="micro-sip-body" class="micro-body"></div>
               <p id="micro-sip-simple" class="micro-takeaway simple-only"></p>
               <p id="micro-sip-quant" class="micro-quant quant-only"></p>
-              <button type="button" class="micro-link" data-explain="exp_tata_recovery">Why Tata Small Cap is frozen →</button>
+              <button type="button" class="micro-link" data-explain="exp_frozen_recovery">Inspect active &amp; paused SIPs →</button>
             </article>
           </div>
         </section>
@@ -241,13 +250,13 @@
             <div class="card-head">
               <div>
                 <h2>Structural Allocation &amp; Guardrails</h2>
-                <p class="muted">Target weights, Small+ESG 30% cap, Tata SC frozen recovery &amp; overlap flags.</p>
+                <p class="muted">Target weights, Small+ESG cap, paused SIPs &amp; qualitative flags.</p>
               </div>
               <button type="button" class="explain-btn" data-explain="exp_diversification">Explain Overlap</button>
             </div>
             <div id="structural-guardrails"></div>
             <div class="inline-actions">
-              <button type="button" class="explain-btn secondary" data-explain="exp_tata_recovery">Tata SC Status</button>
+              <button type="button" class="explain-btn secondary" data-explain="exp_frozen_recovery">SIP Status</button>
             </div>
           </article>
 
@@ -330,7 +339,7 @@
       </div>
       <div id="drawer-badges" class="drawer-badges"></div>
       <div id="drawer-telemetry" class="drawer-telemetry"></div>
-      <div id="drawer-body" class="drawer-body">
+      <div id="drawer-body" class="drawer-body" aria-live="polite">
         <p class="muted">Click any micro-graph bar, chart date point, fund row, or signal to inspect the exact reason behind the move and how it fits a 2–3 year SIP horizon.</p>
       </div>
       <div id="drawer-news" class="drawer-news"></div>
@@ -346,6 +355,17 @@
         <button type="button" id="health-close-btn" class="icon-close" aria-label="Close Data Health">×</button>
       </div>
       <div id="health-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- MULTI-USER ONBOARDING & AUTH MODAL -->
+  <div id="onboarding-modal" class="health-modal" hidden role="dialog" aria-modal="true" aria-labelledby="onboarding-modal-title">
+    <div class="health-dialog">
+      <div class="drawer-head">
+        <h3 id="onboarding-modal-title">Your SIP Portfolio &amp; Sync</h3>
+        <button type="button" id="onboarding-close-btn" class="icon-close" aria-label="Close Portfolio Setup">×</button>
+      </div>
+      <div id="onboarding-modal-body"></div>
     </div>
   </div>
 

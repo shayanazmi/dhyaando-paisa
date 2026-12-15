@@ -58,7 +58,7 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Financials Concentration",
-      "simple_essay": "When you run a monthly SIP into Indian mutual funds, the portfolio naturally gathers overlapping names. The tracker shows a financial-services weight of roughly thirty percent, which means your money is spread across several large banks and asset-management houses. Because these stocks move together, a sector-wide event can lift or drag the entire group, raising your overall risk share without you realizing it.\n\nThe portfolio’s volatility sits at about fourteen point eight percent, a level that reflects both the stability of blue-chip banks and the occasional swing in broader market sentiment. You can test this intuition by imagining a Reserve Bank policy shift; if rates move, every holding in that thirty-percent slice reacts, pulling the portfolio’s average up or down in tandem.\n\nESG scoring adds another layer. The fund carries an ESG weight of eleven point five percent, with a composite score of thirty. This suggests the underlying businesses meet basic sustainability criteria, but the concentration remains tilted toward financials. If you want to reduce overlap, consider topping up a fund with a higher weight in consumer goods or technology, which would dilute the financial-services share and smooth out the volatility curve over time.",
+      "simple_essay": "When you run a monthly SIP into Indian mutual funds, the portfolio naturally gathers overlapping names. The tracker shows a financial-services weight of roughly thirty percent, which means your money is spread across several large banks and asset-management houses. Because these stocks move together, a sector-wide event can lift or drag the entire group, raising your overall risk share without you realizing it.\n\nThe portfolio\u2019s volatility sits at about fourteen point eight percent, a level that reflects both the stability of blue-chip banks and the occasional swing in broader market sentiment. You can test this intuition by imagining a Reserve Bank policy shift; if rates move, every holding in that thirty-percent slice reacts, pulling the portfolio\u2019s average up or down in tandem.\n\nESG scoring adds another layer. The fund carries an ESG weight of eleven point five percent, with a composite score of thirty. This suggests the underlying businesses meet basic sustainability criteria, but the concentration remains tilted toward financials. If you want to reduce overlap, consider topping up a fund with a higher weight in consumer goods or technology, which would dilute the financial-services share and smooth out the volatility curve over time.",
       "quant_summary": "Diversification Ratio 1.054, Portfolio Vol 14.82%, Small+ESG weight 11.5% vs 30.0% cap; Financials exposure 30.49%.",
       "citations": [
         "36M Aligned Covariance & Crisis Correlation",
@@ -169,6 +169,19 @@
       ],
       "grounding_passed": true,
       "word_count": 86,
+      "source_mode": "deterministic_fallback"
+    },
+    "exp_frozen_recovery": {
+      "id": "exp_frozen_recovery",
+      "title": "Why Tata Small Cap Stays Frozen",
+      "simple_essay": "Tata Small Cap holds Rs. 2,431 against Rs. 2,400 invested (+1.29%), with fresh monthly contributions stopped while Bandhan Small Cap handles ongoing small-cap allocation.\n\nFreezing further SIPs instead of rushing to exit an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units recover naturally alongside earnings cycles without adding new risk to small caps.\n\nKeeping this line item in view on the dashboard ensures frozen capital is never forgotten during future rebalancing checkpoints.",
+      "quant_summary": "Frozen holding (SIP Rs.0/mo): invested Rs. 2,400, current Rs. 2,431, drawdown -14.6%.",
+      "citations": [
+        "Seed Ledger Status (Frozen)",
+        "AMFI NAV 145206"
+      ],
+      "grounding_passed": true,
+      "word_count": 84,
       "source_mode": "deterministic_fallback"
     }
   }

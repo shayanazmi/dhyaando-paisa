@@ -191,35 +191,43 @@ def build_weekly_deepdive(
     )
     sc_esg_cap = float(goal_cfg.get("smallcap_esg_cap_pct", 30.0))
 
-    tata = funds.get("145206")
-    tata_recovery = None
-    if tata:
-        gap_cost = round(tata["invested"] - tata["current"], 2)
-        tata_recovery = {
-            "scheme_code": "145206",
-            "status": "frozen",
-            "invested": tata["invested"],
-            "current": tata["current"],
-            "pnl_pct": tata["pnl_pct"],
-            "drawdown_from_peak_pct": tata["drawdown_full_curr_pct"],
-            "recovery_gap_to_cost_inr": max(0.0, gap_cost),
-        }
+    frozen_holdings: list[dict[str, Any]] = []
+    for code, f_row in funds.items():
+        if not f_row.get("active", True) or f_row.get("status") == "frozen":
+            gap_cost = round(float(f_row["invested"]) - float(f_row["current"]), 2)
+            frozen_holdings.append({
+                "scheme_code": code,
+                "short_name": f_row["short_name"],
+                "status": "frozen",
+                "invested": f_row["invested"],
+                "current": f_row["current"],
+                "pnl_pct": f_row["pnl_pct"],
+                "drawdown_from_peak_pct": f_row["drawdown_full_curr_pct"],
+                "recovery_gap_to_cost_inr": max(0.0, gap_cost),
+            })
 
-    # 6-Factor qualitative / bias & inversion flags
+    tata_recovery = next((fh for fh in frozen_holdings if fh["scheme_code"] == "145206"), None)
+
+    # 6-Factor qualitative / bias & inversion flags (strictly scoped to user's actual held funds)
     held_qual = qual_meta.get("held_funds", {})
     overlap_notes = qual_meta.get("portfolio_overlap_notes", {})
     qual_flags: list[dict[str, Any]] = []
-    fin_pct = float(overlap_notes.get("financials_sector_exposure_pct", 30.49))
-    fin_thresh = float(overlap_notes.get("sector_concentration_threshold_pct", 25.0))
-    if fin_pct > fin_thresh:
-        qual_flags.append({
-            "scope": "Portfolio",
-            "factor": "Sector Concentration",
-            "severity": "watch",
-            "detail": f"Financials exposure at {fin_pct:.2f}% exceeds {fin_thresh:.0f}% threshold.",
-        })
+    sector_exposure_pct: float | None = None
+    if held_qual and set(funds.keys()) == set(held_qual.keys()) and overlap_notes:
+        fin_pct = float(overlap_notes.get("financials_sector_exposure_pct", 0.0))
+        fin_thresh = float(overlap_notes.get("sector_concentration_threshold_pct", 25.0))
+        sector_exposure_pct = fin_pct
+        if fin_pct > fin_thresh:
+            qual_flags.append({
+                "scope": "Portfolio",
+                "factor": "Sector Concentration",
+                "severity": "watch",
+                "detail": f"Financials exposure at {fin_pct:.2f}% exceeds {fin_thresh:.0f}% threshold.",
+            })
 
     for code, q in held_qual.items():
+        if code not in funds:
+            continue
         aum = float(q.get("aum_cr", 0))
         aum_thr = float(q.get("aum_bloat_threshold_cr", 999999))
         if aum > aum_thr:
@@ -247,9 +255,16 @@ def build_weekly_deepdive(
                 "detail": f"Direct TER {ter:.2f}% sits slightly above category median {med_ter:.2f}%.",
             })
 
-    # Category Peer Benchmarking (descriptive ranking of existing categories only)
+    # Category Peer Benchmarking (descriptive ranking scoped to categories held by this portfolio)
+    held_cats = {str(f.get("category", "")).lower() for f in funds.values()}
+    peer_buckets: list[str] = []
+    if any("small" in cat for cat in held_cats):
+        peer_buckets.append("small_cap")
+    if any("esg" in cat or "ethical" in cat for cat in held_cats):
+        peer_buckets.append("esg_ethical")
+
     peer_rankings: dict[str, list[dict[str, Any]]] = {}
-    for bucket in ("small_cap", "esg_ethical"):
+    for bucket in peer_buckets:
         rows: list[dict[str, Any]] = []
         for _, p_meta in qual_meta.get(bucket, {}).items():
             c_code = str(p_meta.get("code", ""))
@@ -279,6 +294,8 @@ def build_weekly_deepdive(
             "smallcap_esg_weight_pct": safe_round(sc_esg_weight, 2),
             "smallcap_esg_cap_pct": sc_esg_cap,
             "smallcap_esg_within_cap": sc_esg_weight <= sc_esg_cap,
+            "sector_exposure_pct": sector_exposure_pct,
+            "frozen_holdings": frozen_holdings,
             "tata_small_cap_recovery": tata_recovery,
             "qualitative_flags": qual_flags,
         },

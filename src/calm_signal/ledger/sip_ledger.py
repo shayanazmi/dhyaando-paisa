@@ -85,8 +85,12 @@ def sync_autonomous_sips(
         lots = holding.get("lots", [])
         existing_yms = {lot["date"][:7] for lot in lots}
         if not lots:
-            continue
-        last_seed_ym = max(lot["date"][:7] for lot in lots)
+            start_dt = str(holding.get("start_date") or "").strip()
+            if len(start_dt) < 7:
+                continue
+            last_seed_ym = start_dt[:7]
+        else:
+            last_seed_ym = max(lot["date"][:7] for lot in lots)
         latest_nav_date = series.index[-1].date()
         end_ym = min(today_dt, latest_nav_date + timedelta(days=5)).strftime("%Y-%m")
         sip_day = int(holding.get("sip_day", 5))

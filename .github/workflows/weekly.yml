@@ -26,10 +26,18 @@ jobs:
           python-version: "3.13"
           cache: "pip"
 
+      - name: Cache AMFI NAV history
+        uses: actions/cache@v4
+        with:
+          path: .cache/amfi
+          key: ${{ runner.os }}-amfi-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-amfi-
+
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          pip install -r requirements.txt -r requirements-dev.txt
 
       - name: Run full weekly quant & grounded explainer pipeline
         env:
@@ -49,8 +57,13 @@ jobs:
             echo "No weekly snapshot changes to commit."
           else
             git commit -m "chore(data): weekly quant deep-dive [skip ci]"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push && break
+              if [ "$attempt" -eq 3 ]; then
+                exit 1
+              fi
+              sleep 2
+            done
           fi
 
   deploy:

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "fluid": true,
+  "buildCommand": "rm -rf _site && mkdir -p _site/data && cp -r web/* _site/ && cp -r data/v1 _site/data/v1",
+  "outputDirectory": "_site",
+  "functions": {
+    "api/**/*.py": {
+      "maxDuration": 300,
+      "excludeFiles": "{tests/**,docs/**,_site/**,.github/**,.venv/**,data/**,scripts/**}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ],
+  "schedules": {
+    "daily-sync": {
+      "schedule": "37 1 * * *",
+      "path": "/api/cron/daily",
+      "requestMethod": "GET",
+      "jitter": 15
+    },
+    "weekly-sync": {
+      "schedule": "37 13 * * 0",
+      "path": "/api/cron/weekly",
+      "requestMethod": "GET",
+      "jitter": 15
+    }
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    },
+    {
+      "source": "/data/v1/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=300, must-revalidate" }
+      ]
+    }
+  ]
+}

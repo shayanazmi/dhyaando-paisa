@@ -55,7 +55,7 @@ def run_pipeline(mode: str = "all", out_dir: Path | None = None, cache_dir: Path
     yf_dfs, yf_status = fetch_market_regime(cache_dir=work_cache)
 
     held_codes = [str(f["scheme_code"]) for f in config.get("funds", [])]
-    missing_held = [c for c in held_codes if c not in amfi_series or amfi_series[c].empty]
+    missing_held = [c for c in held_codes if c not in amfi_series or len(amfi_series[c]) < 2]
 
     existing_daily = load_existing_json(target_dir / "daily_pulse.json")
     existing_weekly = load_existing_json(target_dir / "weekly_deepdive.json")
@@ -88,7 +88,7 @@ def run_pipeline(mode: str = "all", out_dir: Path | None = None, cache_dir: Path
         news_payload = load_existing_json(target_dir / "news.json") or news_payload
 
     if daily_pulse is not None:
-        exp_payload, llm_status = build_explanations(daily_pulse, weekly_deepdive, news_payload, mode=mode)
+        exp_payload, llm_status = build_explanations(daily_pulse, weekly_deepdive, news_payload, mode=mode, config=config)
         atomic_write_json(exp_payload, target_dir / "explanations.json", "explanations.schema.json")
     else:
         llm_status = {"provider": "nvidia_nim", "status": "skipped", "reason": "no valid daily_pulse snapshot"}

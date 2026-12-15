@@ -118,7 +118,7 @@ def test_qual_meta_stale_detection() -> None:
 
 def test_zero_pii_and_zero_secrets_in_repo() -> None:
     """Ensure no accidental PII keys, emails, folio IDs, or API keys exist in config/ or src/."""
-    forbidden = ("order_id", "@gmail.com", "FIREBASE_TOKEN", "AIzaSy", "nvapi-", "folio_no", "pan_number")
+    forbidden = ("order_id", "@gmail.com", "FIREBASE_TOKEN", "AIzaSy", "nvapi-", "gsk_", "folio_no", "pan_number")
     for folder in (CONFIG_DIR, REPO_ROOT / "src"):
         for path in folder.rglob("*"):
             if path.is_file() and path.suffix in (".json", ".py"):

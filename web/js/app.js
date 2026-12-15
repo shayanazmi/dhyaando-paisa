@@ -13,14 +13,15 @@ import {
 } from "./chartRenderer.js";
 import { loadHistorySeries, loadInitialBundle } from "./dataClient.js";
 import { initHealthPanel } from "./healthPanel.js";
+import { initOnboardingModal } from "./onboardingModal.js";
 
-const FUND_COLOR_CLASSES = {
-  "120586": "c-blue",
-  "118989": "c-green",
-  "147946": "c-amber",
-  "148516": "c-pink",
-  "145206": "c-cyan",
-};
+const PALETTE_CLASSES = ["c-blue", "c-green", "c-amber", "c-pink", "c-cyan"];
+
+function getFundColorClass(code) {
+  const funds = state.bundle?.daily?.funds ? Object.keys(state.bundle.daily.funds) : [];
+  const idx = funds.indexOf(String(code));
+  return PALETTE_CLASSES[(idx >= 0 ? idx : 0) % PALETTE_CLASSES.length];
+}
 
 const state = {
   view: "daily",
@@ -29,12 +30,14 @@ const state = {
   trajectoryMode: "growth",
   newsCategory: "all",
   showAllNews: false,
+  privacyMasked: sessionStorage.getItem("dp_privacy_masked") === "1",
   bundle: null,
   history: null,
 };
 
 function fmtInr(v) {
   if (v == null || Number.isNaN(Number(v))) return "—";
+  if (state.privacyMasked) return "₹•••••";
   return `₹${Number(v).toLocaleString("en-IN", { maximumFractionDigits: 0 })}`;
 }
 
@@ -59,16 +62,21 @@ function renderHeroSummary() {
   const vix = daily.live_regime?.india_vix_yf || {};
   const vixVal = vix.close != null ? Number(vix.close) : null;
 
+  const frozenList = Object.values(daily.funds || {}).filter((f) => !f.active || f.status === "frozen");
+  const sipLabel = p.monthly_sip_total_inr > 0 ? `${fmtInr(p.monthly_sip_total_inr)}/mo SIP` : "Portfolio Tracking";
   document.getElementById("hero-eyebrow").textContent =
-    `AMFI Valuation: ${daily.common_amfi_date || "—"} · SIP 5th Monthly`;
+    `AMFI Valuation: ${daily.common_amfi_date || "—"} · ${sipLabel}`;
 
   const calmVix = vixVal == null || vixVal < 15;
   const calmDay = p.day_pct == null || Math.abs(Number(p.day_pct)) < 1.25;
   document.getElementById("hero-headline").textContent =
     calmVix && calmDay ? "All calm today. Nothing needs you." : "Steady on course. Check context.";
 
+  const nextNote = frozenList.length
+    ? `${frozenList.length} paused holding(s) tracked without fresh SIPs.`
+    : "Scheduled monthly SIPs accrue automatically after AMFI allotment.";
   document.getElementById("hero-sub").textContent =
-    `Your portfolio stands at ${fmtInr(p.current)} (${fmtSignedPct(p.day_pct)} today). Next ${fmtInr(p.monthly_sip_total_inr)} SIP accrues on the 5th as usual.`;
+    `Your portfolio stands at ${fmtInr(p.current)} (${fmtSignedPct(p.day_pct)} today). ${nextNote}`;
 
   const tilesWrap = document.getElementById("hero-tiles");
   tilesWrap.replaceChildren();
@@ -195,7 +203,7 @@ function renderMicroGraphs() {
       makeBarButton(
         f.short_name,
         (Math.abs(fd) / maxAbs1d) * 100,
-        fd >= 0 ? FUND_COLOR_CLASSES[code] || "c-green" : "c-coral",
+        fd >= 0 ? getFundColorClass(code) : "c-coral",
         fmtSignedPct(fd),
         (el) => triggerInsight({ chartId: "micro_1d_fund", explanationId: `exp_fund_${code}`, datum: { schemeCode: code } }, el)
       )
@@ -301,17 +309,21 @@ function renderMicroGraphs() {
       makeBarButton(
         row.short_name,
         Number(row.actual_weight_pct || 0),
-        FUND_COLOR_CLASSES[code] || "c-blue",
+        getFundColorClass(code),
         `${fmtNum(row.actual_weight_pct, 1)}% / ${fmtNum(row.target_weight_pct, 0)}%`,
         (el) => triggerInsight({ chartId: "micro_split", explanationId: `exp_fund_${code}`, datum: { schemeCode: code } }, el)
       )
     );
   }
   const st = weekly?.structural || {};
+  const frozenRows = st.frozen_holdings || [];
+  const frozenNote = frozenRows.length
+    ? ` · ${frozenRows.map((fh) => `${fh.short_name} paused`).join(", ")}`
+    : " · all holdings active";
   document.getElementById("micro-split-simple").textContent =
     `Small+ESG weight is ${fmtNum(st.smallcap_esg_weight_pct, 1)}% (limit ${fmtNum(st.smallcap_esg_cap_pct, 0)}%).`;
   document.getElementById("micro-split-quant").textContent =
-    `Small+ESG ${fmtNum(st.smallcap_esg_weight_pct)}% / ${fmtNum(st.smallcap_esg_cap_pct)}% cap · Tata SC frozen ${fmtNum(funds["145206"]?.weight_pct, 1)}%`;
+    `Small+ESG ${fmtNum(st.smallcap_esg_weight_pct)}% / ${fmtNum(st.smallcap_esg_cap_pct)}% cap${frozenNote}`;
 
   // 5. Last 1 year: funds vs market (Chart.js canvas)
   renderMicro1yChart(funds, (ctx) => triggerInsight(ctx, document.getElementById("card-micro-1y")));
@@ -325,19 +337,23 @@ function renderMicroGraphs() {
   // 6. Where does my monthly SIP go?
   const b6 = document.getElementById("micro-sip-body");
   b6.replaceChildren();
-  const totalSip = Math.max(1, Number(p.monthly_sip_total_inr || 2000));
+  const totalSip = Math.max(1, Number(p.monthly_sip_total_inr || 0));
   const stack = document.createElement("div");
   stack.className = "stacked-sip";
   const leg = document.createElement("div");
   leg.className = "legend-grid";
 
-  for (const [code, f] of Object.entries(funds)) {
+  const entriesList = Object.entries(funds);
+  const activeCount = entriesList.filter(([, f]) => f.active && Number(f.monthly_sip_inr || 0) > 0).length;
+  const pausedNames = entriesList.filter(([, f]) => !f.active || Number(f.monthly_sip_inr || 0) <= 0).map(([, f]) => f.short_name);
+
+  entriesList.forEach(([code, f], idx) => {
     const amt = Number(f.monthly_sip_inr || 0);
-    const colCls = FUND_COLOR_CLASSES[code] || "c-blue";
+    const colCls = getFundColorClass(code);
     if (amt > 0) {
       const seg = document.createElement("button");
       seg.type = "button";
-      seg.className = `stacked-seg ${colCls} ${code === "147946" || code === "118989" ? "light-ink" : ""}`;
+      seg.className = `stacked-seg ${colCls} ${idx % 3 === 1 ? "light-ink" : ""}`;
       seg.style.width = `${((amt / totalSip) * 100).toFixed(1)}%`;
       seg.textContent = `${Math.round((amt / totalSip) * 100)}%`;
       seg.title = `${f.short_name}: ${fmtInr(amt)}/mo`;
@@ -352,22 +368,23 @@ function renderMicroGraphs() {
     li.className = "legend-item";
     li.addEventListener("click", () =>
       triggerInsight(
-        { chartId: "micro_sip", explanationId: code === "145206" ? "exp_tata_recovery" : `exp_fund_${code}`, datum: { schemeCode: code } },
+        { chartId: "micro_sip", explanationId: !f.active ? "exp_frozen_recovery" : `exp_fund_${code}`, datum: { schemeCode: code } },
         li
       )
     );
     const sw = document.createElement("span");
     sw.className = `swatch ${colCls}`;
     const txt = document.createElement("span");
-    txt.textContent = amt > 0 ? `${f.short_name} (${fmtInr(amt)})` : `${f.short_name} (Frozen)`;
+    txt.textContent = amt > 0 ? `${f.short_name} (${fmtInr(amt)})` : `${f.short_name} (Paused)`;
     li.append(sw, txt);
     leg.appendChild(li);
-  }
+  });
   b6.append(stack, leg);
-  document.getElementById("micro-sip-simple").textContent =
-    `${fmtInr(totalSip)} goes out on the 5th. Tata Small Cap is frozen at ₹0.`;
+  document.getElementById("micro-sip-simple").textContent = pausedNames.length
+    ? `${fmtInr(p.monthly_sip_total_inr)} active monthly SIP. Paused: ${pausedNames.join(", ")}.`
+    : `${fmtInr(p.monthly_sip_total_inr)} active monthly SIP across ${activeCount} fund(s).`;
   document.getElementById("micro-sip-quant").textContent =
-    `5th monthly · active 4/5 schemes · stamp duty 0.005%`;
+    `active ${activeCount}/${entriesList.length} schemes · stamp duty 0.005%`;
 }
 
 function renderSignals() {
@@ -895,7 +912,7 @@ function renderWeeklyView() {
 
 async function ensureHistoryLoaded() {
   if (!state.history) {
-    state.history = await loadHistorySeries();
+    state.history = await loadHistorySeries(state.bundle?.isDemo ?? true);
   }
   const pinsRow = document.getElementById("chart-pins-row");
   pinsRow.replaceChildren();
@@ -983,6 +1000,47 @@ async function boot() {
   wireEvents();
 
   state.bundle = await loadInitialBundle();
+  const onboard = initOnboardingModal(state.bundle.session, async () => {
+    state.history = null;
+    await boot();
+  });
+
+  const demoBanner = document.getElementById("demo-mode-banner");
+  const demoConnectBtn = document.getElementById("demo-connect-btn");
+  const authPortalBtn = document.getElementById("auth-portal-btn");
+  const privacyBtn = document.getElementById("privacy-lock-btn");
+
+  if (demoBanner) {
+    demoBanner.hidden = !state.bundle.isDemo;
+    const demoText = document.getElementById("demo-banner-text");
+    if (demoText && state.bundle.needsSetup) {
+      demoText.textContent = "Welcome! Add your SIP funds or upload a CAS PDF to replace this demo portfolio.";
+    }
+  }
+  if (authPortalBtn) {
+    authPortalBtn.textContent = state.bundle.session?.authenticated ? "My Portfolio" : "Sign in";
+    authPortalBtn.onclick = () => onboard.open();
+  }
+  if (demoConnectBtn) {
+    demoConnectBtn.onclick = () => onboard.open();
+  }
+  if (state.bundle.needsSetup) {
+    onboard.open();
+  }
+  if (privacyBtn) {
+    privacyBtn.setAttribute("aria-pressed", String(state.privacyMasked));
+    privacyBtn.textContent = state.privacyMasked ? "Show ₹" : "Hide ₹";
+    privacyBtn.onclick = () => {
+      state.privacyMasked = !state.privacyMasked;
+      sessionStorage.setItem("dp_privacy_masked", state.privacyMasked ? "1" : "0");
+      privacyBtn.setAttribute("aria-pressed", String(state.privacyMasked));
+      privacyBtn.textContent = state.privacyMasked ? "Show ₹" : "Hide ₹";
+      renderHeroSummary();
+      renderMicroGraphs();
+      renderFundsTable();
+    };
+  }
+
   document.getElementById("amfi-date-pill").textContent = `AMFI Date: ${state.bundle.daily.common_amfi_date}`;
   initHealthPanel(state.bundle.health);
   renderHeroSummary();
