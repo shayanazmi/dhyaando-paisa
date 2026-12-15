@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-14T16:19:34Z",
+  "generated_at_utc": "2026-12-15T20:52:02Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,175 +10,193 @@
   },
   "items": [
     {
-      "id": "news_9c5597067bd4",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Auction of Government of India Dated Securities",
-      "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification A…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
-      "published_utc": "2026-12-14T19:15:00Z"
-    },
-    {
-      "id": "news_185b7d436ad3",
+      "id": "news_ac09c56abe3c",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico.…",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "published_utc": "2026-12-14T16:19:33Z"
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "summary": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital…",
+      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+      "published_utc": "2026-12-15T20:52:02Z"
     },
     {
-      "id": "news_8d2dfed3e5e4",
+      "id": "news_bab3a8f323c4",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Settlement Order in the matter of Axis Securities Limited",
-      "summary": "Settlement Order in the matter of Axis Securities Limited",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
-      "published_utc": "2026-12-14T16:19:28Z"
+      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "summary": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+      "published_utc": "2026-12-15T20:51:58Z"
     },
     {
-      "id": "news_0a67562f07a7",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "SEBI panel backs scrapping additional disclosure norms for FPIs",
-      "summary": "Proposal likely to get approved by SEBI board on December 22 as majority responses to consultation paper favour withdrawal",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-panel-backs-scrapping-additional-disclosure-norms-for-fpis/article71814565.ece",
-      "published_utc": "2026-12-14T16:14:08Z"
-    },
-    {
-      "id": "news_4604bff0c8bb",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Businessman held for allowing cyber fraudsters to route ₹1.25 crore through his bank account",
-      "summary": "An 81-year-old retired industrialist was duped of ₹1.31 crore by fraudsters posing as officials of the police, CBI and Department of Telecommunications, who threatened him with arrest in a fabricated criminal case.",
-      "url": "https://www.thehindu.com/news/national/telangana/businessman-held-for-allowing-cyber-fraudsters-to-route-125-crore-through-his-bank-account/article71814554.ece",
-      "published_utc": "2026-12-14T16:04:15Z"
-    },
-    {
-      "id": "news_9265bf516f6c",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Maserati's Sports Car Could Finally Get The V8 It Deserves",
-      "summary": "Maserati says it's getting closer to fitting its new V8 into the McPura, but some engineering challenges remain.",
-      "url": "https://www.motor1.com/news/818782/maserati-mcpura-new-v8-engine/",
-      "published_utc": "2026-12-14T16:00:00Z"
-    },
-    {
-      "id": "news_1ca5ce2b005d",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Analysts turn bullish on Anthropic shares after IPO, set target price up to $175",
-      "summary": "At least nine brokerages, including Goldman Sachs and Morgan Stanley, initiated bullish coverage on Anthropic, setting price targets between $148 and $175. Analysts cited enterprise AI demand and technological strengths, while warning abou…",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/analysts-turn-bullish-on-anthropic-shares-after-ipo-set-target-price-up-to-175/slideshow/136733721.cms",
-      "published_utc": "2026-12-14T15:37:55Z"
-    },
-    {
-      "id": "news_b46e9d0483c6",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
-      "summary": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
-      "published_utc": "2026-12-14T15:31:27Z"
-    },
-    {
-      "id": "news_6fdc4e2cf9c4",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "When does an NRI qualify for exemption from return filing for dividend income?",
-      "summary": "An NRI will not be required to file an income-tax return in India if their total income comprises only dividend income and the dividend-paying companies have deducted TDS at the applicable rate of 20%, along with applicable surcharge and c…",
-      "url": "https://www.livemint.com/money/personal-finance/when-does-an-nri-qualify-for-exemption-from-return-filing-for-dividend-income-11797223270845.html",
-      "published_utc": "2026-12-14T15:25:19Z"
-    },
-    {
-      "id": "news_af17fe68c75b",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Mumbai University’s new anti-paper leak system: What is it and how will it prevent exam fraud? All you need to know",
-      "summary": "Mumbai University is changing how it prepares exam papers to prevent leaks. Under its new system, questions will be randomly picked from a large question bank and papers generated shortly before exams. The system has already been tested fo…",
-      "url": "https://www.livemint.com/news/india/mumbai-university-s-new-anti-paper-leak-system-what-is-it-and-how-will-it-prevent-exam-fraud-all-you-need-to-know-11797259192038.html",
-      "published_utc": "2026-12-14T15:07:42Z"
-    },
-    {
-      "id": "news_e10611b700c2",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Gold’s Great Correction and the Emerging Stress Test For India’s Gold Loan Ecosystem",
-      "summary": "As gold prices decline, the value of the loan has now reached, or even surpassed, the value of the gold jewellery itself. Consequently, for many NBFCs, a 'margin call' has been triggered, with lenders asking borrowers either to pledge addi…",
-      "url": "https://thewire.in/economy/golds-great-correction-and-the-emerging-stress-test-for-india",
-      "published_utc": "2026-12-14T15:04:24Z"
-    },
-    {
-      "id": "news_7921cd67c305",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-14T15:03:43Z"
-    },
-    {
-      "id": "news_d62d058b8c27",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Worshipping the Pole: What India’s Foreign Policy Strategists Keep Getting Wrong",
-      "summary": "A new book by Happymon Jacob, which examines how India adopted and then discarded nonalignment, inadvertently exposes how disconnected the Indian foreign policymaking apparatus is from the material needs of the country.",
-      "url": "https://thewire.in/books/worshipping-the-pole-what-indias-foreign-policy-strategists-keep-getting-wrong",
-      "published_utc": "2026-12-14T14:59:53Z"
-    },
-    {
-      "id": "news_ac44d61befce",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
-      "summary": "\"We look forward to working with NASA.\"",
-      "url": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
-      "published_utc": "2026-12-14T14:59:03Z"
-    },
-    {
-      "id": "news_1a1b23724b52",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Carlsberg India bets on youth, premiumisation ahead of ₹3,673 crore IPO",
-      "summary": "Carlsberg India is betting on rising beer consumption among younger consumers, premiumisation and disciplined spending to drive profitable growth ahead of its ₹3,672.80 crore IPO",
-      "url": "https://www.business-standard.com/markets/ipo/carlsberg-india-bets-on-youth-premiumisation-ahead-of-3-673-crore-ipo-126121401258_1.html",
-      "published_utc": "2026-12-14T14:39:20Z"
-    },
-    {
-      "id": "news_96f6ec343916",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors bi…",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "published_utc": "2026-12-14T13:10:00Z"
-    },
-    {
-      "id": "news_2c851c92ae68",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-14T12:31:22Z"
-    },
-    {
-      "id": "news_47163314745d",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 13, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
-      "published_utc": "2026-12-14T11:45:00Z"
-    },
-    {
-      "id": "news_91a38f1d49ba",
+      "id": "news_310faf2005a0",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "published_utc": "2026-12-13T21:51:05Z"
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "published_utc": "2026-12-15T20:49:47Z"
+    },
+    {
+      "id": "news_578fd774c84f",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published_utc": "2026-12-15T20:34:26Z"
+    },
+    {
+      "id": "news_0c5adab2907d",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Russia and Ukraine free 1,000 prisoners of war",
+      "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
+      "published_utc": "2026-12-15T19:58:29Z"
+    },
+    {
+      "id": "news_a3b9ede4be7a",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Miami Court Issues Summons to Modi During G20 Visit",
+      "summary": "The summonses stem from a civil lawsuit alleging that Indian police tortured the brother of a US-based Sikh activist in retaliation for his political advocacy.",
+      "url": "https://thewire.in/world/miami-court-issues-summons-to-modi-during-g20-visit",
+      "published_utc": "2026-12-15T19:49:04Z"
+    },
+    {
+      "id": "news_1dc21db20d31",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
+      "summary": "Justice Amit Mahajan observed that the court's October 29 order was very clear that if the two show-cause notices to the athlete are decided after two weeks, the decision would be kept in abeyance till January 20",
+      "url": "https://www.thehindu.com/news/national/six-month-wfi-ban-on-vinesh-phogat-suspended-says-delhi-high-court/article71816994.ece",
+      "published_utc": "2026-12-15T19:45:57Z"
+    },
+    {
+      "id": "news_022c5836f6f2",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+      "summary": "The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders. 2. Feedback…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+      "published_utc": "2026-12-15T19:20:00Z"
+    },
+    {
+      "id": "news_1b9a4498cc2e",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Veeramani of ‘Gem Granites’ had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
+      "summary": "Justice N. Ramesh also told that Veeramani, facing multiple child sexual assault cases, had recently written a letter to the Special Judge for POCSO cases in Chennai regarding the purchase of bullion",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/veeramani-of-gem-granites-had-purchased-11788-kg-of-gold-for-investment-purposes-prakash-kanniah-tells-madras-high-court/article71818297.ece",
+      "published_utc": "2026-12-15T19:06:46Z"
+    },
+    {
+      "id": "news_0a4bd998dad1",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of Reve…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
+      "published_utc": "2026-12-15T19:00:00Z"
+    },
+    {
+      "id": "news_f9aa6c0b4c3b",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "published_utc": "2026-12-15T18:49:20Z"
+    },
+    {
+      "id": "news_6a2c37836098",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Ujjivan SFB raises FD rates to 8.20%, City Union Bank offers up to 7.80%: Check latest FD rates and tenures",
+      "summary": "Ujjivan Small Finance Bank has raised its highest FD rate to 8.20% for regular customers and 8.70% for senior citizens. City Union Bank has introduced 333, 444 and 555-day deposits, with rates going up to 7.80% for super senior citizens.",
+      "url": "https://www.livemint.com/money/personal-finance/ujjivan-sfb-raises-fd-rates-to-8-20-city-union-bank-offers-up-to-7-80-check-latest-fd-rates-and-tenures-11797359170967.html",
+      "published_utc": "2026-12-15T18:34:48Z"
+    },
+    {
+      "id": "news_89c23e86e8ed",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-15T18:22:58Z"
+    },
+    {
+      "id": "news_691edcbbedc2",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "What If Volkswagen Had Its Own Porsche 911? Meet The SP3",
+      "summary": "Volkswagen could have a seriously compelling sports car on its hands if it borrowed Porsche's 911 formula and made it more affordable.",
+      "url": "https://www.motor1.com/news/818941/volkswagen-porsche-911-rendering-concept/",
+      "published_utc": "2026-12-15T18:00:00Z"
+    },
+    {
+      "id": "news_4c95842cb476",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+      "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revise…",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+      "published_utc": "2026-12-15T17:37:25Z"
+    },
+    {
+      "id": "news_91d261f619cd",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "HDFC Bank appoints three new independent directors to its board",
+      "summary": "The bank's Governance, Nomination and Remuneration Committee (GNRC), at its meeting on December 14, recommended the appointment of Bharat Anand, Anshula Kant and Shanti Lal Jain as independent directors, HDFC Bank said in a regulatory fili…",
+      "url": "https://www.thehindu.com/business/hdfc-bank-appoints-three-new-independent-directors-to-its-board/article71819690.ece",
+      "published_utc": "2026-12-15T17:33:37Z"
+    },
+    {
+      "id": "news_e00f153d923f",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Ananya Birla-led Svatantra Microfin raises ₹631 cr from anchor investors",
+      "summary": "Ananya Birla-led Svatantra Microfin on Tuesday raised Rs 631 crore from anchor investors including SBI Mutual Fund, ICICI Prudential Mutual Fund, International Finance Corporation (IFC), ahead of its Rs 2,115-crore initial public offering…",
+      "url": "https://www.business-standard.com/markets/ipo/ananya-birla-led-svatantra-microfin-raises-631-cr-from-anchor-investors-126121501575_1.html",
+      "published_utc": "2026-12-15T17:23:00Z"
+    },
+    {
+      "id": "news_0ffe2977fbce",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "RBI allows banks more flexibility in what business correspondents can do",
+      "summary": "The RBI had introduced two categories of business correspondents: business correspondent-banking outlet (BC-BO), and business correspondent-banking touchpoint. On Tuesday, RBI said that it rejected demands by lenders to allow certain BCs t…",
+      "url": "https://www.livemint.com/news/rbi-allows-banks-more-flexibility-in-what-business-correspondents-can-do-11797347126566.html",
+      "published_utc": "2026-12-15T15:47:03Z"
+    },
+    {
+      "id": "news_34f5966763d2",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Rupee appreciates 19 paise on US interim trade deal injects optimism",
+      "summary": "Brent crude has been at level below $85 a barrel for the second consecutive session adding to the positive sentiments among currency traders",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-appreciates-19-paise-on-us-interim-trade-deal-injects-optimism/article71818660.ece",
+      "published_utc": "2026-12-15T15:17:34Z"
+    },
+    {
+      "id": "news_0bc3ac71c599",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbabl…",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "published_utc": "2026-12-15T13:10:00Z"
+    },
+    {
+      "id": "news_f6dd1e3cfd4e",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years",
+      "summary": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
+      "url": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-15T08:44:20Z"
     },
     {
       "id": "news_b4e1d7e549e8",
@@ -188,24 +206,6 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_9243ea6aea81",
-      "category": "global_macro",
-      "source": "US Federal Reserve Press",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_27d6e721c2ed",
-      "category": "indian_business_mf",
-      "source": "Moneycontrol Mutual Funds",
-      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
-      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
-      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
-      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }
