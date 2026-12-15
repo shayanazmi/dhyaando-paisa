@@ -214,18 +214,23 @@ def test_sync_job_lock_and_api_guards(monkeypatch: pytest.MonkeyPatch) -> None:
     assert job_id == "job_existing_123"
     assert should_exec is False
 
-    # Verify CSRF & Cron auth on actual API handler modules
+    # Verify CSRF, rewrite routing & Cron auth on unified api/index.py handler
+    from calm_signal.web_api.router import resolve_route_and_params
+
+    assert resolve_route_and_params("/api/index?__route=data&kind=daily_pulse") == (
+        "/api/data",
+        {"kind": "daily_pulse"},
+    )
+    assert resolve_route_and_params("/api/schemes/search?q=icici") == (
+        "/api/schemes/search",
+        {"q": "icici"},
+    )
+
     repo_root = Path(__file__).resolve().parents[1]
-
-    def _load_mod(rel_path: str, name: str) -> Any:
-        spec = importlib.util.spec_from_file_location(name, repo_root / rel_path)
-        assert spec and spec.loader
-        mod = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(mod)
-        return mod
-
-    portfolio_mod = _load_mod("api/portfolio.py", "api_portfolio")
-    cron_mod = _load_mod("api/cron/daily.py", "api_cron_daily")
+    spec = importlib.util.spec_from_file_location("api_index", repo_root / "api/index.py")
+    assert spec and spec.loader
+    index_mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(index_mod)
 
     def _invoke(handler_cls: type, method: str, path: str, headers: dict[str, str], body: bytes = b"") -> tuple[int, dict[str, Any]]:
         sent: dict[str, Any] = {"status": 0, "headers": [], "buf": io.BytesIO()}
@@ -244,18 +249,18 @@ def test_sync_job_lock_and_api_guards(monkeypatch: pytest.MonkeyPatch) -> None:
 
     tok = sign_token({"uid": "u1", "email": "u1@example.com", "name": "U1"}, ttl_sec=60)
     st_csrf, body_csrf = _invoke(
-        portfolio_mod.handler,
+        index_mod.handler,
         "POST",
-        "/api/portfolio",
+        "/api/index?__route=portfolio",
         {"Host": "dhyaando-paisa.vercel.app", "Origin": "https://evil.example", "Cookie": f"dp_session={tok}", "Content-Length": "2"},
         b"{}",
     )
     assert st_csrf == 403 and body_csrf["error_code"] == "CSRF_BLOCKED"
 
     st_cron, body_cron = _invoke(
-        cron_mod.handler,
+        index_mod.handler,
         "GET",
-        "/api/cron/daily",
+        "/api/index?__route=cron/daily",
         {"Host": "dhyaando-paisa.vercel.app", "Authorization": "Bearer wrong-secret"},
     )
     assert st_cron == 401 and body_cron["error_code"] == "CRON_UNAUTHORIZED"

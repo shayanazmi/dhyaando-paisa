@@ -10,7 +10,7 @@
     }
   },
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" }
+    { "source": "/api/(.*)", "destination": "/api/index?__route=$1" }
   ],
   "schedules": {
     "daily-sync": {
