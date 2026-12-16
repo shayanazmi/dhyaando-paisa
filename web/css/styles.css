@@ -1530,6 +1530,60 @@ button.mini-stat:hover {
   border-radius: 8px;
 }
 
+.onboard-fund-card {
+  padding: 12px;
+  background: var(--bg-paper);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.onboard-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.onboard-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.onboard-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.onboard-field-lbl {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.onboard-details,
+.onboard-details-sm {
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.onboard-details summary,
+.onboard-details-sm summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 0;
+}
+
+@media (max-width: 640px) {
+  .onboard-fields-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .onboard-input-sm {
   width: 100%;
   min-width: 0;

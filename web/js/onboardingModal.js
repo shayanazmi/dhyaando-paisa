@@ -347,24 +347,16 @@ export function initOnboardingModal(session, onSyncComplete) {
       currentConfig.goal = { target_corpus_inr: 150000, horizon_months: 36, smallcap_esg_cap_pct: 30 };
     }
 
-    // Section 1: Two-Route Clean Onboarding ("Add your mutual funds")
+    // Section 1: Simple Mutual Fund Search + Clean Labeled Cards
     const impSec = el("section", "onboard-section");
-    impSec.appendChild(el("h4", "", "1. Add Your Mutual Funds"));
+    impSec.appendChild(el("h4", "", "Add Your Mutual Funds"));
     impSec.appendChild(
       el(
         "p",
         "muted",
-        "Start by entering your current holdings manually (fastest, no files needed), or optionally import a CAMS/KFintech CAS PDF."
+        "Search your mutual fund below and enter the units or value shown in Groww, Coin, or Kuvera."
       )
     );
-
-    if (activeTab !== "manual" && activeTab !== "cas") activeTab = "manual";
-    const tabBar = el("div", "onboard-tabs");
-    const tabPane = el("div", "onboard-stack");
-    const importTabs = [
-      ["manual", "Enter Holdings Manually"],
-      ["cas", "Import CAMS/KFintech CAS PDF"],
-    ];
 
     function mergeSuggestedFunds(suggested) {
       currentConfig.funds = currentConfig.funds || [];
@@ -377,145 +369,142 @@ export function initOnboardingModal(session, onSyncComplete) {
       renderEditableFunds();
     }
 
-    let searchInputRef = null;
-    function paintImportTab() {
-      tabBar.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.tab === activeTab));
-      tabPane.replaceChildren();
+    const sRow = el("div", "onboard-row");
+    const qIn = el("input", "onboard-input");
+    qIn.type = "search";
+    qIn.placeholder = "Type fund name (e.g. HDFC Mid Cap, Parag Parikh)…";
+    const qBtn = el("button", "btn-secondary", "Search");
+    qBtn.type = "button";
+    const resBox = el("div", "onboard-search-results");
 
-      if (activeTab === "manual") {
-        const sRow = el("div", "onboard-row");
-        const qIn = el("input", "onboard-input");
-        qIn.type = "search";
-        qIn.placeholder = "Search exact AMFI scheme (e.g. Parag Parikh Flexi Cap Direct Growth)…";
-        searchInputRef = qIn;
-        const qBtn = el("button", "btn-secondary", "Search AMFI");
-        qBtn.type = "button";
-        const resBox = el("div", "onboard-search-results");
-
-        qBtn.addEventListener("click", async () => {
-          const q = qIn.value.trim();
-          if (q.length < 2) {
-            resBox.replaceChildren(el("p", "muted", "Enter at least 2 characters."));
-            return;
-          }
-          resBox.replaceChildren(el("p", "muted", "Searching AMFI…"));
-          try {
-            const data = await searchSchemes(q);
-            resBox.replaceChildren();
-            if (!(data.results || []).length) {
-              resBox.appendChild(el("p", "muted", "No schemes matched. Try a shorter AMC keyword."));
-              return;
-            }
-            (data.results || []).slice(0, 8).forEach((item) => {
-              const planBadge = item.plan && item.plan !== "Unknown" ? `${item.plan} · ${item.option || "Growth"}` : item.category;
-              const pick = el("button", "onboard-pick-btn", `${item.scheme_name} [${planBadge}] · ${item.scheme_code}`);
-              pick.type = "button";
-              pick.addEventListener("click", () => {
-                currentConfig.funds = currentConfig.funds || [];
-                const todayIso = new Date().toISOString().slice(0, 10);
-                const existingCount = currentConfig.funds.filter((x) => x.scheme_code === item.scheme_code).length;
-                const pk = existingCount > 0 ? `${item.scheme_code}::folio_${existingCount + 1}` : item.scheme_code;
-                currentConfig.funds.push({
-                  position_key: pk,
-                  scheme_code: item.scheme_code,
-                  folio_ref: existingCount > 0 ? `Folio ${existingCount + 1}` : "",
-                  holding_mode: "soa",
-                  plan: item.plan || "Direct",
-                  option: item.option || "Growth",
-                  short_name: item.short_name,
-                  full_name: item.scheme_name,
-                  category: item.category,
-                  monthly_sip_inr: 0,
-                  sip_day: 5,
-                  active: true,
-                  status: "active",
-                  target_corpus_pct: 0,
-                  tri_proxy: item.tri_proxy,
-                  opening_snapshot: {
-                    units: null,
-                    value_inr: null,
-                    cost_inr: null,
-                    as_of_date: todayIso,
-                    source: "manual",
-                    units_estimated: false,
-                  },
-                });
-                renderEditableFunds();
-                qIn.value = "";
-                resBox.replaceChildren();
-              });
-              resBox.appendChild(pick);
+    let searchTimer = null;
+    async function runLiveSearch() {
+      const q = qIn.value.trim();
+      if (q.length < 2) {
+        resBox.replaceChildren();
+        return;
+      }
+      resBox.replaceChildren(el("p", "muted", "Searching funds…"));
+      try {
+        const data = await searchSchemes(q);
+        resBox.replaceChildren();
+        if (!(data.results || []).length) {
+          resBox.appendChild(el("p", "muted", "No funds matched. Try a shorter name (e.g. 'HDFC Mid')."));
+          return;
+        }
+        (data.results || []).slice(0, 7).forEach((item) => {
+          const planBadge = item.plan && item.plan !== "Unknown" ? `${item.plan} · ${item.option || "Growth"}` : item.category;
+          const pick = el("button", "onboard-pick-btn", `${item.scheme_name} [${planBadge}]`);
+          pick.type = "button";
+          pick.addEventListener("click", () => {
+            currentConfig.funds = currentConfig.funds || [];
+            const todayIso = new Date().toISOString().slice(0, 10);
+            const existingCount = currentConfig.funds.filter((x) => x.scheme_code === item.scheme_code).length;
+            const pk = existingCount > 0 ? `${item.scheme_code}::folio_${existingCount + 1}` : item.scheme_code;
+            currentConfig.funds.push({
+              position_key: pk,
+              scheme_code: item.scheme_code,
+              folio_ref: existingCount > 0 ? `Folio ${existingCount + 1}` : "",
+              holding_mode: "soa",
+              plan: item.plan || "Direct",
+              option: item.option || "Growth",
+              short_name: item.short_name,
+              full_name: item.scheme_name,
+              category: item.category,
+              monthly_sip_inr: 0,
+              sip_day: 5,
+              active: true,
+              status: "active",
+              target_corpus_pct: 0,
+              tri_proxy: item.tri_proxy,
+              opening_snapshot: {
+                units: null,
+                value_inr: null,
+                cost_inr: null,
+                as_of_date: todayIso,
+                source: "manual",
+                units_estimated: false,
+              },
             });
-          } catch (err) {
-            resBox.replaceChildren(el("p", "muted", err.message));
-          }
+            renderEditableFunds();
+            qIn.value = "";
+            resBox.replaceChildren();
+          });
+          resBox.appendChild(pick);
         });
-        sRow.append(qIn, qBtn);
-        tabPane.append(sRow, resBox);
-      } else {
-        tabPane.appendChild(
-          el(
-            "p",
-            "muted",
-            "Zero-PII Contract: Your CAMS/KFintech CAS PDF and password are parsed strictly in memory and discarded immediately."
-          )
-        );
-        const fileIn = el("input", "onboard-input");
-        fileIn.type = "file";
-        fileIn.accept = ".pdf";
-        const pwdIn = el("input", "onboard-input");
-        pwdIn.type = "password";
-        pwdIn.placeholder = "CAS PDF password (e.g. PAN+DOB or custom)";
-        const prevBtn = el("button", "btn-secondary", "Parse & Preview CAS PDF");
-        prevBtn.type = "button";
-        const msg = el("p", "muted", "");
-
-        prevBtn.addEventListener("click", async () => {
-          const file = fileIn.files && fileIn.files[0];
-          if (!file) {
-            msg.textContent = "Please choose a CAMS/KFintech CAS PDF file first.";
-            return;
-          }
-          if (file.size > MAX_UPLOAD_BYTES) {
-            msg.textContent = "File exceeds 3.5 MB upload cap. Use a shorter CAS statement period or enter holdings manually.";
-            return;
-          }
-          prevBtn.disabled = true;
-          msg.textContent = "Parsing and matching ISINs against AMFI directory…";
-          try {
-            const b64 = await readFileAsBase64(file);
-            const res = await previewImport({ kind: "cas_pdf", pdf_base64: b64, password: pwdIn.value });
-            pendingLots = res.lots || [];
-            lastImportWarnings = res.warnings || [];
-            sessionStorage.setItem(DRAFT_KEY, JSON.stringify(pendingLots));
-            mergeSuggestedFunds(res.suggested_funds);
-            const redNote = res.redemptions_applied ? ` (${res.redemptions_applied} redemption/switch outflows applied FIFO)` : "";
-            const unresNote = (res.unresolved_schemes || []).length
-              ? ` · ${res.unresolved_schemes.length} scheme(s) need manual search.`
-              : "";
-            msg.textContent = `Preview ready for approval: ${pendingLots.length} verified transaction(s) across ${(res.suggested_funds || []).length} fund(s)${redNote}${unresNote}`;
-            renderPreviewSummary();
-          } catch (err) {
-            msg.textContent = err.message;
-          } finally {
-            prevBtn.disabled = false;
-          }
-        });
-        tabPane.append(fileIn, pwdIn, prevBtn, msg);
+      } catch (err) {
+        resBox.replaceChildren(el("p", "muted", err.message));
       }
     }
 
-    for (const [id, label] of importTabs) {
-      const b = el("button", "btn-secondary onboard-tab", label);
-      b.type = "button";
-      b.dataset.tab = id;
-      b.addEventListener("click", () => {
-        activeTab = id;
-        paintImportTab();
-      });
-      tabBar.appendChild(b);
-    }
-    paintImportTab();
+    qIn.addEventListener("input", () => {
+      if (searchTimer) clearTimeout(searchTimer);
+      if (qIn.value.trim().length < 2) {
+        resBox.replaceChildren();
+        return;
+      }
+      searchTimer = setTimeout(runLiveSearch, 320);
+    });
+    qIn.addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        if (searchTimer) clearTimeout(searchTimer);
+        runLiveSearch();
+      }
+    });
+    qBtn.addEventListener("click", () => {
+      if (searchTimer) clearTimeout(searchTimer);
+      runLiveSearch();
+    });
+    sRow.append(qIn, qBtn);
+    impSec.append(sRow, resBox);
+
+    // Optional CAS PDF importer tucked cleanly behind a subtle collapsible link
+    const casDetails = document.createElement("details");
+    casDetails.className = "onboard-details";
+    const casSummary = document.createElement("summary");
+    casSummary.textContent = "Have a CAMS or KFintech CAS PDF? Upload it instead";
+    casDetails.appendChild(casSummary);
+    const casBox = el("div", "onboard-stack");
+    const fileIn = el("input", "onboard-input");
+    fileIn.type = "file";
+    fileIn.accept = ".pdf";
+    const pwdIn = el("input", "onboard-input");
+    pwdIn.type = "password";
+    pwdIn.placeholder = "PDF password (usually PAN + DOB)";
+    const prevBtn = el("button", "btn-secondary", "Import CAS PDF");
+    prevBtn.type = "button";
+    const casMsg = el("p", "muted", "");
+
+    prevBtn.addEventListener("click", async () => {
+      const file = fileIn.files && fileIn.files[0];
+      if (!file) {
+        casMsg.textContent = "Choose your CAS PDF file first.";
+        return;
+      }
+      if (file.size > MAX_UPLOAD_BYTES) {
+        casMsg.textContent = "File exceeds 3.5 MB limit. Try a shorter period or enter funds above.";
+        return;
+      }
+      prevBtn.disabled = true;
+      casMsg.textContent = "Reading CAS PDF in memory…";
+      try {
+        const b64 = await readFileAsBase64(file);
+        const res = await previewImport({ kind: "cas_pdf", pdf_base64: b64, password: pwdIn.value });
+        pendingLots = res.lots || [];
+        lastImportWarnings = res.warnings || [];
+        sessionStorage.setItem(DRAFT_KEY, JSON.stringify(pendingLots));
+        mergeSuggestedFunds(res.suggested_funds);
+        casMsg.textContent = `Imported ${pendingLots.length} verified transaction(s) across ${(res.suggested_funds || []).length} fund(s). Review below and click Save.`;
+        renderPreviewSummary();
+      } catch (err) {
+        casMsg.textContent = err.message;
+      } finally {
+        prevBtn.disabled = false;
+      }
+    });
+    casBox.append(fileIn, pwdIn, prevBtn, casMsg);
+    casDetails.appendChild(casBox);
 
     const previewSummary = el("div", "onboard-preview");
     function renderPreviewSummary() {
@@ -539,28 +528,42 @@ export function initOnboardingModal(session, onSyncComplete) {
     }
     renderPreviewSummary();
 
-    impSec.append(tabBar, tabPane, previewSummary);
+    impSec.append(previewSummary);
     body.appendChild(impSec);
 
-    // Section 2: Editable Funds & Opening Snapshots
+    // Section 2: Clean Labeled Fund Cards & Goal
     const editSec = el("section", "onboard-section");
-    editSec.appendChild(el("h4", "", "2. Review Holdings, Optional SIP Reminders & Goal"));
     const fundsWrap = el("div", "onboard-fund-list");
+
+    function makeLabeledField(labelText, inputEl) {
+      const wrap = el("label", "onboard-field");
+      wrap.appendChild(el("span", "onboard-field-lbl", labelText));
+      wrap.appendChild(inputEl);
+      return wrap;
+    }
 
     function renderEditableFunds() {
       fundsWrap.replaceChildren();
       const funds = currentConfig.funds || [];
       if (!funds.length) {
-        fundsWrap.appendChild(el("p", "muted", "No schemes added yet. Search and pick your mutual fund above."));
         return;
       }
       funds.forEach((f, idx) => {
-        const row = el("div", "onboard-edit-grid");
+        const card = el("div", "onboard-fund-card");
+        const cardHead = el("div", "onboard-card-head");
         const titleBox = el("div", "", "");
         const planTag = f.plan && f.plan !== "Unknown" ? `${f.plan} · ${f.option || "Growth"}` : (f.category || "Equity");
         const folioTag = f.folio_ref ? ` · ${f.folio_ref}` : "";
         titleBox.appendChild(el("div", "onboard-fund-name", `${f.full_name || f.short_name || f.scheme_code}`));
-        titleBox.appendChild(el("div", "muted", `${f.scheme_code} · ${planTag}${folioTag}`));
+        titleBox.appendChild(el("div", "muted", `${planTag}${folioTag}`));
+
+        const rmBtn = el("button", "btn-ghost-sm", "Remove");
+        rmBtn.type = "button";
+        rmBtn.addEventListener("click", () => {
+          currentConfig.funds.splice(idx, 1);
+          renderEditableFunds();
+        });
+        cardHead.append(titleBox, rmBtn);
 
         if (!f.opening_snapshot) {
           f.opening_snapshot = {
@@ -578,8 +581,7 @@ export function initOnboardingModal(session, onSyncComplete) {
         unitsIn.type = "number";
         unitsIn.min = "0";
         unitsIn.step = "0.0001";
-        unitsIn.placeholder = "Units (preferred)";
-        unitsIn.title = "Current units held (preferred)";
+        unitsIn.placeholder = "e.g. 45.1200";
         unitsIn.value = snap.units != null ? String(snap.units) : "";
         unitsIn.addEventListener("input", () => {
           snap.units = unitsIn.value.trim() ? Math.max(0, Number(unitsIn.value)) : null;
@@ -590,8 +592,7 @@ export function initOnboardingModal(session, onSyncComplete) {
         valIn.type = "number";
         valIn.min = "0";
         valIn.step = "100";
-        valIn.placeholder = "Value ₹ (if no units)";
-        valIn.title = "Current value ₹ (optional if units entered)";
+        valIn.placeholder = "e.g. 17267 (if no units)";
         valIn.value = snap.value_inr != null ? String(snap.value_inr) : "";
         valIn.addEventListener("input", () => {
           snap.value_inr = valIn.value.trim() ? Math.max(0, Number(valIn.value)) : null;
@@ -601,70 +602,84 @@ export function initOnboardingModal(session, onSyncComplete) {
         costIn.type = "number";
         costIn.min = "0";
         costIn.step = "100";
-        costIn.placeholder = "Invested ₹ (opt)";
-        costIn.title = "Invested amount ₹ (optional)";
+        costIn.placeholder = "e.g. 16199 (optional)";
         costIn.value = snap.cost_inr != null ? String(snap.cost_inr) : "";
         costIn.addEventListener("input", () => {
           snap.cost_inr = costIn.value.trim() ? Math.max(0, Number(costIn.value)) : null;
-        });
-
-        const asOfIn = el("input", "onboard-input-sm");
-        asOfIn.type = "date";
-        asOfIn.title = "Snapshot as-of date";
-        asOfIn.value = snap.as_of_date || new Date().toISOString().slice(0, 10);
-        asOfIn.addEventListener("change", () => {
-          snap.as_of_date = asOfIn.value;
         });
 
         const sipIn = el("input", "onboard-input-sm");
         sipIn.type = "number";
         sipIn.min = "0";
         sipIn.step = "100";
-        sipIn.placeholder = "SIP ₹/mo (opt)";
-        sipIn.title = "Optional monthly SIP reminder ₹ (never invents units)";
+        sipIn.placeholder = "e.g. 1000 (optional)";
         sipIn.value = f.monthly_sip_inr ? String(f.monthly_sip_inr) : "";
         sipIn.addEventListener("input", () => {
           f.monthly_sip_inr = Math.max(0, Number(sipIn.value || 0));
         });
 
+        const grid = el("div", "onboard-fields-grid");
+        grid.append(
+          makeLabeledField("Current Units (preferred)", unitsIn),
+          makeLabeledField("Current Value ₹ (if no units)", valIn),
+          makeLabeledField("Amount You Put In ₹ (optional)", costIn),
+          makeLabeledField("Monthly SIP ₹ (optional)", sipIn)
+        );
+
+        const more = document.createElement("details");
+        more.className = "onboard-details-sm";
+        const moreSum = document.createElement("summary");
+        moreSum.textContent = "More options (SIP day, balance date, folio)";
+        more.appendChild(moreSum);
+        const moreGrid = el("div", "onboard-fields-grid");
+
         const dayIn = el("input", "onboard-input-sm");
         dayIn.type = "number";
         dayIn.min = "1";
         dayIn.max = "28";
-        dayIn.title = "Expected SIP day (reminder only)";
         dayIn.value = String(f.sip_day ?? 5);
         dayIn.addEventListener("input", () => {
           f.sip_day = Math.max(1, Math.min(28, Number(dayIn.value || 5)));
         });
 
-        const rmBtn = el("button", "btn-ghost-sm", "×");
-        rmBtn.type = "button";
-        rmBtn.title = "Remove fund";
-        rmBtn.addEventListener("click", () => {
-          currentConfig.funds.splice(idx, 1);
-          renderEditableFunds();
+        const asOfIn = el("input", "onboard-input-sm");
+        asOfIn.type = "date";
+        asOfIn.value = snap.as_of_date || new Date().toISOString().slice(0, 10);
+        asOfIn.addEventListener("change", () => {
+          snap.as_of_date = asOfIn.value;
         });
 
-        row.append(titleBox, unitsIn, valIn, costIn, asOfIn, sipIn, dayIn, rmBtn);
-        fundsWrap.appendChild(row);
+        const folioIn = el("input", "onboard-input-sm");
+        folioIn.type = "text";
+        folioIn.placeholder = "e.g. Demat or 1234";
+        folioIn.value = f.folio_ref || "";
+        folioIn.addEventListener("input", () => {
+          f.folio_ref = folioIn.value.trim();
+        });
+
+        moreGrid.append(
+          makeLabeledField("SIP Day of Month (1–28)", dayIn),
+          makeLabeledField("Balance As-Of Date", asOfIn),
+          makeLabeledField("Folio / Label (optional)", folioIn)
+        );
+        more.appendChild(moreGrid);
+
+        card.append(cardHead, grid, more);
+        fundsWrap.appendChild(card);
       });
-      const addMoreBtn = el("button", "btn-ghost-sm", "+ Add another fund");
+
+      const addMoreBtn = el("button", "btn-ghost-sm", "+ Add another mutual fund");
       addMoreBtn.type = "button";
-      addMoreBtn.addEventListener("click", () => {
-        activeTab = "manual";
-        paintImportTab();
-        if (searchInputRef) searchInputRef.focus();
-      });
+      addMoreBtn.addEventListener("click", () => qIn.focus());
       fundsWrap.appendChild(addMoreBtn);
     }
     renderEditableFunds();
 
-    const goalRow = el("div", "onboard-row");
+    const goalRow = el("div", "onboard-fields-grid");
     const targetIn = el("input", "onboard-input");
     targetIn.type = "number";
     targetIn.min = "1000";
     targetIn.step = "5000";
-    targetIn.placeholder = "Goal Target Corpus ₹";
     targetIn.value = String(currentConfig.goal.target_corpus_inr || 150000);
     targetIn.addEventListener("input", () => {
       currentConfig.goal.target_corpus_inr = Number(targetIn.value || 150000);
@@ -674,21 +689,19 @@ export function initOnboardingModal(session, onSyncComplete) {
     horizonIn.type = "number";
     horizonIn.min = "6";
     horizonIn.max = "360";
-    horizonIn.placeholder = "Horizon (months)";
     horizonIn.value = String(currentConfig.goal.horizon_months || 36);
     horizonIn.addEventListener("input", () => {
       currentConfig.goal.horizon_months = Number(horizonIn.value || 36);
     });
 
-    goalRow.append(el("label", "muted", "Goal ₹:"), targetIn, el("label", "muted", "Horizon (mo):"), horizonIn);
-    editSec.append(fundsWrap, goalRow);
+    goalRow.append(makeLabeledField("Target Goal (₹)", targetIn), makeLabeledField("Timeframe (Months)", horizonIn));
+    editSec.append(fundsWrap, goalRow, casDetails);
     body.appendChild(editSec);
 
-    // Section 3: Save, Sync, Sign Out & 1-Click Wipe
+    // Section 3: Save & Account Actions
     const actSec = el("section", "onboard-section");
-    actSec.appendChild(el("h4", "", "3. Save, Compute Personal Insights & Manage Data"));
     const actRow = el("div", "onboard-row");
-    const syncBtn = el("button", "btn-primary", "Save & Analyze My Portfolio");
+    const syncBtn = el("button", "btn-primary", "Save & Show My Dashboard");
     syncBtn.type = "button";
     const statusOut = el("p", "muted", "");
     statusOut.setAttribute("aria-live", "polite");
