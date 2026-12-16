@@ -232,8 +232,8 @@ def run_user_sync(db: NeonDB, user_id: str, job_id: str, mode: str = "weekly") -
 
         # Stage 3: Compute Daily, History, Weekly, News, Explanations
         _update_job(db, job_id, "running", "computing_quant")
-        synced_ledger, _ = sync_autonomous_sips(ledger_seed, amfi_series, as_of_date=ist_today_date())
-        daily_pulse = build_daily_pulse(synced_ledger, amfi_series, yf_dfs, config)
+        synced_ledger, due_reminders = sync_autonomous_sips(ledger_seed, amfi_series, as_of_date=ist_today_date())
+        daily_pulse = build_daily_pulse(synced_ledger, amfi_series, yf_dfs, config, due_reminders=due_reminders)
         history_series = build_history_series(daily_pulse, amfi_series, yf_dfs, years=5)
 
         qual_meta = load_json_config("qual_meta.json")

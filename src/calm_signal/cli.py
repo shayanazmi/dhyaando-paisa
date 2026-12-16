@@ -66,10 +66,10 @@ def run_pipeline(mode: str = "all", out_dir: Path | None = None, cache_dir: Path
         weekly_deepdive = existing_weekly
     else:
         seed_ledger = load_seed_ledger()
-        synced_ledger, sip_events = sync_autonomous_sips(seed_ledger, amfi_series, as_of_date=ist_today_date())
-        if sip_events:
-            logger.info("Accrued %d autonomous SIP installments.", len(sip_events))
-        daily_pulse = build_daily_pulse(synced_ledger, amfi_series, yf_dfs, config)
+        synced_ledger, due_reminders = sync_autonomous_sips(seed_ledger, amfi_series, as_of_date=ist_today_date())
+        if due_reminders:
+            logger.info("Found %d pending SIP reminder(s).", len(due_reminders))
+        daily_pulse = build_daily_pulse(synced_ledger, amfi_series, yf_dfs, config, due_reminders=due_reminders)
         atomic_write_json(daily_pulse, target_dir / "daily_pulse.json", "daily_pulse.schema.json")
 
         history_series = build_history_series(daily_pulse, amfi_series, yf_dfs, years=5)

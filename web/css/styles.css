@@ -1521,7 +1521,7 @@ button.mini-stat:hover {
 
 .onboard-edit-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 0.7fr 0.7fr auto auto;
+  grid-template-columns: 1.6fr repeat(6, minmax(68px, 1fr)) auto;
   gap: 6px;
   align-items: center;
   padding: 8px;

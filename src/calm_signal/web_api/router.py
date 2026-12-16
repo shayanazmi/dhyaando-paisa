@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import base64
 import json
+import uuid
 from http.server import BaseHTTPRequestHandler
 from typing import Any
 from urllib.parse import parse_qs, urlparse
@@ -13,10 +14,12 @@ import requests
 from calm_signal.providers.cas_import import (
     RasterizedPdfError,
     WrongCasPasswordError,
+    deduplicate_lots,
     infer_category_and_tri,
     make_short_name,
     parse_broker_csv_text,
     parse_cas_pdf_bytes,
+    parse_scheme_plan_option,
     resolve_imported_schemes,
 )
 from calm_signal.providers.gmail_sync import (
@@ -78,15 +81,27 @@ def _normalize_portfolio_payload(
         raise ValueError("Please add at least one mutual fund scheme to your portfolio.")
 
     clean_funds: list[dict[str, Any]] = []
-    seen_codes: set[str] = set()
+    seen_keys: set[str] = set()
+    snapshots_by_key: dict[str, dict[str, Any]] = {}
     for item in raw_funds:
         if not isinstance(item, dict):
             continue
         code = str(item.get("scheme_code") or "").strip()
-        if not code or not code.isdigit() or code in seen_codes:
+        if not code or not code.isdigit():
             continue
-        seen_codes.add(code)
+        folio_ref = str(item.get("folio_ref") or "").strip()[:24]
+        holding_mode = str(item.get("holding_mode") or "soa").strip().lower()
+        if holding_mode not in ("soa", "demat"):
+            holding_mode = "soa"
+        pos_key = str(item.get("position_key") or "").strip()
+        if not pos_key:
+            pos_key = f"{code}::{folio_ref or holding_mode}" if (folio_ref or holding_mode == "demat") else code
+        if pos_key in seen_keys:
+            continue
+        seen_keys.add(pos_key)
+
         full_name = str(item.get("full_name") or item.get("scheme_name") or f"Scheme {code}").strip()[:160]
+        plan, option = parse_scheme_plan_option(full_name)
         inferred_cat, inferred_tri = infer_category_and_tri(full_name)
         short_name = str(item.get("short_name") or make_short_name(full_name)).strip()[:60]
         category = str(item.get("category") or inferred_cat).strip()[:40]
@@ -99,7 +114,12 @@ def _normalize_portfolio_payload(
         sip_day = max(1, min(28, int(item.get("sip_day") or 5)))
         target_pct = max(0.0, min(100.0, round(float(item.get("target_corpus_pct") or 0.0), 2)))
         entry: dict[str, Any] = {
+            "position_key": pos_key,
             "scheme_code": code,
+            "folio_ref": folio_ref,
+            "holding_mode": holding_mode,
+            "plan": str(item.get("plan") or plan),
+            "option": str(item.get("option") or option),
             "short_name": short_name,
             "full_name": full_name,
             "category": category,
@@ -115,6 +135,22 @@ def _normalize_portfolio_payload(
         if item.get("start_date"):
             entry["start_date"] = str(item["start_date"]).strip()[:10]
         clean_funds.append(entry)
+
+        snap_in = item.get("opening_snapshot")
+        if isinstance(snap_in, dict) and (snap_in.get("units") is not None or snap_in.get("value_inr") is not None):
+            snap_units = round(float(snap_in["units"]), 4) if snap_in.get("units") is not None else None
+            snap_val = round(float(snap_in["value_inr"]), 2) if snap_in.get("value_inr") is not None else None
+            snap_cost = round(float(snap_in["cost_inr"]), 2) if snap_in.get("cost_inr") is not None else None
+            snapshots_by_key[pos_key] = {
+                "units": snap_units,
+                "value_inr": snap_val,
+                "cost_inr": snap_cost,
+                "as_of_date": str(snap_in.get("as_of_date") or ist_today_date().isoformat())[:10],
+                "source": str(snap_in.get("source") or "manual"),
+                "units_estimated": bool(snap_in.get("units_estimated", snap_units is None)),
+                "derived_nav": snap_in.get("derived_nav"),
+                "derived_nav_date": snap_in.get("derived_nav_date"),
+            }
 
     if not clean_funds:
         raise ValueError("No valid AMFI scheme codes found in funds list.")
@@ -169,13 +205,19 @@ def _normalize_portfolio_payload(
 
     holdings = ledger_json.setdefault("holdings", {})
     for f in clean_funds:
-        h = holdings.setdefault(f["scheme_code"], {"scheme_code": f["scheme_code"], "lots": []})
+        pk = f["position_key"]
+        h = holdings.setdefault(pk, {"scheme_code": f["scheme_code"], "lots": []})
+        h["scheme_code"] = f["scheme_code"]
+        h["folio_ref"] = f.get("folio_ref", "")
+        h["holding_mode"] = f.get("holding_mode", "soa")
         h["short_name"] = f["short_name"]
         h["category"] = f["category"]
         h["monthly_sip_inr"] = f["monthly_sip_inr"]
         h["sip_day"] = f["sip_day"]
         h["active"] = f["active"]
         h["status"] = f["status"]
+        if pk in snapshots_by_key:
+            h["opening_snapshot"] = snapshots_by_key[pk]
         if f.get("start_date"):
             h["start_date"] = f["start_date"]
         h["installments"] = len(h.get("lots", []))
@@ -300,7 +342,16 @@ def _handle_get(handler: BaseHTTPRequestHandler, route: str, qs: dict[str, str])
                 if not code or not name:
                     continue
                 cat, tri = infer_category_and_tri(name)
-                results.append({"scheme_code": code, "scheme_name": name, "short_name": make_short_name(name), "category": cat, "tri_proxy": tri})
+                plan, option = parse_scheme_plan_option(name)
+                results.append({
+                    "scheme_code": code,
+                    "scheme_name": name,
+                    "short_name": make_short_name(name),
+                    "plan": plan,
+                    "option": option,
+                    "category": cat,
+                    "tri_proxy": tri,
+                })
             send_json(handler, 200, {"query": q, "results": results})
         except Exception as exc:
             send_error_json(handler, 502, "SCHEME_SEARCH_FAILED", f"Unable to search AMFI schemes: {exc}")
@@ -525,6 +576,128 @@ def _handle_post(handler: BaseHTTPRequestHandler, route: str) -> None:
             send_error_json(handler, 400, "INVALID_PORTFOLIO", str(exc))
         except Exception as exc:
             send_error_json(handler, 500, "PORTFOLIO_SAVE_FAILED", str(exc)[:200])
+        return
+
+    if route == "/api/portfolio/transactions":
+        user = boot.require_session(handler, check_csrf=False)
+        if not user:
+            return
+        try:
+            db = boot.get_db()
+            if not boot.enforce_rate_limit(handler, db, "portfolio_tx", max_hits=30, window_sec=60):
+                return
+            body = read_json_body(handler)
+            pk = str(body.get("position_key") or body.get("scheme_code") or "").strip()
+            dt = str(body.get("date") or "")[:10]
+            units = round(float(body.get("units") or 0.0), 4)
+            amt = round(float(body.get("amount_inr") or 0.0), 2)
+            nav = round(float(body.get("nav") or (amt / units if units > 0 and amt > 0 else 0.0)), 4)
+            if not pk or not dt or units <= 0:
+                raise ValueError("Provide valid position_key, date (YYYY-MM-DD), and positive units.")
+            rows = db.query("SELECT ledger_seed_json FROM user_portfolios WHERE user_id = $1", [user["uid"]])
+            if not rows:
+                raise ValueError("Create a portfolio first before adding transactions.")
+            led = json.loads(rows[0]["ledger_seed_json"]) if isinstance(rows[0]["ledger_seed_json"], str) else rows[0]["ledger_seed_json"]
+            h = (led.get("holdings") or {}).get(pk)
+            if not h:
+                raise ValueError(f"Position {pk!r} not found in your portfolio.")
+            cand = {
+                "tx_id": f"{h.get('scheme_code', pk.split('::')[0])}:{dt}:tx:{uuid.uuid4().hex[:8]}",
+                "date": dt,
+                "gross_inr": amt if amt > 0 else round(units * nav, 2),
+                "net_inr": amt if amt > 0 else round(units * nav, 2),
+                "nav": nav if nav > 0 else 1.0,
+                "units": units,
+                "folio_ref": h.get("folio_ref", ""),
+                "provenance": "manual_verified",
+            }
+            unique, skipped = deduplicate_lots(h.get("lots") or [], [cand])
+            if skipped:
+                send_json(handler, 200, {"ok": True, "duplicate": True, "added": 0})
+                return
+            h.setdefault("lots", []).extend(unique)
+            h["installments"] = len(h["lots"])
+            db.query("UPDATE user_portfolios SET ledger_seed_json = $2::jsonb, updated_at = NOW() WHERE user_id = $1", [user["uid"], serialize_jsonb(led)])
+            send_json(handler, 200, {"ok": True, "duplicate": False, "added": 1, "tx_id": unique[0]["tx_id"]})
+        except ValueError as exc:
+            send_error_json(handler, 400, "TX_ERROR", str(exc))
+        except Exception as exc:
+            send_error_json(handler, 500, "TX_FAILED", str(exc)[:200])
+        return
+
+    if route == "/api/portfolio/reconcile":
+        user = boot.require_session(handler, check_csrf=False)
+        if not user:
+            return
+        try:
+            db = boot.get_db()
+            if not boot.enforce_rate_limit(handler, db, "portfolio_reconcile", max_hits=20, window_sec=60):
+                return
+            body = read_json_body(handler)
+            pk = str(body.get("position_key") or body.get("scheme_code") or "").strip()
+            obs_units = round(float(body.get("observed_units") or 0.0), 4)
+            obs_dt = str(body.get("as_of_date") or ist_today_date().isoformat())[:10]
+            if not pk or obs_units < 0:
+                raise ValueError("Provide valid position_key and non-negative observed_units.")
+            rows = db.query("SELECT ledger_seed_json FROM user_portfolios WHERE user_id = $1", [user["uid"]])
+            if not rows:
+                raise ValueError("Create a portfolio first before reconciling.")
+            led = json.loads(rows[0]["ledger_seed_json"]) if isinstance(rows[0]["ledger_seed_json"], str) else rows[0]["ledger_seed_json"]
+            h = (led.get("holdings") or {}).get(pk)
+            if not h:
+                raise ValueError(f"Position {pk!r} not found in your portfolio.")
+            snap = h.get("opening_snapshot")
+            snap_u = float(snap["units"]) if isinstance(snap, dict) and snap.get("units") is not None else 0.0
+            snap_dt = str(snap.get("as_of_date") or "")[:10] if isinstance(snap, dict) else ""
+            lot_u = sum(float(lot_item["units"]) for lot_item in (h.get("lots") or []) if (not snap_dt or str(lot_item.get("date") or "")[:10] > snap_dt))
+            tracked = round(snap_u + lot_u, 4)
+            delta = round(obs_units - tracked, 4)
+            h.setdefault("reconciliation_snapshots", []).append({
+                "observed_at": ist_today_date().isoformat(),
+                "as_of_date": obs_dt,
+                "observed_units": obs_units,
+                "tracked_units": tracked,
+                "delta_units": delta,
+            })
+            db.query("UPDATE user_portfolios SET ledger_seed_json = $2::jsonb, updated_at = NOW() WHERE user_id = $1", [user["uid"], serialize_jsonb(led)])
+            send_json(handler, 200, {"ok": True, "position_key": pk, "tracked_units": tracked, "observed_units": obs_units, "delta_units": delta})
+        except ValueError as exc:
+            send_error_json(handler, 400, "RECONCILE_ERROR", str(exc))
+        except Exception as exc:
+            send_error_json(handler, 500, "RECONCILE_FAILED", str(exc)[:200])
+        return
+
+    if route == "/api/portfolio/reminder":
+        user = boot.require_session(handler, check_csrf=False)
+        if not user:
+            return
+        try:
+            db = boot.get_db()
+            body = read_json_body(handler)
+            pk = str(body.get("position_key") or body.get("scheme_code") or "").strip()
+            action = str(body.get("action") or "dismiss").strip().lower()
+            rows = db.query("SELECT config_json, ledger_seed_json FROM user_portfolios WHERE user_id = $1", [user["uid"]])
+            if not rows:
+                raise ValueError("Portfolio not found.")
+            cfg = json.loads(rows[0]["config_json"]) if isinstance(rows[0]["config_json"], str) else rows[0]["config_json"]
+            led = json.loads(rows[0]["ledger_seed_json"]) if isinstance(rows[0]["ledger_seed_json"], str) else rows[0]["ledger_seed_json"]
+            h = (led.get("holdings") or {}).get(pk)
+            if not h:
+                raise ValueError(f"Position {pk!r} not found.")
+            if action == "dismiss":
+                h["dismissed_ym"] = str(body.get("ym") or ist_today_date().strftime("%Y-%m"))[:7]
+            elif action == "reschedule":
+                new_day = max(1, min(28, int(body.get("new_sip_day") or 5)))
+                h["sip_day"] = new_day
+                for f in cfg.get("funds", []):
+                    if (f.get("position_key") or f.get("scheme_code")) == pk:
+                        f["sip_day"] = new_day
+            db.query("UPDATE user_portfolios SET config_json = $2::jsonb, ledger_seed_json = $3::jsonb, updated_at = NOW() WHERE user_id = $1", [user["uid"], serialize_jsonb(cfg), serialize_jsonb(led)])
+            send_json(handler, 200, {"ok": True, "position_key": pk, "action": action})
+        except ValueError as exc:
+            send_error_json(handler, 400, "REMINDER_ERROR", str(exc))
+        except Exception as exc:
+            send_error_json(handler, 500, "REMINDER_FAILED", str(exc)[:200])
         return
 
     if route == "/api/import/cas":

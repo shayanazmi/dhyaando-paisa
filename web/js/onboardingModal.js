@@ -347,96 +347,47 @@ export function initOnboardingModal(session, onSyncComplete) {
       currentConfig.goal = { target_corpus_inr: 150000, horizon_months: 36, smallcap_esg_cap_pct: 30 };
     }
 
-    // Section 1: 4-Path Ingestion Tabs
+    // Section 1: Two-Route Clean Onboarding ("Add your mutual funds")
     const impSec = el("section", "onboard-section");
-    impSec.appendChild(el("h4", "", "1. Import or Add Your Mutual Funds"));
+    impSec.appendChild(el("h4", "", "1. Add Your Mutual Funds"));
     impSec.appendChild(
       el(
         "p",
         "muted",
-        "Zero-PII Contract: CAS PDF passwords and raw files are parsed strictly in memory and discarded — never stored."
+        "Start by entering your current holdings manually (fastest, no files needed), or optionally import a CAMS/KFintech CAS PDF."
       )
     );
 
+    if (activeTab !== "manual" && activeTab !== "cas") activeTab = "manual";
     const tabBar = el("div", "onboard-tabs");
     const tabPane = el("div", "onboard-stack");
     const importTabs = [
-      ["cas", "CAMS / KFintech CAS PDF"],
-      ["csv", "Broker CSV"],
-      ["manual", "Manual SIP Search"],
-      ["email", "Paste Email / Gmail"],
+      ["manual", "Enter Holdings Manually"],
+      ["cas", "Import CAMS/KFintech CAS PDF"],
     ];
 
     function mergeSuggestedFunds(suggested) {
       currentConfig.funds = currentConfig.funds || [];
       for (const sf of suggested || []) {
-        if (!currentConfig.funds.some((x) => x.scheme_code === sf.scheme_code)) {
-          currentConfig.funds.push({ ...sf });
+        const pk = sf.position_key || sf.scheme_code;
+        if (!currentConfig.funds.some((x) => (x.position_key || x.scheme_code) === pk)) {
+          currentConfig.funds.push({ ...sf, position_key: pk });
         }
       }
       renderEditableFunds();
     }
 
+    let searchInputRef = null;
     function paintImportTab() {
       tabBar.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.tab === activeTab));
       tabPane.replaceChildren();
 
-      if (activeTab === "cas" || activeTab === "csv") {
-        const isCas = activeTab === "cas";
-        const fileIn = el("input", "onboard-input");
-        fileIn.type = "file";
-        fileIn.accept = isCas ? ".pdf" : ".csv";
-        const pwdIn = el("input", "onboard-input");
-        pwdIn.type = "password";
-        pwdIn.placeholder = "CAS PDF password (e.g. PAN+DOB or custom)";
-        const prevBtn = el("button", "btn-secondary", isCas ? "Parse & Preview CAS PDF" : "Parse & Preview CSV");
-        prevBtn.type = "button";
-        const msg = el("p", "muted", "");
-
-        prevBtn.addEventListener("click", async () => {
-          const file = fileIn.files && fileIn.files[0];
-          if (!file) {
-            msg.textContent = `Please choose a ${isCas ? "CAS PDF" : "CSV"} file first.`;
-            return;
-          }
-          if (file.size > MAX_UPLOAD_BYTES) {
-            msg.textContent = "File exceeds 3.5 MB upload cap. Use Broker CSV or a shorter CAS statement period.";
-            return;
-          }
-          prevBtn.disabled = true;
-          msg.textContent = "Parsing and matching ISINs against AMFI directory…";
-          try {
-            let res;
-            if (isCas) {
-              const b64 = await readFileAsBase64(file);
-              res = await previewImport({ kind: "cas_pdf", pdf_base64: b64, password: pwdIn.value });
-            } else {
-              const txt = await file.text();
-              res = await previewImport({ kind: "csv", csv_text: txt });
-            }
-            pendingLots = res.lots || [];
-            lastImportWarnings = res.warnings || [];
-            sessionStorage.setItem(DRAFT_KEY, JSON.stringify(pendingLots));
-            mergeSuggestedFunds(res.suggested_funds);
-            const redNote = res.redemptions_applied ? ` (${res.redemptions_applied} redemption/switch outflows applied FIFO)` : "";
-            const unresNote = (res.unresolved_schemes || []).length
-              ? ` · ${res.unresolved_schemes.length} scheme(s) need manual search below.`
-              : "";
-            msg.textContent = `Preview ready: ${pendingLots.length} active lot(s) across ${(res.suggested_funds || []).length} fund(s)${redNote}${unresNote}`;
-            renderPreviewSummary();
-          } catch (err) {
-            msg.textContent = err.message;
-          } finally {
-            prevBtn.disabled = false;
-          }
-        });
-        if (isCas) tabPane.append(fileIn, pwdIn, prevBtn, msg);
-        else tabPane.append(fileIn, prevBtn, msg);
-      } else if (activeTab === "manual") {
+      if (activeTab === "manual") {
         const sRow = el("div", "onboard-row");
         const qIn = el("input", "onboard-input");
         qIn.type = "search";
-        qIn.placeholder = "Search AMFI scheme (e.g. Parag Parikh Flexi Cap Direct)…";
+        qIn.placeholder = "Search exact AMFI scheme (e.g. Parag Parikh Flexi Cap Direct Growth)…";
+        searchInputRef = qIn;
         const qBtn = el("button", "btn-secondary", "Search AMFI");
         qBtn.type = "button";
         const resBox = el("div", "onboard-search-results");
@@ -456,26 +407,41 @@ export function initOnboardingModal(session, onSyncComplete) {
               return;
             }
             (data.results || []).slice(0, 8).forEach((item) => {
-              const pick = el("button", "onboard-pick-btn", `${item.scheme_name} (${item.scheme_code} · ${item.category})`);
+              const planBadge = item.plan && item.plan !== "Unknown" ? `${item.plan} · ${item.option || "Growth"}` : item.category;
+              const pick = el("button", "onboard-pick-btn", `${item.scheme_name} [${planBadge}] · ${item.scheme_code}`);
               pick.type = "button";
               pick.addEventListener("click", () => {
                 currentConfig.funds = currentConfig.funds || [];
-                if (!currentConfig.funds.some((x) => x.scheme_code === item.scheme_code)) {
-                  currentConfig.funds.push({
-                    scheme_code: item.scheme_code,
-                    short_name: item.short_name,
-                    full_name: item.scheme_name,
-                    category: item.category,
-                    monthly_sip_inr: 2000,
-                    sip_day: 5,
-                    active: true,
-                    status: "active",
-                    target_corpus_pct: 0,
-                    start_date: new Date(Date.now() - 180 * 86400 * 1000).toISOString().slice(0, 10),
-                    tri_proxy: item.tri_proxy,
-                  });
-                  renderEditableFunds();
-                }
+                const todayIso = new Date().toISOString().slice(0, 10);
+                const existingCount = currentConfig.funds.filter((x) => x.scheme_code === item.scheme_code).length;
+                const pk = existingCount > 0 ? `${item.scheme_code}::folio_${existingCount + 1}` : item.scheme_code;
+                currentConfig.funds.push({
+                  position_key: pk,
+                  scheme_code: item.scheme_code,
+                  folio_ref: existingCount > 0 ? `Folio ${existingCount + 1}` : "",
+                  holding_mode: "soa",
+                  plan: item.plan || "Direct",
+                  option: item.option || "Growth",
+                  short_name: item.short_name,
+                  full_name: item.scheme_name,
+                  category: item.category,
+                  monthly_sip_inr: 0,
+                  sip_day: 5,
+                  active: true,
+                  status: "active",
+                  target_corpus_pct: 0,
+                  tri_proxy: item.tri_proxy,
+                  opening_snapshot: {
+                    units: null,
+                    value_inr: null,
+                    cost_inr: null,
+                    as_of_date: todayIso,
+                    source: "manual",
+                    units_estimated: false,
+                  },
+                });
+                renderEditableFunds();
+                qIn.value = "";
                 resBox.replaceChildren();
               });
               resBox.appendChild(pick);
@@ -487,43 +453,55 @@ export function initOnboardingModal(session, onSyncComplete) {
         sRow.append(qIn, qBtn);
         tabPane.append(sRow, resBox);
       } else {
-        const ta = el("textarea", "onboard-textarea");
-        ta.placeholder = "Paste Groww / CAMS / KFintech / CDSL SIP allotment email text here…";
-        const dtIn = el("input", "onboard-input");
-        dtIn.type = "date";
-        dtIn.value = new Date().toISOString().slice(0, 10);
-        const parseBtn = el("button", "btn-secondary", "Parse Email Lots");
-        parseBtn.type = "button";
+        tabPane.appendChild(
+          el(
+            "p",
+            "muted",
+            "Zero-PII Contract: Your CAMS/KFintech CAS PDF and password are parsed strictly in memory and discarded immediately."
+          )
+        );
+        const fileIn = el("input", "onboard-input");
+        fileIn.type = "file";
+        fileIn.accept = ".pdf";
+        const pwdIn = el("input", "onboard-input");
+        pwdIn.type = "password";
+        pwdIn.placeholder = "CAS PDF password (e.g. PAN+DOB or custom)";
+        const prevBtn = el("button", "btn-secondary", "Parse & Preview CAS PDF");
+        prevBtn.type = "button";
         const msg = el("p", "muted", "");
 
-        parseBtn.addEventListener("click", async () => {
-          parseBtn.disabled = true;
-          msg.textContent = "Extracting allotment events…";
+        prevBtn.addEventListener("click", async () => {
+          const file = fileIn.files && fileIn.files[0];
+          if (!file) {
+            msg.textContent = "Please choose a CAMS/KFintech CAS PDF file first.";
+            return;
+          }
+          if (file.size > MAX_UPLOAD_BYTES) {
+            msg.textContent = "File exceeds 3.5 MB upload cap. Use a shorter CAS statement period or enter holdings manually.";
+            return;
+          }
+          prevBtn.disabled = true;
+          msg.textContent = "Parsing and matching ISINs against AMFI directory…";
           try {
-            const res = await previewImport({ kind: "email_text", email_text: ta.value, email_date: dtIn.value });
-            pendingLots = [...pendingLots, ...(res.lots || [])];
+            const b64 = await readFileAsBase64(file);
+            const res = await previewImport({ kind: "cas_pdf", pdf_base64: b64, password: pwdIn.value });
+            pendingLots = res.lots || [];
+            lastImportWarnings = res.warnings || [];
             sessionStorage.setItem(DRAFT_KEY, JSON.stringify(pendingLots));
             mergeSuggestedFunds(res.suggested_funds);
-            msg.textContent = `Added ${(res.lots || []).length} lot(s) from pasted text.`;
+            const redNote = res.redemptions_applied ? ` (${res.redemptions_applied} redemption/switch outflows applied FIFO)` : "";
+            const unresNote = (res.unresolved_schemes || []).length
+              ? ` · ${res.unresolved_schemes.length} scheme(s) need manual search.`
+              : "";
+            msg.textContent = `Preview ready for approval: ${pendingLots.length} verified transaction(s) across ${(res.suggested_funds || []).length} fund(s)${redNote}${unresNote}`;
             renderPreviewSummary();
           } catch (err) {
             msg.textContent = err.message;
           } finally {
-            parseBtn.disabled = false;
+            prevBtn.disabled = false;
           }
         });
-        tabPane.append(ta, dtIn, parseBtn, msg);
-
-        if (currentSession.providers?.gmail) {
-          const gRow = el("div", "onboard-row");
-          gRow.appendChild(el("span", "muted", `Gmail auto-sync: ${currentSession.gmail_connected ? "connected" : "not connected"}`));
-          if (!currentSession.gmail_connected) {
-            const gLink = el("a", "btn-secondary", "Connect Gmail (Read-Only)");
-            gLink.href = "/api/auth/google/gmail_connect";
-            gRow.appendChild(gLink);
-          }
-          tabPane.appendChild(gRow);
-        }
+        tabPane.append(fileIn, pwdIn, prevBtn, msg);
       }
     }
 
@@ -564,30 +542,87 @@ export function initOnboardingModal(session, onSyncComplete) {
     impSec.append(tabBar, tabPane, previewSummary);
     body.appendChild(impSec);
 
-    // Section 2: Editable Funds & Goal Settings
+    // Section 2: Editable Funds & Opening Snapshots
     const editSec = el("section", "onboard-section");
-    editSec.appendChild(el("h4", "", "2. Confirm Funds, SIP Schedule & Financial Goal"));
+    editSec.appendChild(el("h4", "", "2. Review Holdings, Optional SIP Reminders & Goal"));
     const fundsWrap = el("div", "onboard-fund-list");
 
     function renderEditableFunds() {
       fundsWrap.replaceChildren();
       const funds = currentConfig.funds || [];
       if (!funds.length) {
-        fundsWrap.appendChild(el("p", "muted", "No schemes selected yet. Import a CAS/CSV or search AMFI above."));
+        fundsWrap.appendChild(el("p", "muted", "No schemes added yet. Search and pick your mutual fund above."));
         return;
       }
       funds.forEach((f, idx) => {
         const row = el("div", "onboard-edit-grid");
         const titleBox = el("div", "", "");
-        titleBox.appendChild(el("div", "onboard-fund-name", `${f.short_name || f.scheme_code}`));
-        titleBox.appendChild(el("div", "muted", `${f.scheme_code} · ${f.category || "Equity"}`));
+        const planTag = f.plan && f.plan !== "Unknown" ? `${f.plan} · ${f.option || "Growth"}` : (f.category || "Equity");
+        const folioTag = f.folio_ref ? ` · ${f.folio_ref}` : "";
+        titleBox.appendChild(el("div", "onboard-fund-name", `${f.full_name || f.short_name || f.scheme_code}`));
+        titleBox.appendChild(el("div", "muted", `${f.scheme_code} · ${planTag}${folioTag}`));
+
+        if (!f.opening_snapshot) {
+          f.opening_snapshot = {
+            units: null,
+            value_inr: null,
+            cost_inr: null,
+            as_of_date: new Date().toISOString().slice(0, 10),
+            source: "manual",
+            units_estimated: false,
+          };
+        }
+        const snap = f.opening_snapshot;
+
+        const unitsIn = el("input", "onboard-input-sm");
+        unitsIn.type = "number";
+        unitsIn.min = "0";
+        unitsIn.step = "0.0001";
+        unitsIn.placeholder = "Units (preferred)";
+        unitsIn.title = "Current units held (preferred)";
+        unitsIn.value = snap.units != null ? String(snap.units) : "";
+        unitsIn.addEventListener("input", () => {
+          snap.units = unitsIn.value.trim() ? Math.max(0, Number(unitsIn.value)) : null;
+          snap.units_estimated = false;
+        });
+
+        const valIn = el("input", "onboard-input-sm");
+        valIn.type = "number";
+        valIn.min = "0";
+        valIn.step = "100";
+        valIn.placeholder = "Value ₹ (if no units)";
+        valIn.title = "Current value ₹ (optional if units entered)";
+        valIn.value = snap.value_inr != null ? String(snap.value_inr) : "";
+        valIn.addEventListener("input", () => {
+          snap.value_inr = valIn.value.trim() ? Math.max(0, Number(valIn.value)) : null;
+        });
+
+        const costIn = el("input", "onboard-input-sm");
+        costIn.type = "number";
+        costIn.min = "0";
+        costIn.step = "100";
+        costIn.placeholder = "Invested ₹ (opt)";
+        costIn.title = "Invested amount ₹ (optional)";
+        costIn.value = snap.cost_inr != null ? String(snap.cost_inr) : "";
+        costIn.addEventListener("input", () => {
+          snap.cost_inr = costIn.value.trim() ? Math.max(0, Number(costIn.value)) : null;
+        });
+
+        const asOfIn = el("input", "onboard-input-sm");
+        asOfIn.type = "date";
+        asOfIn.title = "Snapshot as-of date";
+        asOfIn.value = snap.as_of_date || new Date().toISOString().slice(0, 10);
+        asOfIn.addEventListener("change", () => {
+          snap.as_of_date = asOfIn.value;
+        });
 
         const sipIn = el("input", "onboard-input-sm");
         sipIn.type = "number";
         sipIn.min = "0";
         sipIn.step = "100";
-        sipIn.title = "Monthly SIP ₹";
-        sipIn.value = String(f.monthly_sip_inr ?? 1000);
+        sipIn.placeholder = "SIP ₹/mo (opt)";
+        sipIn.title = "Optional monthly SIP reminder ₹ (never invents units)";
+        sipIn.value = f.monthly_sip_inr ? String(f.monthly_sip_inr) : "";
         sipIn.addEventListener("input", () => {
           f.monthly_sip_inr = Math.max(0, Number(sipIn.value || 0));
         });
@@ -596,27 +631,10 @@ export function initOnboardingModal(session, onSyncComplete) {
         dayIn.type = "number";
         dayIn.min = "1";
         dayIn.max = "28";
-        dayIn.title = "SIP Day (1–28)";
+        dayIn.title = "Expected SIP day (reminder only)";
         dayIn.value = String(f.sip_day ?? 5);
         dayIn.addEventListener("input", () => {
           f.sip_day = Math.max(1, Math.min(28, Number(dayIn.value || 5)));
-        });
-
-        const startIn = el("input", "onboard-input-sm");
-        startIn.type = "date";
-        startIn.title = "Start date (if no CAS/CSV lots)";
-        startIn.value = f.start_date || new Date(Date.now() - 180 * 86400 * 1000).toISOString().slice(0, 10);
-        startIn.addEventListener("change", () => {
-          f.start_date = startIn.value;
-        });
-
-        const statusBtn = el("button", "btn-ghost-sm", f.active !== false ? "Active" : "Frozen");
-        statusBtn.type = "button";
-        statusBtn.addEventListener("click", () => {
-          f.active = !(f.active !== false);
-          f.status = f.active ? "active" : "frozen";
-          if (!f.active) f.monthly_sip_inr = 0;
-          renderEditableFunds();
         });
 
         const rmBtn = el("button", "btn-ghost-sm", "×");
@@ -627,9 +645,17 @@ export function initOnboardingModal(session, onSyncComplete) {
           renderEditableFunds();
         });
 
-        row.append(titleBox, sipIn, dayIn, startIn, statusBtn, rmBtn);
+        row.append(titleBox, unitsIn, valIn, costIn, asOfIn, sipIn, dayIn, rmBtn);
         fundsWrap.appendChild(row);
       });
+      const addMoreBtn = el("button", "btn-ghost-sm", "+ Add another fund");
+      addMoreBtn.type = "button";
+      addMoreBtn.addEventListener("click", () => {
+        activeTab = "manual";
+        paintImportTab();
+        if (searchInputRef) searchInputRef.focus();
+      });
+      fundsWrap.appendChild(addMoreBtn);
     }
     renderEditableFunds();
 

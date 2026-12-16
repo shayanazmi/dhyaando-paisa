@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-15T20:52:22Z",
-  "overall_status": "healthy",
+  "generated_at_utc": "2026-12-16T08:41:11Z",
+  "overall_status": "degraded",
   "providers": {
     "amfi": {
       "provider": "amfi",
       "status": "healthy",
-      "schemes_requested": 9,
-      "schemes_loaded": 9,
+      "schemes_requested": 26,
+      "schemes_loaded": 26,
       "mfapi_failed_codes": [],
       "navall_fallback_used": false,
       "sources": {
@@ -19,7 +19,24 @@
         "120716": "api.mfapi.in",
         "147666": "api.mfapi.in",
         "147622": "api.mfapi.in",
-        "147623": "api.mfapi.in"
+        "147623": "api.mfapi.in",
+        "118778": "api.mfapi.in",
+        "120828": "api.mfapi.in",
+        "125497": "api.mfapi.in",
+        "130503": "api.mfapi.in",
+        "125354": "api.mfapi.in",
+        "120164": "api.mfapi.in",
+        "146130": "api.mfapi.in",
+        "119212": "api.mfapi.in",
+        "119709": "api.mfapi.in",
+        "148606": "api.mfapi.in",
+        "147372": "api.mfapi.in",
+        "147928": "api.mfapi.in",
+        "148637": "api.mfapi.in",
+        "148751": "api.mfapi.in",
+        "148574": "api.mfapi.in",
+        "119172": "api.mfapi.in",
+        "118876": "api.mfapi.in"
       }
     },
     "yfinance": {
@@ -33,13 +50,13 @@
     },
     "rss": {
       "provider": "rss",
-      "status": "healthy",
+      "status": "degraded",
       "feeds_total": 23,
       "feeds_failed": [
-        "et_mf",
-        "mc_mf"
+        "sebi_rss",
+        "et_mf"
       ],
-      "items_kept": 22,
+      "items_kept": 21,
       "categories_expected": [
         "official_regulatory",
         "indian_business_mf",
@@ -49,7 +66,7 @@
       ],
       "categories_missing": [],
       "category_counts": {
-        "official_regulatory": 3,
+        "official_regulatory": 2,
         "indian_business_mf": 6,
         "india_world_news": 5,
         "global_macro": 3,
@@ -57,13 +74,13 @@
       }
     },
     "nvidia_nim": {
-      "provider": "nvidia_nim",
-      "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
       "status": "healthy",
       "api_key_configured": true,
-      "calls_used": 8,
-      "nim_grounded_count": 5,
-      "fallback_count": 8
+      "calls_used": 13,
+      "nim_grounded_count": 9,
+      "fallback_count": 4
     }
   },
   "qual_meta_freshness": {
@@ -73,37 +90,37 @@
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 63.16,
-    "initial_bundle_gzip_kb": 17.28,
+    "initial_bundle_raw_kb": 67.37,
+    "initial_bundle_gzip_kb": 18.82,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
-    "history_raw_kb": 160.53,
+    "history_raw_kb": 160.62,
     "history_budget_raw_kb": 1536.0,
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 7981,
-        "gzip_bytes": 1839
+        "raw_bytes": 9512,
+        "gzip_bytes": 2072
       },
       "weekly_deepdive.json": {
-        "raw_bytes": 22845,
-        "gzip_bytes": 4485
+        "raw_bytes": 23234,
+        "gzip_bytes": 4507
       },
       "news.json": {
-        "raw_bytes": 12974,
-        "gzip_bytes": 4810
+        "raw_bytes": 12485,
+        "gzip_bytes": 4817
       },
       "explanations.json": {
-        "raw_bytes": 18222,
-        "gzip_bytes": 5693
+        "raw_bytes": 21081,
+        "gzip_bytes": 6994
       },
       "health.json": {
-        "raw_bytes": 2658,
-        "gzip_bytes": 870
+        "raw_bytes": 2676,
+        "gzip_bytes": 878
       },
       "history_series.json": {
-        "raw_bytes": 164383,
-        "gzip_bytes": 32337
+        "raw_bytes": 164477,
+        "gzip_bytes": 32469
       }
     }
   }

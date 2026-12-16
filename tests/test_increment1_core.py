@@ -38,9 +38,8 @@ def test_navall_header_aware_shifted_columns() -> None:
 
 
 def test_autonomous_sip_holiday_shift_and_idempotency() -> None:
-    """SIP scheduled on a weekend/holiday 5th must allot on first trading NAV >= 5th, idempotently."""
+    """SIP schedule emits non-mutating reminders after sip_day without inventing speculative lots."""
     ledger = load_seed_ledger()
-    # Jan 5, 2027 is Tuesday; suppose market holiday on Jan 5 -> first trading day Jan 6, 2027
     dates = pd.to_datetime(["2026-12-07", "2027-01-04", "2027-01-06", "2027-01-07"])
     amfi = {
         "120586": pd.Series([125.0, 126.0, 127.0, 128.0], index=dates),
@@ -50,21 +49,17 @@ def test_autonomous_sip_holiday_shift_and_idempotency() -> None:
         "145206": pd.Series([42.0, 42.2, 42.4, 42.6], index=dates),
     }
 
-    synced, events = sync_autonomous_sips(ledger, amfi, as_of_date=date(2027, 1, 7))
+    synced, reminders = sync_autonomous_sips(ledger, amfi, as_of_date=date(2027, 1, 7))
     icici_lots = synced["holdings"]["120586"]["lots"]
-    jan_lots = [lot for lot in icici_lots if lot["date"].startswith("2027-01")]
-    assert len(jan_lots) == 1
-    assert jan_lots[0]["date"] == "2027-01-06"
-    assert jan_lots[0]["provenance"] == "auto_sip_est"
-    assert math.isclose(jan_lots[0]["net_inr"], round(1000.0 * (1.0 - 0.00005), 2), rel_tol=1e-6)
-    # Frozen fund 145206 must receive zero new installments
-    tata_jan = [lot for lot in synced["holdings"]["145206"]["lots"] if lot["date"].startswith("2027-01")]
-    assert tata_jan == []
-
-    # Second run on same date is strictly idempotent
-    synced2, events2 = sync_autonomous_sips(synced, amfi, as_of_date=date(2027, 1, 7))
-    assert events2 == []
-    assert len(synced2["holdings"]["120586"]["lots"]) == len(icici_lots)
+    # Zero speculative Jan 2027 lots may be invented
+    assert [lot for lot in icici_lots if lot["date"].startswith("2027-01")] == []
+    # Active funds due on 5th emit reminders; frozen 145206 emits none
+    rem_codes = {r["scheme_code"] for r in reminders}
+    assert "120586" in rem_codes and "145206" not in rem_codes
+    # Skipped/dismissed month suppresses reminder
+    synced["holdings"]["120586"]["dismissed_ym"] = "2027-01"
+    _, reminders2 = sync_autonomous_sips(synced, amfi, as_of_date=date(2027, 1, 7))
+    assert "120586" not in {r["scheme_code"] for r in reminders2}
 
 
 def test_solve_xirr_guarded_edge_cases() -> None:

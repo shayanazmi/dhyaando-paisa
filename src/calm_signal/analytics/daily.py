@@ -14,6 +14,7 @@ from calm_signal.analytics.quant_core import (
     safe_round,
     solve_xirr_guarded,
 )
+from calm_signal.ledger.sip_ledger import compute_holding_valuation
 from calm_signal.settings import ist_today_date, utc_now_iso
 
 
@@ -58,51 +59,76 @@ def build_daily_pulse(
     amfi_series: dict[str, pd.Series],
     yf_dfs: dict[str, pd.DataFrame],
     config: dict[str, Any],
+    due_reminders: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Build daily_pulse.json payload strictly aligned on common AMFI valuation date."""
     holdings: dict[str, Any] = ledger.get("holdings", {})
-    held_codes = [c for c in holdings if c in amfi_series and not amfi_series[c].empty]
-    if not held_codes:
+    held_keys = [
+        k for k, h in holdings.items()
+        if str(h.get("scheme_code") or k.split("::")[0]) in amfi_series
+        and not amfi_series[str(h.get("scheme_code") or k.split("::")[0])].empty
+    ]
+    if not held_keys:
         raise ValueError("Cannot build daily_pulse: no AMFI series loaded for held funds")
 
-    common_amfi_date = min(amfi_series[c].index[-1].strftime("%Y-%m-%d") for c in held_codes)
-    cfg_map = {str(f["scheme_code"]): f for f in config.get("funds", [])}
+    common_amfi_date = min(
+        amfi_series[str(holdings[k].get("scheme_code") or k.split("::")[0])].index[-1].strftime("%Y-%m-%d")
+        for k in held_keys
+    )
+    cfg_map = {str(f.get("position_key") or f["scheme_code"]): f for f in config.get("funds", [])}
+    cfg_by_code = {str(f["scheme_code"]): f for f in config.get("funds", [])}
     alerts_cfg = config.get("alerts", {})
     goal_cfg = config.get("goal", {})
 
     funds_out: dict[str, Any] = {}
     all_cashflows: list[tuple[pd.Timestamp, float]] = []
     recent_sip_lots: list[dict[str, Any]] = []
+    coverages: set[str] = set()
+    cost_known_flags: list[bool] = []
+    reconciliation_summary: list[dict[str, Any]] = []
 
-    for code in held_codes:
-        h = holdings[code]
-        cfg_f = cfg_map.get(code, {})
+    for key in held_keys:
+        h = holdings[key]
+        code = str(h.get("scheme_code") or key.split("::")[0])
+        cfg_f = cfg_map.get(key) or cfg_by_code.get(code, {})
         series = amfi_series[code].loc[:common_amfi_date]
         if series.empty:
             raise ValueError(f"Cannot build daily_pulse: {code} has no NAV on or before {common_amfi_date}")
         latest_nav = float(series.iloc[-1])
         prev_nav = float(series.iloc[-2]) if len(series) >= 2 else latest_nav
 
-        lots = [lot for lot in h.get("lots", []) if lot["date"] <= common_amfi_date]
-        units = round(sum(float(lot["units"]) for lot in lots), 4)
-        invested = round(sum(float(lot["net_inr"]) for lot in lots), 2)
-        current = round(units * latest_nav, 2)
-        prev_val = round(units * prev_nav, 2)
+        val = compute_holding_valuation(h, latest_nav, prev_nav, common_amfi_date)
+        units = val["units"]
+        invested = val["invested"]
+        current = val["current"]
+        prev_val = val["prev_val"]
         day_inr = round(current - prev_val, 2)
         day_pct = ((latest_nav / prev_nav) - 1.0) * 100.0 if prev_nav > 0 else 0.0
-        pnl = round(current - invested, 2)
-        pnl_pct = (pnl / invested * 100.0) if invested > 0 else 0.0
+        pnl = round(current - invested, 2) if invested is not None else None
+        pnl_pct = (pnl / invested * 100.0) if (invested and invested > 0 and pnl is not None) else None
 
-        first_dt = date.fromisoformat(lots[0]["date"]) if lots else date.fromisoformat(common_amfi_date)
+        cov = val["history_coverage"]
+        coverages.add(cov)
+        cost_known_flags.append(invested is not None)
+
+        first_dt = date.fromisoformat(val["tracking_start_date"])
         tenure_days = (date.fromisoformat(common_amfi_date) - first_dt).days
-        cfs = [(pd.Timestamp(lot["date"]), -float(lot["net_inr"])) for lot in lots] + [
-            (pd.Timestamp(common_amfi_date), current)
-        ]
-        xirr_suppressed = tenure_days < MIN_XIRR_TENURE_DAYS
-        xirr_pct = None if xirr_suppressed else solve_xirr_guarded(cfs)
+        cfs = [(pd.Timestamp(dt_s), amt) for dt_s, amt in val["cashflows"]]
 
-        all_cashflows.extend(cfs[:-1])
-        for lot in lots[-3:]:
+        if cov == "snapshot_only":
+            xirr_suppressed = True
+            xirr_pct = None
+        elif cov == "since_tracking_start":
+            xirr_suppressed = tenure_days < 7
+            xirr_pct = None if xirr_suppressed else solve_xirr_guarded(cfs + [(pd.Timestamp(common_amfi_date), current)])
+        else:
+            xirr_suppressed = tenure_days < MIN_XIRR_TENURE_DAYS
+            xirr_pct = None if xirr_suppressed else solve_xirr_guarded(cfs + [(pd.Timestamp(common_amfi_date), current)])
+
+        if cov != "snapshot_only":
+            all_cashflows.extend(cfs)
+
+        for lot in val["visible_lots"][-3:]:
             recent_sip_lots.append(
                 {
                     "scheme_code": code,
@@ -115,6 +141,19 @@ def build_daily_pulse(
                 }
             )
 
+        recons = h.get("reconciliation_snapshots") or []
+        if recons:
+            latest_rec = recons[-1]
+            reconciliation_summary.append({
+                "position_key": key,
+                "scheme_code": code,
+                "short_name": h.get("short_name", cfg_f.get("short_name", code)),
+                "observed_units": latest_rec.get("observed_units"),
+                "tracked_units": units,
+                "delta_units": round(float(latest_rec.get("observed_units") or 0.0) - units, 4),
+                "as_of_date": latest_rec.get("as_of_date"),
+            })
+
         s_52w = series.loc[series.index >= (series.index[-1] - pd.Timedelta(days=365))]
         dd_52w = ((latest_nav / float(s_52w.max())) - 1.0) * 100.0 if not s_52w.empty else 0.0
         dd_full = ((latest_nav / float(series.max())) - 1.0) * 100.0 if not series.empty else 0.0
@@ -126,26 +165,35 @@ def build_daily_pulse(
         fund_1y = period_return_pct(series, 365)
         alpha_1y = safe_round(fund_1y - tri_1y, 2) if (fund_1y is not None and tri_1y is not None) else None
 
-        funds_out[code] = {
+        funds_out[key] = {
+            "position_key": key,
             "scheme_code": code,
+            "folio_ref": h.get("folio_ref", ""),
+            "holding_mode": h.get("holding_mode", "soa"),
             "short_name": h.get("short_name", cfg_f.get("short_name", code)),
             "full_name": cfg_f.get("full_name", h.get("short_name", code)),
             "category": h.get("category", cfg_f.get("category", "")),
             "status": h.get("status", cfg_f.get("status", "active")),
             "active": bool(h.get("active", True)),
             "monthly_sip_inr": float(h.get("monthly_sip_inr", 0.0)),
+            "sip_day": int(h.get("sip_day", cfg_f.get("sip_day", 5))),
             "target_corpus_pct": float(cfg_f.get("target_corpus_pct", 0.0)),
             "units": units,
+            "units_estimated": val["units_estimated"],
+            "derived_nav": val["derived_nav"],
+            "derived_nav_date": val["derived_nav_date"],
             "latest_nav": round(latest_nav, 4),
             "invested": invested,
             "current": current,
             "prev_value": prev_val,
             "pnl": pnl,
-            "pnl_pct": safe_round(pnl_pct, 2),
+            "pnl_pct": safe_round(pnl_pct, 2) if pnl_pct is not None else None,
             "day_inr": day_inr,
             "day_pct": safe_round(day_pct, 2),
             "weight_pct": 0.0,
             "tenure_days": tenure_days,
+            "history_coverage": cov,
+            "tracking_start_date": val["tracking_start_date"],
             "xirr_pct": xirr_pct,
             "xirr_suppressed": xirr_suppressed,
             "drawdown_52w_pct": safe_round(dd_52w, 2),
@@ -157,18 +205,31 @@ def build_daily_pulse(
             "alpha_1y_pct": alpha_1y,
         }
 
-    total_invested = round(sum(f["invested"] for f in funds_out.values()), 2)
+    all_cost_known = all(cost_known_flags) and len(cost_known_flags) > 0
+    any_cost_known = any(cost_known_flags)
+    cost_basis_status = "complete" if all_cost_known else ("partial" if any_cost_known else "unavailable")
+
+    total_invested = round(sum(float(f["invested"]) for f in funds_out.values() if f["invested"] is not None), 2)
     total_current = round(sum(f["current"] for f in funds_out.values()), 2)
     total_prev = round(sum(f["prev_value"] for f in funds_out.values()), 2)
-    total_pnl = round(total_current - total_invested, 2)
+    total_pnl = round(total_current - total_invested, 2) if all_cost_known else 0.0
     total_day_inr = round(total_current - total_prev, 2)
     total_day_pct = (total_day_inr / total_prev * 100.0) if total_prev > 0 else 0.0
-    total_pnl_pct = (total_pnl / total_invested * 100.0) if total_invested > 0 else 0.0
+    total_pnl_pct = (total_pnl / total_invested * 100.0) if (all_cost_known and total_invested > 0) else 0.0
 
     for f in funds_out.values():
         f["weight_pct"] = safe_round((f["current"] / total_current) * 100.0, 2) if total_current > 0 else 0.0
 
-    port_xirr = solve_xirr_guarded(all_cashflows + [(pd.Timestamp(common_amfi_date), total_current)])
+    if coverages == {"full_verified"}:
+        xirr_scope = "full_verified"
+        port_xirr = solve_xirr_guarded(all_cashflows + [(pd.Timestamp(common_amfi_date), total_current)])
+    elif "since_tracking_start" in coverages or ("full_verified" in coverages and coverages != {"full_verified"}):
+        xirr_scope = "since_tracking_start"
+        port_xirr = solve_xirr_guarded(all_cashflows + [(pd.Timestamp(common_amfi_date), total_current)]) if all_cashflows else None
+    else:
+        xirr_scope = "unavailable_snapshot_only"
+        port_xirr = None
+
     target_corpus = float(goal_cfg.get("target_corpus_inr", 136000))
 
     # Pair-wise benchmark attribution vs Nifty 50 TRI proxy (120716)
@@ -180,14 +241,14 @@ def build_daily_pulse(
         if len(tri_cut) >= 2:
             tri_day = ((float(tri_cut.iloc[-1]) / float(tri_cut.iloc[-2])) - 1.0) * 100.0
             p_curr = sum(
-                funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-1])
-                for c in funds_out
-                if not amfi_series[c].loc[:pair_dt].empty
+                funds_out[k]["units"] * float(amfi_series[funds_out[k]["scheme_code"]].loc[:pair_dt].iloc[-1])
+                for k in funds_out
+                if not amfi_series[funds_out[k]["scheme_code"]].loc[:pair_dt].empty
             )
             p_prev = sum(
-                funds_out[c]["units"] * float(amfi_series[c].loc[:pair_dt].iloc[-2])
-                for c in funds_out
-                if len(amfi_series[c].loc[:pair_dt]) >= 2
+                funds_out[k]["units"] * float(amfi_series[funds_out[k]["scheme_code"]].loc[:pair_dt].iloc[-2])
+                for k in funds_out
+                if len(amfi_series[funds_out[k]["scheme_code"]].loc[:pair_dt]) >= 2
             )
             p_day = ((p_curr / p_prev) - 1.0) * 100.0 if p_prev > 0 else 0.0
             bench_block["nifty50_tri"] = {
@@ -257,10 +318,14 @@ def build_daily_pulse(
             "day_inr": total_day_inr,
             "day_pct": safe_round(total_day_pct, 2),
             "xirr_pct": port_xirr,
+            "xirr_scope": xirr_scope,
+            "cost_basis_status": cost_basis_status,
             "monthly_sip_total_inr": round(sum(f["monthly_sip_inr"] for f in funds_out.values() if f["active"]), 2),
             "target_corpus_inr": target_corpus,
             "progress_pct": safe_round((total_current / target_corpus) * 100.0, 2) if target_corpus > 0 else 0.0,
         },
+        "due_reminders": due_reminders or [],
+        "reconciliation_summary": reconciliation_summary,
         "funds": funds_out,
         "benchmarks": bench_block,
         "live_regime": live_regime,
@@ -281,8 +346,11 @@ def build_history_series(
     start_ts = end_ts - pd.DateOffset(years=years)
 
     tri50 = amfi_series.get("120716")
-    held_codes = list(daily_pulse["funds"].keys())
-    valid_series = {c: amfi_series[c].loc[start_ts:common_date] for c in held_codes if c in amfi_series}
+    valid_series: dict[str, pd.Series] = {}
+    for k, f_row in daily_pulse["funds"].items():
+        sc = str(f_row.get("scheme_code") or k.split("::")[0])
+        if sc in amfi_series:
+            valid_series[k] = amfi_series[sc].loc[start_ts:common_date]
     if not valid_series:
         raise ValueError("No fund series available for history_series")
 

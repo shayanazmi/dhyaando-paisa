@@ -73,6 +73,14 @@ def infer_category_and_tri(scheme_name: str) -> tuple[str, str]:
     return "Equity", "120716"
 
 
+def parse_scheme_plan_option(scheme_name: str) -> tuple[str, str]:
+    """Extract explicit Plan (Direct/Regular) and Option (Growth/IDCW) from official AMFI scheme name."""
+    low = scheme_name.lower()
+    plan = "Direct" if "direct" in low else ("Regular" if "regular" in low else "Unknown")
+    option = "IDCW" if any(k in low for k in ("idcw", "dividend", "payout", "reinvest")) else ("Growth" if "growth" in low else "Unknown")
+    return plan, option
+
+
 def make_short_name(full_name: str) -> str:
     """Create a concise readable short name from a full AMFI scheme name."""
     cleaned = re.sub(r"\s*-\s*(direct|regular)\s*(plan)?\s*-?\s*(growth|idcw)?.*$", "", full_name, flags=re.I)
@@ -145,12 +153,47 @@ def _apply_fifo_outflow(lots: list[dict[str, Any]], units_to_redeem: float) -> i
     return touched
 
 
+def _mask_folio(raw_folio: str) -> str:
+    clean = re.sub(r"[^A-Za-z0-9]", "", raw_folio or "")
+    if not clean:
+        return ""
+    return f"***{clean[-4:]}" if len(clean) > 4 else clean
+
+
+def deduplicate_lots(existing_lots: list[dict[str, Any]], incoming_lots: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], int]:
+    """Filter incoming lots against existing lots using an idempotent transaction fingerprint."""
+    seen: set[tuple[str, float, float, str]] = {
+        (
+            str(lot_item.get("date") or "")[:10],
+            round(float(lot_item.get("net_inr") or 0.0), 2),
+            round(float(lot_item.get("units") or 0.0), 4),
+            str(lot_item.get("folio_ref") or ""),
+        )
+        for lot_item in existing_lots
+    }
+    unique: list[dict[str, Any]] = []
+    skipped = 0
+    for lot in incoming_lots:
+        fp = (
+            str(lot.get("date") or "")[:10],
+            round(float(lot.get("net_inr") or lot.get("amt") or 0.0), 2),
+            round(float(lot.get("units") or 0.0), 4),
+            str(lot.get("folio_ref") or ""),
+        )
+        if fp in seen:
+            skipped += 1
+            continue
+        seen.add(fp)
+        unique.append(lot)
+    return unique, skipped
+
+
 def parse_cas_pdf_bytes(
     pdf_bytes: bytes,
     password: str,
     config_json: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Decrypt & parse CAMS/KFintech CAS PDF strictly in-memory; handles redemptions, wrapping & raster checks."""
+    """Decrypt & parse CAMS/KFintech CAS PDF strictly in-memory; handles redemptions, folios & raster checks."""
     reader = PdfReader(io.BytesIO(pdf_bytes))
     if reader.is_encrypted:
         res = reader.decrypt(password or "")
@@ -161,13 +204,14 @@ def parse_cas_pdf_bytes(
     if len(full_text.strip()) < 40:
         raise RasterizedPdfError(
             "This PDF has no extractable text (likely a scan or Print-to-PDF). "
-            "Please upload the original password-protected CAS PDF emailed by CAMS/KFintech, or use Broker CSV."
+            "Please upload the original password-protected CAS PDF emailed by CAMS/KFintech, or enter holdings manually."
         )
 
     isin_map, aliases = build_scheme_matchers(config_json or {})
     current_isin: str | None = None
     current_code: str | None = None
     current_name: str = ""
+    current_folio: str = ""
     is_segregated = False
     warnings: list[str] = []
     recent_headers: list[str] = []
@@ -180,7 +224,15 @@ def parse_cas_pdf_bytes(
         if not line:
             continue
 
-        if "segregated" in line.lower() or "side pocket" in line.lower():
+        low_line = line.lower()
+        if "opening unit balance" in low_line or "closing unit balance" in low_line:
+            continue
+
+        folio_m = re.search(r"\bfolio\s*(?:no\.?)?\s*[:\-]?\s*([A-Za-z0-9/\-]+)", line, re.I)
+        if folio_m:
+            current_folio = _mask_folio(folio_m.group(1))
+
+        if "segregated" in low_line or "side pocket" in low_line:
             is_segregated = True
             if "Segregated / side-pocket folio detected and skipped." not in warnings:
                 warnings.append("Segregated / side-pocket folio detected and skipped.")
@@ -188,8 +240,7 @@ def parse_cas_pdf_bytes(
         isin_m = ISIN_RE.search(line)
         if isin_m:
             current_isin = isin_m.group(1).upper()
-            is_segregated = "segregated" in line.lower() or "side pocket" in line.lower()
-            # Reconstruct scheme title from current line + previous 2 non-tx header lines
+            is_segregated = "segregated" in low_line or "side pocket" in low_line
             header_ctx = " ".join([*recent_headers[-2:], line])
             clean_title = re.sub(r"\bISIN\s*:?\s*INF[A-Z0-9]{9}\b", "", header_ctx, flags=re.I)
             clean_title = re.sub(r"\bRegistrar\s*:.*$", "", clean_title, flags=re.I).strip(" -|")
@@ -202,13 +253,14 @@ def parse_cas_pdf_bytes(
                     if needle in low:
                         current_code = code
                         break
-            key = current_code or current_isin
+            key = f"{current_code or current_isin}::{current_folio}" if current_folio else (current_code or current_isin)
             discovered_schemes.setdefault(
                 key,
                 {
                     "scheme_code": current_code or "",
                     "isin": current_isin,
                     "scheme_name": current_name,
+                    "folio_ref": current_folio,
                 },
             )
             recent_headers.clear()
@@ -238,6 +290,7 @@ def parse_cas_pdf_bytes(
                     "scheme_code": current_code or "",
                     "isin": current_isin or "",
                     "scheme_name": current_name or current_isin or "",
+                    "folio_ref": current_folio,
                     "date": dt_iso,
                     "amt": round(abs(amt), 2),
                     "units": round(abs(units), 4),
@@ -250,6 +303,12 @@ def parse_cas_pdf_bytes(
             recent_headers.append(line)
             if len(recent_headers) > 3:
                 recent_headers.pop(0)
+
+    if not raw_events and not discovered_schemes:
+        raise ValueError(
+            "Unsupported or unrecognized PDF statement. Currently only CAMS/KFintech CAS PDFs are supported; "
+            "please use 'Enter holdings manually' to add your funds."
+        )
 
     all_lots, redemptions_applied = _collapse_events_with_fifo(raw_events)
     lots = [lot for lot in all_lots if lot.get("scheme_code")]

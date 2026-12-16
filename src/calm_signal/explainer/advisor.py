@@ -31,10 +31,26 @@ Strict writing rules:
 4. Explain, don't announce. Use natural human transitions (never start paragraphs with "Furthermore", "Moreover", or "In conclusion").
 5. Zero artificial profundity, hype, or chatbot filler.
 6. Only cite numbers present in the supplied FACTS JSON. Never recommend buying or switching to any new fund outside the existing holdings.
+7. Never confuse total portfolio rupee gain (`day_inr`) with a per-unit NAV change, and remember P25 is the cautious lower quartile while P75 is the favorable upper quartile.
 """
 
 NUM_TOKEN_RE = re.compile(r"(?<![A-Za-z0-9_])-?\d+(?:,\d+)*(?:\.\d+)?")
 FLUFF_PHRASES = ("furthermore", "moreover", "in conclusion", "game-changer", "delve into")
+_WORD_NUMS = {
+    "hundred": 100.0,
+    "thousand": 1000.0,
+    "lakh": 100000.0,
+    "crore": 10000000.0,
+}
+_SMALL_WORDS = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+    "ten": 10, "eleven": 11, "twelve": 12, "fifteen": 15, "twenty": 20, "thirty": 30, "forty": 40,
+    "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90,
+}
+_WORD_NUM_RE = re.compile(
+    r"\b(" + "|".join(_SMALL_WORDS) + r")\s+(hundred|thousand|lakh|crore)\b",
+    re.IGNORECASE,
+)
 
 
 def extract_numbers(text: str) -> list[float]:
@@ -59,6 +75,8 @@ def verify_explanation_grounding(essay: str, facts_blob: str, min_words: int = 8
 
     allowed_nums = set(extract_numbers(facts_blob)) | {0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 10.0, 12.0, 15.0, 20.0, 25.0, 30.0, 36.0, 50.0, 75.0, 90.0, 95.0, 100.0}
     essay_nums = extract_numbers(essay)
+    for num_w, mult_w in _WORD_NUM_RE.findall(essay):
+        essay_nums.append(float(_SMALL_WORDS[num_w.lower()]) * _WORD_NUMS[mult_w.lower()])
     for num in essay_nums:
         # Ignore dates like 2025/2026 or tiny integers <= 100
         if 1900 <= num <= 2100:
@@ -198,7 +216,9 @@ def _build_card_specs(
         ss = weekly["statistical_suite"]
         cone = ss.get("goal_cone", {})
         boot = cone.get("bootstrap", {})
-        frozen_list = st.get("frozen_holdings") or []
+        frozen_list = st.get("frozen_holdings") or (
+            [st["tata_small_cap_recovery"]] if st.get("tata_small_cap_recovery") else []
+        )
         div = ss.get("diversification_and_crisis", {})
         cusum = ss.get("cusum", {})
         jensen = ss.get("jensen_alpha_hac", {})

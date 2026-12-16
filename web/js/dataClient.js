@@ -187,3 +187,27 @@ export async function recoverWithCode(email, recoveryCode) {
 export async function logoutUser() {
   await fetch("/api/auth/logout", { method: "POST" });
 }
+
+export async function addPortfolioTransaction(payload) {
+  return apiJson("/api/portfolio/transactions", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function reconcilePortfolioBalance(payload) {
+  return apiJson("/api/portfolio/reconcile", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function updateSipReminder(payload) {
+  return apiJson("/api/portfolio/reminder", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload),
+  });
+}

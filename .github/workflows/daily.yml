@@ -41,6 +41,7 @@ jobs:
 
       - name: Run daily pipeline
         env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
           PYTHONPATH=src python -m calm_signal.cli --mode daily

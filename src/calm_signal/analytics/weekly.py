@@ -60,9 +60,10 @@ def build_weekly_deepdive(
 
     # Monthly return series cut at common_dt
     fund_m: dict[str, pd.Series] = {}
-    for c in funds:
-        s = amfi_series[c].loc[:common_dt]
-        fund_m[c] = monthly_returns_dec(s)
+    for k, f_row in funds.items():
+        sc = str(f_row.get("scheme_code") or k.split("::")[0])
+        s = amfi_series[sc].loc[:common_dt]
+        fund_m[k] = monthly_returns_dec(s)
 
     nifty50_s = amfi_series.get("120716")
     nifty50_m = monthly_returns_dec(nifty50_s.loc[:common_dt]) if nifty50_s is not None and not nifty50_s.empty else None
@@ -89,7 +90,8 @@ def build_weekly_deepdive(
         if total_comp > 0 and years > 0:
             port_twr_ann = safe_round(((total_comp ** (1.0 / years)) - 1.0) * 100.0, 2)
             xirr_v = daily_pulse["portfolio"].get("xirr_pct")
-            if xirr_v is not None:
+            xirr_scope = daily_pulse["portfolio"].get("xirr_scope", "full_verified")
+            if xirr_v is not None and xirr_scope == "full_verified":
                 twr_vs_xirr_diff = safe_round(float(xirr_v) - port_twr_ann, 2)
 
     # 2. Portfolio-level econometric metrics

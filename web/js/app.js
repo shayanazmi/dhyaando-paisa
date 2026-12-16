@@ -74,16 +74,19 @@ function renderHeroSummary() {
 
   const nextNote = frozenList.length
     ? `${frozenList.length} paused holding(s) tracked without fresh SIPs.`
-    : "Scheduled monthly SIPs accrue automatically after AMFI allotment.";
+    : "SIP schedules act as reminders; add verified allotments as they arrive.";
   document.getElementById("hero-sub").textContent =
     `Your portfolio stands at ${fmtInr(p.current)} (${fmtSignedPct(p.day_pct)} today). ${nextNote}`;
 
   const tilesWrap = document.getElementById("hero-tiles");
   tilesWrap.replaceChildren();
+  const gainStr = p.cost_basis_status === "unavailable" ? "—" : fmtSignedPct(p.pnl_pct);
+  const xirrLabel = p.xirr_scope === "since_tracking_start" ? "XIRR (Since tracking)" : "Portfolio XIRR";
+  const xirrVal = p.xirr_pct != null ? `${fmtNum(p.xirr_pct)}%` : (p.xirr_scope === "unavailable_snapshot_only" ? "Snapshot" : "—");
   const tiles = [
     { cls: "blue", label: "Worth now", val: fmtInr(p.current), exp: "exp_daily_move" },
-    { cls: "green", label: "Total gain", val: fmtSignedPct(p.pnl_pct), exp: "exp_daily_move" },
-    { cls: "amber", label: "Portfolio XIRR", val: p.xirr_pct != null ? `${fmtNum(p.xirr_pct)}%` : "—", exp: "exp_goal_cone" },
+    { cls: "green", label: "Total gain", val: gainStr, exp: "exp_daily_move" },
+    { cls: "amber", label: xirrLabel, val: xirrVal, exp: "exp_goal_cone" },
   ];
   for (const t of tiles) {
     const btn = document.createElement("button");

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "baseline_snapshot_date": "2026-12-04",
+  "baseline_snapshot_date": "2026-12-08",
   "holdings": {
     "120586": {
       "scheme_code": "120586",
@@ -215,12 +215,12 @@
         },
         {
           "tx_id": "120586:2026-12:sip",
-          "date": "2026-12-07",
+          "date": "2026-12-05",
           "gross_inr": 1000.0,
           "net_inr": 999.95,
           "nav": 126.68,
           "units": 7.894,
-          "provenance": "auto_sip_est"
+          "provenance": "seed_verified"
         }
       ]
     },
@@ -437,12 +437,12 @@
         },
         {
           "tx_id": "118989:2026-12:sip",
-          "date": "2026-12-07",
+          "date": "2026-12-05",
           "gross_inr": 400.0,
           "net_inr": 399.98,
           "nav": 233.531,
           "units": 1.713,
-          "provenance": "auto_sip_est"
+          "provenance": "seed_verified"
         }
       ]
     },
@@ -454,10 +454,10 @@
       "sip_day": 5,
       "active": true,
       "status": "active",
-      "installments": 2,
-      "total_units": 10.531,
-      "total_invested_net": 599.98,
-      "total_invested_gross": 600.0,
+      "installments": 1,
+      "total_units": 5.278,
+      "total_invested_net": 299.99,
+      "total_invested_gross": 300.0,
       "lots": [
         {
           "tx_id": "147946:2026-11:init",
@@ -467,16 +467,10 @@
           "nav": 56.841,
           "units": 5.278,
           "provenance": "seed_verified"
-        },
-        {
-          "tx_id": "147946:2026-12:sip",
-          "date": "2026-12-07",
-          "gross_inr": 300.0,
-          "net_inr": 299.99,
-          "nav": 57.113,
-          "units": 5.253,
-          "provenance": "auto_sip_est"
         }
+      ],
+      "skipped_yms": [
+        "2026-12"
       ]
     },
     "148516": {
@@ -487,10 +481,10 @@
       "sip_day": 5,
       "active": true,
       "status": "active",
-      "installments": 2,
-      "total_units": 25.151,
-      "total_invested_net": 599.98,
-      "total_invested_gross": 600.0,
+      "installments": 1,
+      "total_units": 12.562,
+      "total_invested_net": 299.99,
+      "total_invested_gross": 300.0,
       "lots": [
         {
           "tx_id": "148516:2026-12:init",
@@ -500,16 +494,10 @@
           "nav": 23.88,
           "units": 12.562,
           "provenance": "seed_verified"
-        },
-        {
-          "tx_id": "148516:2026-12:sip",
-          "date": "2026-12-07",
-          "gross_inr": 300.0,
-          "net_inr": 299.99,
-          "nav": 23.83,
-          "units": 12.589,
-          "provenance": "auto_sip_est"
         }
+      ],
+      "skipped_yms": [
+        "2026-12"
       ]
     },
     "145206": {

@@ -154,13 +154,28 @@ def test_stranger_portfolio_personalized_insights_have_zero_hardcoded_leaks() ->
                 "sip_day": 15,
                 "active": True,
                 "status": "active",
-                "start_date": "2025-06-15",
-                "lots": [],
+                "opening_snapshot": {
+                    "units": 400.0,
+                    "value_inr": 62000.0,
+                    "cost_inr": 55000.0,
+                    "as_of_date": "2026-10-01",
+                    "source": "manual",
+                },
+                "lots": [
+                    {
+                        "tx_id": "122639:2026-11-15:tx:11223344",
+                        "date": "2026-11-15",
+                        "gross_inr": 5000.0,
+                        "net_inr": 4999.75,
+                        "nav": 155.0,
+                        "units": 32.2565,
+                        "provenance": "manual_verified",
+                    }
+                ],
             }
         },
     }
-    synced, events = sync_autonomous_sips(seed_ledger, amfi, as_of_date=dates[-1].date())
-    assert len(events) >= 12  # Backfilled from start_date!
+    synced, _reminders = sync_autonomous_sips(seed_ledger, amfi, as_of_date=dates[-1].date())
 
     qual_meta = json.loads((CONFIG_DIR / "qual_meta.json").read_text())
     pulse = build_daily_pulse(synced, amfi, {}, stranger_cfg)
@@ -264,3 +279,92 @@ def test_sync_job_lock_and_api_guards(monkeypatch: pytest.MonkeyPatch) -> None:
         {"Host": "dhyaando-paisa.vercel.app", "Authorization": "Bearer wrong-secret"},
     )
     assert st_cron == 401 and body_cron["error_code"] == "CRON_UNAUTHORIZED"
+
+
+def test_phase1_snapshot_separation_multi_folio_dedup_and_advisor_fallback() -> None:
+    """Verify semantic snapshots, multi-folio isolation, CAS deduplication, and frozen advisor fallback."""
+    from calm_signal.providers.cas_import import deduplicate_lots, parse_scheme_plan_option
+
+    assert parse_scheme_plan_option("Parag Parikh Flexi Cap Fund - Direct Plan - Growth") == ("Direct", "Growth")
+    assert parse_scheme_plan_option("HDFC Mid Cap Fund - Regular Plan - IDCW Payout") == ("Regular", "IDCW")
+
+    existing = [{"date": "2026-12-05", "net_inr": 999.95, "units": 7.894, "folio_ref": "***1234"}]
+    uniq, skipped = deduplicate_lots(existing, existing + [{"date": "2026-12-06", "net_inr": 500.0, "units": 4.0, "folio_ref": "***1234"}])
+    assert skipped == 1 and len(uniq) == 1
+
+    dates = pd.date_range("2025-01-01", "2026-12-10", freq="B")
+    amfi = {
+        "120586": pd.Series(100.0 + pd.RangeIndex(len(dates)) * 0.1, index=dates),
+        "120716": pd.Series(200.0 + pd.RangeIndex(len(dates)) * 0.1, index=dates),
+        "147666": pd.Series(150.0 + pd.RangeIndex(len(dates)) * 0.1, index=dates),
+        "147622": pd.Series(120.0 + pd.RangeIndex(len(dates)) * 0.1, index=dates),
+        "147623": pd.Series(110.0 + pd.RangeIndex(len(dates)) * 0.1, index=dates),
+    }
+    snap_cfg = {
+        "goal": {"target_corpus_inr": 200000, "horizon_months": 36},
+        "alerts": {},
+        "funds": [
+            {"position_key": "120586::f1", "scheme_code": "120586", "short_name": "ICICI LC F1", "category": "Large Cap", "monthly_sip_inr": 1000, "sip_day": 5, "active": True, "status": "active", "tri_proxy": "147666"},
+            {"position_key": "120586::f2", "scheme_code": "120586", "short_name": "ICICI LC F2", "category": "Large Cap", "monthly_sip_inr": 0, "sip_day": 5, "active": True, "status": "active", "tri_proxy": "147666"},
+        ],
+    }
+    snap_ledger = {
+        "schema_version": "1.0",
+        "holdings": {
+            "120586::f1": {
+                "scheme_code": "120586",
+                "folio_ref": "***1111",
+                "short_name": "ICICI LC F1",
+                "category": "Large Cap",
+                "monthly_sip_inr": 1000,
+                "sip_day": 5,
+                "active": True,
+                "status": "active",
+                "opening_snapshot": {"units": 10.0, "value_inr": None, "cost_inr": None, "as_of_date": "2026-11-01", "source": "manual"},
+                "lots": [],
+            },
+            "120586::f2": {
+                "scheme_code": "120586",
+                "folio_ref": "***2222",
+                "short_name": "ICICI LC F2",
+                "category": "Large Cap",
+                "monthly_sip_inr": 0,
+                "sip_day": 5,
+                "active": True,
+                "status": "active",
+                "opening_snapshot": {"units": None, "value_inr": 5000.0, "cost_inr": 4500.0, "as_of_date": "2026-12-10", "source": "manual"},
+                "lots": [],
+            },
+        },
+    }
+    dp = build_daily_pulse(snap_ledger, amfi, {}, snap_cfg)
+    assert len(dp["funds"]) == 2
+    assert dp["portfolio"]["xirr_pct"] is None
+    assert dp["portfolio"]["xirr_scope"] == "unavailable_snapshot_only"
+    assert dp["portfolio"]["cost_basis_status"] == "partial"
+
+    # Post-snapshot verified lot unlocks since_tracking_start without backdating
+    snap_ledger["holdings"]["120586::f1"]["opening_snapshot"]["value_inr"] = 1400.0
+    snap_ledger["holdings"]["120586::f1"]["lots"].append(
+        {"tx_id": "120586:2026-12-05:tx:abcd1234", "date": "2026-12-05", "gross_inr": 1000.0, "net_inr": 999.95, "nav": 145.0, "units": 6.8962, "provenance": "manual_verified"}
+    )
+    dp2 = build_daily_pulse(snap_ledger, amfi, {}, snap_cfg)
+    assert dp2["funds"]["120586::f1"]["history_coverage"] == "since_tracking_start"
+    assert dp2["portfolio"]["xirr_scope"] == "since_tracking_start"
+
+    # Frozen fallback + word-number grounding check
+    assert verify_explanation_grounding(
+        "Your portfolio has five active SIPs contributing two hundred rupees monthly toward two thousand total. " + " ".join(["word"] * 75),
+        '{"monthly_sip": 2000}',
+    ) is False
+
+    old_weekly = {
+        "structural": {
+            "smallcap_esg_weight_pct": 10.0,
+            "smallcap_esg_cap_pct": 30.0,
+            "tata_small_cap_recovery": {"scheme_code": "145206", "short_name": "Tata Small Cap", "status": "frozen", "invested": 2400.11, "current": 2431.06, "pnl_pct": 1.29},
+        },
+        "statistical_suite": {"goal_cone": {"bootstrap": {}}, "diversification_and_crisis": {}, "cusum": {}, "jensen_alpha_hac": {}, "psr_ir": {}, "tail_drawdown": {}},
+    }
+    exp, _ = build_explanations(dp2, old_weekly, {"items": []}, mode="daily", config=snap_cfg)
+    assert "Frozen" in exp["entries"]["exp_frozen_recovery"]["title"]
