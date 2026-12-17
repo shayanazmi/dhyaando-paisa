@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-16T12:51:33Z",
+  "generated_at_utc": "2026-12-17T07:43:32Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,31 +10,31 @@
   },
   "items": [
     {
-      "id": "news_f00b23c1a391",
+      "id": "news_bb6d4533f2fc",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Conversion/Switch of Government of India Dated Securities",
-      "summary": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development. As part of these operations, G…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-      "published_utc": "2026-12-16T17:40:00Z"
+      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
+      "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 18, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007,…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
+      "published_utc": "2026-12-17T11:45:00Z"
     },
     {
-      "id": "news_af670dd58bd4",
+      "id": "news_3f3c6b3a8431",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Treasury Bills: Full Auction Result",
-      "summary": "(Amount in ₹ crore) Auction Results 91-Day 182-Day 364-Day I. Notified Amount 8,000 8,000 7,000 II. Competitive Bids Received (i) Number 160 89 122 (ii) Amount 44,598.600 22,083.000 23,003.000 III. Cut-off price (₹) / Yield 98.4937 96.7952…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
-      "published_utc": "2026-12-16T14:35:00Z"
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 17, 2026",
+      "summary": "Tenor 14-day Notified Amount (in ₹ crore) 75,000 Total amount of bids received (in ₹ crore) 76,777 Amount allotted (in ₹ crore) 75,004 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.02 Partial Allotment Percentage of bids received at cu…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
+      "published_utc": "2026-12-17T11:20:00Z"
     },
     {
-      "id": "news_e08c2c47aa77",
+      "id": "news_eebb2d55f631",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the st…",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "published_utc": "2026-12-16T12:51:33Z"
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive ve…",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "published_utc": "2026-12-17T07:43:31Z"
     },
     {
       "id": "news_9c5ef17dda5e",
@@ -43,160 +43,151 @@
       "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion…",
       "summary": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
       "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
-      "published_utc": "2026-12-16T12:51:28Z"
+      "published_utc": "2026-12-17T07:43:27Z"
     },
     {
-      "id": "news_91a9d2393974",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
-      "summary": "While Bank of Baroda has increased rates by up to 35 basis points (bps), ICICI Bank has raised select FD rates by up to 45 bps. Non-banking financial company Bajaj Finance has also announced an increase of up to 35 bps on its fixed deposit…",
-      "url": "https://www.livemint.com/money/personal-finance/bank-of-baroda-icici-bank-and-bajaj-finance-hike-fd-rates-after-rbi-repo-rate-increase-check-latest-returns-11797419093967.html",
-      "published_utc": "2026-12-16T12:47:44Z"
-    },
-    {
-      "id": "news_61715171c829",
+      "id": "news_daa54a5aaa3f",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag",
-      "summary": "Weak global cues, selling in technology and semiconductor stocks and pressure on PSU banks weighed on investor sentiment",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-crashes-923-points-nifty-below-25700-as-financials-it-stocks-drag/article71822280.ece",
-      "published_utc": "2026-12-16T12:43:50Z"
+      "title": "IPOs Today Live Updates: Silverton Industries, APPL Containers subscribed; Carlsberg India IPO at 0.37x",
+      "summary": "Carlsberg India’s ₹3,673-crore initial public offering (IPO) opens for subscription on December 17 and will close on December 21. The offer is entirely an offer for sale (OFS), with the price band fixed at ₹404-425 per share. Follow our li…",
+      "url": "https://www.thehindubusinessline.com/markets/carlsberg-ipo-day-1-subscription-status-live-news-updates/article71825607.ece",
+      "published_utc": "2026-12-17T07:39:19Z"
     },
     {
-      "id": "news_4b640fbe3d8b",
+      "id": "news_f8cc51e30325",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Delhi High Court declines to order Z+ security for Bihar MP Pappu Yadav",
-      "summary": "The court clarifies that Bihar MP will continue to receive an additional personal security officer as directed in an earlier order",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-declines-to-order-z-security-for-bihar-mp-pappu-yadav/article71822415.ece",
-      "published_utc": "2026-12-16T12:43:43Z"
+      "title": "Punjab Congress leader shot dead in Chandigarh, puts Punjab, Chandigarh’s poor law and order in spotlight",
+      "summary": "The ruling Aam Aadmi Party (AAP) government has already come under heavy fire from the Opposition parties over the poor law and order and gangsterism issues ahead of the Assembly election in Punjab, which is just a few months away",
+      "url": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-shot-dead-in-chandigarh/article71822445.ece",
+      "published_utc": "2026-12-17T07:32:29Z"
     },
     {
-      "id": "news_02ab60398787",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Okaya Enters Integrated Lithium-ion Home Energy Storage with POWER365",
-      "summary": "The new home energy storage system combines an inverter and lithium-ion battery in one unit New Delhi, Delhi, India (NewsVoir) Okaya Power has entered the integrated lithium-ion home energy storage category with POWER365, a system that com…",
-      "url": "https://thewire.in/ptiprnews/okaya-enters-integrated-lithium-ion-home-energy-storage-with-power365",
-      "published_utc": "2026-12-16T12:26:44Z"
-    },
-    {
-      "id": "news_e88b701164c1",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Registrations Closing Soon for Anant National University’s Entrance Exam, ADEPT 2027",
-      "summary": "Candidates aspiring to join Anant can apply for ADEPT 2027 until 24 December 2026 Ahmedabad, Gujarat, India (NewsVoir) Anant National University has announced the 2027 edition of ADEPT (Anant Design Entrance and Proficiency Test), India’s…",
-      "url": "https://thewire.in/ptiprnews/registrations-closing-soon-for-anant-national-universitys-entrance-exam-adept-2027",
-      "published_utc": "2026-12-16T12:21:44Z"
-    },
-    {
-      "id": "news_db05405d47b6",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "published_utc": "2026-12-16T12:15:53Z"
-    },
-    {
-      "id": "news_36968fdf407b",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Vishal Mega Mart among 5 stocks hitting 52-week low; slipped up to 17% in a month",
-      "summary": "Five BSE 200 stocks, including Vishal Mega Mart, Jio Platforms and ONGC, hit fresh 52-week lows as the Sensex tumbled 922 points. Vishal Mega Mart plunged 17% in a month.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/vishal-mega-mart-among-5-stocks-hitting-52-week-low-slipped-up-to-17-in-a-month/slideshow/136790402.cms",
-      "published_utc": "2026-12-16T12:08:47Z"
-    },
-    {
-      "id": "news_aad4d67b99fd",
+      "id": "news_7783a196632d",
       "category": "india_world_news",
       "source": "Al Jazeera",
-      "title": "Indigenous protesters storm Indian state parliament",
-      "summary": "Indigenous protesters stormed the Chhattisgarh Legislative Assembly in India.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/indigenous-protesters-storm-indian-state-parliament?traffic_source=rss",
-      "published_utc": "2026-12-16T12:05:50Z"
+      "title": "Death toll rises to 33 in India coal mine explosion",
+      "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+      "published_utc": "2026-12-17T07:29:23Z"
     },
     {
-      "id": "news_59ea030a2da3",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "The mortgage market is 'frozen,' says MBA economist",
-      "summary": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-      "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-      "published_utc": "2026-12-16T12:00:01Z"
+      "id": "news_ed8703a270bc",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "India concludes three major trade agreements in 6 days, says Piyush Goyal",
+      "summary": "The Commerce Minister says deals with the U.S., Canada and the EU are expected to boost India’s trade and economic ties with key markets and open opportunities for businesses and exporters",
+      "url": "https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece",
+      "published_utc": "2026-12-17T07:25:29Z"
     },
     {
-      "id": "news_623a231c226e",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Indian Railways looks to rein in costs and boost earnings to improve finances",
-      "summary": "The country's national transporter is looking to bring down its operating ratio below 98% in the budget for the next financial year (FY28), banking on faster growth in freight and passenger earnings, higher budgetary support and tighter co…",
-      "url": "https://www.livemint.com/news/india/railways-rein-in-costs-boost-earnings-improve-finances-operating-ratio-fy28-budgetary-support-11797414329460.html",
-      "published_utc": "2026-12-16T11:21:14Z"
+      "id": "news_f36ee3f2a81b",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Why the Supreme Court Asked the Centre About Male Rape Survivors",
+      "summary": "By placing the spotlight on the Bharatiya Nyaya Sanhita’s exclusion of adult male victims, the apex court has reopened a decades-old debate on whether India’s sexual assault laws need to move beyond a strict gender binary.",
+      "url": "https://thewire.in/law/why-the-supreme-court-asked-the-centre-about-male-rape-survivors",
+      "published_utc": "2026-12-17T07:18:14Z"
     },
     {
-      "id": "news_9ee703361674",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Sensex tanks 923 points; Nifty falls to 25,666 as IT, banking stocks drag",
-      "summary": "Weak global cues, concerns over inflation and uncertainty surrounding the India-US trade deal weigh on investor sentiment",
-      "url": "https://www.thehindu.com/business/sensex-tanks-923-points-nifty-falls-to-25666-as-it-banking-stocks-drag/article71822295.ece",
-      "published_utc": "2026-12-16T11:19:27Z"
-    },
-    {
-      "id": "news_0b7886cd7740",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed…",
-      "url": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "published_utc": "2026-12-16T10:00:00Z"
-    },
-    {
-      "id": "news_ab2b432082db",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Mini's New AI Assistant Brings Natural Conversations To The Car",
-      "summary": "Starting March 2027, Mini will roll out Alexa+ powered voice upgrades to compatible Operating System 9 cars in six launch markets.",
-      "url": "https://www.motor1.com/news/819017/mini-alexa-plus-ai-assistant/",
-      "published_utc": "2026-12-16T09:30:00Z"
-    },
-    {
-      "id": "news_6aa1ed3bc155",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-16T09:11:30Z"
-    },
-    {
-      "id": "news_3c2c9e317e0f",
+      "id": "news_d31c0ff070e9",
       "category": "indian_business_mf",
       "source": "Business Standard Markets",
-      "title": "Sebi likely to allow private stock lending deals to aid short selling",
-      "summary": "The proposed change would remove what critics argue has been a ​long-standing obstacle to betting against Indian stocks",
-      "url": "https://www.business-standard.com/markets/news/sebi-likely-to-allow-private-stock-lending-deals-to-aid-short-selling-126121600567_1.html",
-      "published_utc": "2026-12-16T08:26:57Z"
+      "title": "Loan against mutual funds: Costs, margin calls and repayment risks",
+      "summary": "Borrowing against mutual fund units can be cheaper than a personal loan and avoids selling investments, but interest costs, fees and market declines pose risks",
+      "url": "https://www.business-standard.com/markets/news/loan-against-mutual-funds-costs-margin-calls-and-repayment-risks-126121700440_1.html",
+      "published_utc": "2026-12-17T07:13:14Z"
     },
     {
-      "id": "news_4fb8664208c4",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-16T01:44:27Z"
+      "id": "news_bd6f7f566115",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
+      "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying after…",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
+      "published_utc": "2026-12-17T06:37:09Z"
     },
     {
-      "id": "news_df11faa66651",
+      "id": "news_49761c1c00d4",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "published_utc": "2026-12-15T23:48:41Z"
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "published_utc": "2026-12-17T04:53:24Z"
+    },
+    {
+      "id": "news_20854d4daee7",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "RBI’s new bond route may reduce banks’ reliance on CDs, raise NBFC borrowing costs",
+      "summary": "In a circular dated 4 December, RBI said aggregate issuance of such bonds will be capped at 25% of a bank’s Tier-I capital as of 31 March of the preceding year.",
+      "url": "https://www.livemint.com/news/rbis-new-bond-route-may-reduce-banks-reliance-on-cds-raise-nbfc-borrowing-costs-11797408384980.html",
+      "published_utc": "2026-12-17T00:20:24Z"
+    },
+    {
+      "id": "news_4afceb3dee60",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "Interest rate vote on knife-edge ahead of decision",
+      "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-17T00:07:29Z"
+    },
+    {
+      "id": "news_7abda5720820",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published_utc": "2026-12-17T00:01:01Z"
+    },
+    {
+      "id": "news_01b581e12334",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "published_utc": "2026-12-16T18:47:34Z"
+    },
+    {
+      "id": "news_ffd56c2435ab",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "SEBI tightens rules for gold ETF vaults from January 7: Full insurance, daily valuation, physical checks",
+      "summary": "The new rules come amid growing investor interest in precious-metal funds. Gold ETFs attracted inflows of ₹9,077 crore in November, a 161% increase from the previous month",
+      "url": "https://www.livemint.com/money/personal-finance/sebi-tightens-rules-for-gold-etf-vaults-from-january-7-full-insurance-daily-valuation-physical-checks-11797440586670.html",
+      "published_utc": "2026-12-16T17:44:07Z"
+    },
+    {
+      "id": "news_98abeee27796",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-16T14:22:58Z"
+    },
+    {
+      "id": "news_3edcacbbb20b",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never been busier, but at t…",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "published_utc": "2026-12-16T14:10:00Z"
+    },
+    {
+      "id": "news_94ad042b8805",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Toyota Recalls 147,000 Tundra Hybrid And Sequoia SUVs Over Engine Stalling Risk",
+      "summary": "Two separate engine defects affect about 147,000 Toyota Tundra Hybrid and Sequoia vehicles.",
+      "url": "https://www.motor1.com/news/819051/toyota-tundra-hybrid-sequoia-recalls/",
+      "published_utc": "2026-12-16T13:00:00Z"
     },
     {
       "id": "news_b4e1d7e549e8",
@@ -206,6 +197,15 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "news_27d6e721c2ed",
+      "category": "indian_business_mf",
+      "source": "Moneycontrol Mutual Funds",
+      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
+      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
+      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
+      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }

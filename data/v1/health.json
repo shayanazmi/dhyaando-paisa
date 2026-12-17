@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-16T12:52:18Z",
+  "generated_at_utc": "2026-12-17T07:43:54Z",
   "overall_status": "healthy",
   "providers": {
     "amfi": {
@@ -36,8 +36,7 @@
       "status": "healthy",
       "feeds_total": 23,
       "feeds_failed": [
-        "et_mf",
-        "mc_mf"
+        "et_mf"
       ],
       "items_kept": 22,
       "categories_expected": [
@@ -62,48 +61,48 @@
       "status": "healthy",
       "api_key_configured": true,
       "calls_used": 8,
-      "nim_grounded_count": 5,
-      "fallback_count": 8
+      "nim_grounded_count": 4,
+      "fallback_count": 9
     }
   },
   "qual_meta_freshness": {
     "metadata_updated_at": "2026-12-08",
-    "age_days": 8,
+    "age_days": 9,
     "stale_threshold_days": 100,
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 64.83,
-    "initial_bundle_gzip_kb": 17.31,
+    "initial_bundle_raw_kb": 64.46,
+    "initial_bundle_gzip_kb": 17.4,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
-    "history_raw_kb": 160.62,
+    "history_raw_kb": 160.7,
     "history_budget_raw_kb": 1536.0,
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 9511,
-        "gzip_bytes": 2071
+        "raw_bytes": 9527,
+        "gzip_bytes": 2068
       },
       "weekly_deepdive.json": {
         "raw_bytes": 23234,
         "gzip_bytes": 4507
       },
       "news.json": {
-        "raw_bytes": 12782,
-        "gzip_bytes": 4683
+        "raw_bytes": 13148,
+        "gzip_bytes": 4924
       },
       "explanations.json": {
-        "raw_bytes": 17621,
-        "gzip_bytes": 5492
+        "raw_bytes": 17423,
+        "gzip_bytes": 5438
       },
       "health.json": {
-        "raw_bytes": 3238,
-        "gzip_bytes": 971
+        "raw_bytes": 2676,
+        "gzip_bytes": 879
       },
       "history_series.json": {
-        "raw_bytes": 164477,
-        "gzip_bytes": 32469
+        "raw_bytes": 164554,
+        "gzip_bytes": 32411
       }
     }
   }
