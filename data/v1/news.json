@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-18T07:07:15Z",
+  "generated_at_utc": "2026-12-19T06:53:44Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,184 +10,184 @@
   },
   "items": [
     {
-      "id": "news_f7d9b601ce4c",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Result of Underwriting Auction conducted on December 18, 2026",
-      "summary": "In the underwriting auction conducted on December 18, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Pr…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
-      "published_utc": "2026-12-18T10:30:00Z"
-    },
-    {
-      "id": "news_80ea3b28346d",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 17, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,39,322.99 6.04 4.80-8.25 I. Call Money 16,375.45 6.11 4.80-6.30 II. Triparty Repo 5,20,570.70 6.00 5.30-…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
-      "published_utc": "2026-12-18T09:00:00Z"
-    },
-    {
-      "id": "news_41951ced92c5",
+      "id": "news_d54d5930581f",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills wh…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published_utc": "2026-12-18T07:07:15Z"
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affo…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published_utc": "2026-12-19T06:53:44Z"
     },
     {
-      "id": "news_54c11975b14f",
+      "id": "news_2957ab7128ce",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Appeal No. 7189 of 2026 filed by Ajay Singh",
-      "summary": "Appeal No. 7189 of 2026 filed by Ajay Singh",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7189-of-2026-filed-by-ajay-singh_106348.html",
-      "published_utc": "2026-12-18T07:07:09Z"
+      "title": "Settlement order in the matter of Suumaya Industries Limited",
+      "summary": "Settlement order in the matter of Suumaya Industries Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
+      "published_utc": "2026-12-19T06:53:40Z"
     },
     {
-      "id": "news_6bc2c1dbf13f",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Congress Approves Ban On Chinese Cars, Awaiting Trump's Final Approval",
-      "summary": "Connected Vehicle Security Act rules hit software in 2027 and most hardware by 2030, reshaping how automakers source connected components.",
-      "url": "https://www.motor1.com/news/819289/connected-vehicle-security-act-scope/",
-      "published_utc": "2026-12-18T07:00:00Z"
-    },
-    {
-      "id": "news_6d4bb452db70",
+      "id": "news_aa14a141d0c6",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Tribal unrest in Chhattisgarh over State Govt.’s ‘indifference’ poses a growing challenge for BJP",
-      "summary": "What worries the BJP is that the anger which spilled onto the streets of Nava Raipur on Tuesday (December 15, 2026) afternoon is concentrated in the belt where its gains were thinnest in the 2023 election",
-      "url": "https://www.thehindu.com/news/national/chhattisgarh/tribal-unrest-in-chhattisgarh-over-state-govts-indifference-poses-a-growing-challenge-for-bjp/article71821245.ece",
-      "published_utc": "2026-12-18T06:58:59Z"
+      "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
+      "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
+      "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+      "published_utc": "2026-12-19T06:50:09Z"
     },
     {
-      "id": "news_2ed45c1ea9e2",
+      "id": "news_a235b9d66fb5",
       "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Death toll from India coal mine explosion rises to 42",
-      "summary": "Carbon monoxide levels in parts of the mine have exceeded 40 times the permissible limit.",
-      "url": "https://www.aljazeera.com/news/2026/12/18/death-toll-from-india-coal-mine-explosion-rises-to-42?traffic_source=rss",
-      "published_utc": "2026-12-18T06:40:21Z"
+      "source": "The Wire",
+      "title": "Bigger House, Shorter Sessions and Parliament Reduced to a Hall For Announcements",
+      "summary": "In the wake of the now-passed Delimitation Act, It is time for the Congress to sit and engage in a deep-hearted search into the loss of Lalu Prasad Yadav, its time-tested ally for 30 years. Extraordinary situations call for extraordinary i…",
+      "url": "https://thewire.in/politics/bigger-house-shorter-sessions-and-parliament-reduced-to-a-hall-for-announcements",
+      "published_utc": "2026-12-19T06:39:43Z"
     },
     {
-      "id": "news_93f28a4322c0",
+      "id": "news_004cb02effad",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
+      "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
+      "published_utc": "2026-12-19T06:36:39Z"
+    },
+    {
+      "id": "news_c9d4dfb01e5c",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "NRI woman gets ₹10.53 lakh tax relief under Section 54 despite not filing ITR: Why ITAT Jaipur ruled in her favour",
-      "summary": "An NRI woman who missed her original ITR filing deadline won Section 54 tax relief after approaching ITAT Jaipur. The tribunal ruled that the exemption cannot be denied solely for not filing an original return when the investment condition…",
-      "url": "https://www.livemint.com/money/personal-finance/nri-woman-gets-10-53-lakh-tax-relief-under-section-54-despite-not-filing-itr-why-itat-jaipur-ruled-in-her-favour-11797571899211.html",
-      "published_utc": "2026-12-18T06:19:29Z"
+      "title": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
+      "summary": "Digital gold lets Indians buy and track small amounts of gold through payment apps, but purchases incur 3% GST and may involve buy-sell spreads, storage costs and delivery fees.&nbsp;",
+      "url": "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html",
+      "published_utc": "2026-12-19T06:32:58Z"
     },
     {
-      "id": "news_d13c4f3b1698",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-      "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul.",
-      "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
-      "published_utc": "2026-12-18T06:19:28Z"
-    },
-    {
-      "id": "news_1088496287e2",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
-      "summary": "Aether Industries, Anand Rathi Wealth, Anupam Rasayan, Navin Fluorine, Rubicon Research and Sai Life Sciences from the Nifty 500 index also hit new life-time highs on the NSE in Friday's trade.",
-      "url": "https://www.business-standard.com/markets/news/bulls-in-charge-sun-pharma-honasa-urban-company-ather-energy-hit-record-highs-126121800295_1.html",
-      "published_utc": "2026-12-18T06:19:04Z"
-    },
-    {
-      "id": "news_2ca59576f164",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Why the double-door fridge has become the family standard in India",
-      "summary": "For a growing number of Indian families, the refrigerator is no longer a simple cold box tucked into a corner of the kitchen. It has become the appliance that decides how often the household shops, how much food is wasted and how comfortab…",
-      "url": "https://thewire.in/ptiprnews/why-the-double-door-fridge-has-become-the-family-standard-in-india",
-      "published_utc": "2026-12-18T06:16:13Z"
-    },
-    {
-      "id": "news_5e29f505efee",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty climb into green; IndiGo shares drop 4.5%",
-      "summary": "Sensex, Nifty, Share Prices Live: Markets off day’s low. Sensex traded 283.45 pts or 0.34% positive at 83,870.00 by 11.21 am, and NIfty 50 gained 97.45 pts or 0.38% to 25,757.70.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-18th-december-2026/article71829641.ece",
-      "published_utc": "2026-12-18T06:13:38Z"
-    },
-    {
-      "id": "news_96ea81aca0ad",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "CREDAI Nashik Metro’s ‘Unstoppable Nashik’ Spotlights City’s Next Phase Of Growth",
-      "summary": "650+ stakeholders explore opportunities to leverage ₹40,000 crore infrastructure development and position as a prominent Tier-II investment destination NASHIK, India, Dec. 18, 2026 /PRNewswire/ — With infrastructure development gaining mom…",
-      "url": "https://thewire.in/ptiprnews/credai-nashik-metros-unstoppable-nashik-spotlights-citys-next-phase-of-growth",
-      "published_utc": "2026-12-18T06:12:38Z"
-    },
-    {
-      "id": "news_a8a2bfc855d0",
+      "id": "news_bc8312454676",
       "category": "indian_business_mf",
       "source": "Economic Times Markets",
-      "title": "India bonds sink further on oil spike, supply glut",
-      "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the Re…",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
-      "published_utc": "2026-12-18T06:12:28Z"
+      "title": "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+      "summary": "Twelve Nifty 500 stocks delivered double-digit weekly gains despite broader market declines, led by BLS International Services, Poly Medicure and Minda Corporation, which emerged as the standout performers.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
+      "published_utc": "2026-12-19T06:16:37Z"
     },
     {
-      "id": "news_67f6fd75b02b",
+      "id": "news_5d595daa53af",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Battery Smart files draft papers for ₹1,650-cr IPO",
+      "summary": "Proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale of ₹150 crore by existing shareholders",
+      "url": "https://www.thehindubusinessline.com/markets/battery-smart-files-draft-papers-for-1650-cr-ipo/article71834217.ece",
+      "published_utc": "2026-12-19T06:09:49Z"
+    },
+    {
+      "id": "news_faf0852df1a6",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+      "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+      "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+      "published_utc": "2026-12-19T05:22:54Z"
+    },
+    {
+      "id": "news_5cc3fbed2594",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "India to allow 15 EU bank branches over four years under FTA",
+      "summary": "In return, Indian payment firms can enter Europe, building on India's strength in UPI",
+      "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
+      "published_utc": "2026-12-19T04:46:54Z"
+    },
+    {
+      "id": "news_4e9a3ec9cf6c",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published_utc": "2026-12-18T01:32:25Z"
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "published_utc": "2026-12-19T02:45:00Z"
     },
     {
-      "id": "news_d35bc7aa98f1",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Blume closes ₹2,400 crore fund, bets big on deeptech and IPO exits",
-      "summary": "Backed by the government’s RDI Fund, Blume Ventures has closed its fifth and largest fund, with institutional investors accounting for more than 98% of commitments.&nbsp;",
-      "url": "https://www.livemint.com/news/blume-closes-2-400-crore-fund-bets-big-on-deeptech-and-ipo-exits-11797518167092.html",
-      "published_utc": "2026-12-18T01:31:11Z"
-    },
-    {
-      "id": "news_0d7b94626f3e",
+      "id": "news_6c7af1cb2eab",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-17T23:22:33Z"
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-19T00:12:39Z"
     },
     {
-      "id": "news_e79477444951",
+      "id": "news_1249e9c1ff4e",
       "category": "tech_auto_innovation",
       "source": "Ars Technica",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "published_utc": "2026-12-17T21:45:45Z"
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "published_utc": "2026-12-18T22:55:08Z"
     },
     {
-      "id": "news_4afceb3dee60",
+      "id": "news_54c9c6970112",
       "category": "global_macro",
-      "source": "BBC Business",
-      "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-      "summary": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-17T15:34:08Z"
+      "source": "CNBC Global Markets",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "published_utc": "2026-12-18T22:13:40Z"
     },
     {
-      "id": "news_c3ed965aa15b",
+      "id": "news_79c8ff3caf00",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: Sl. No. Notified Amount(₹ crore) Tenor (day) Window Timing Date of Reversal…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
+      "published_utc": "2026-12-18T19:05:00Z"
+    },
+    {
+      "id": "news_70cddc4cfcb1",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Watch Two Trucks And An SUV Fail Crash Tests",
+      "summary": "The KGM Musso EV, Foton Tunland V9, and GAC Emzoom failed to earn any stars in the latest ANCAP crash tests.",
+      "url": "https://www.motor1.com/news/819174/three-vehicles-zero-stars-ancap-crash-test/",
+      "published_utc": "2026-12-18T18:39:47Z"
+    },
+    {
+      "id": "news_50f9e90a05de",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Auction of State Government Securities",
+      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹36,550 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Tenor(Year) Type of Auction 1. Assam 700 Re-issue of 7.66% As…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
+      "published_utc": "2026-12-18T18:30:00Z"
+    },
+    {
+      "id": "news_6f9c1b271e03",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
+      "summary": "Mumbai (Maharashtra) [India], December 18: In 2026, WazirX users navigated sharp market swings in different ways: some bought during Bitcoin's steepest declines, many continued to hold Bitcoin and Ethereum, and futures trading grew through…",
+      "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-year-end-report-shows-47-of-new-users-traded-again-within-30-days-survey-of-24000-users-reveal-trading-intent-for-2027-126121801061_1.html",
+      "published_utc": "2026-12-18T13:25:24Z"
+    },
+    {
+      "id": "news_b4fdb17b8bb6",
       "category": "tech_auto_innovation",
       "source": "MIT Technology Review",
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is bein…",
-      "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "published_utc": "2026-12-17T13:10:00Z"
+      "title": "The shocking methane math of the data center boom",
+      "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or…",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "published_utc": "2026-12-18T10:00:00Z"
+    },
+    {
+      "id": "news_318a1f2c4d8b",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-18T08:12:12Z"
     },
     {
       "id": "news_b4e1d7e549e8",
