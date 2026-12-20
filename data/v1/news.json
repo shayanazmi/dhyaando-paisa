@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-19T06:53:44Z",
+  "generated_at_utc": "2026-12-20T07:00:54Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,13 @@
   },
   "items": [
     {
-      "id": "news_d54d5930581f",
+      "id": "news_e0dc70a4f936",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affo…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "published_utc": "2026-12-19T06:53:44Z"
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the model…",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "published_utc": "2026-12-20T07:00:53Z"
     },
     {
       "id": "news_2957ab7128ce",
@@ -25,97 +25,124 @@
       "title": "Settlement order in the matter of Suumaya Industries Limited",
       "summary": "Settlement order in the matter of Suumaya Industries Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
-      "published_utc": "2026-12-19T06:53:40Z"
+      "published_utc": "2026-12-20T07:00:50Z"
     },
     {
-      "id": "news_aa14a141d0c6",
+      "id": "news_d813f676bb52",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "NCPCR releases draft guidelines on social media use by children; seeks public comments",
-      "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-      "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-      "published_utc": "2026-12-19T06:50:09Z"
+      "title": "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks",
+      "summary": "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
+      "published_utc": "2026-12-20T06:57:36Z"
     },
     {
-      "id": "news_a235b9d66fb5",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Bigger House, Shorter Sessions and Parliament Reduced to a Hall For Announcements",
-      "summary": "In the wake of the now-passed Delimitation Act, It is time for the Congress to sit and engage in a deep-hearted search into the loss of Lalu Prasad Yadav, its time-tested ally for 30 years. Extraordinary situations call for extraordinary i…",
-      "url": "https://thewire.in/politics/bigger-house-shorter-sessions-and-parliament-reduced-to-a-hall-for-announcements",
-      "published_utc": "2026-12-19T06:39:43Z"
-    },
-    {
-      "id": "news_004cb02effad",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
-      "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
-      "published_utc": "2026-12-19T06:36:39Z"
-    },
-    {
-      "id": "news_c9d4dfb01e5c",
+      "id": "news_5f310e127d3e",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "You pay 3% GST, face buy-sell price gap and have no SEBI protection | Is buying digital gold via UPI really worth it?",
-      "summary": "Digital gold lets Indians buy and track small amounts of gold through payment apps, but purchases incur 3% GST and may involve buy-sell spreads, storage costs and delivery fees.&nbsp;",
-      "url": "https://www.livemint.com/money/personal-finance/you-pay-3-gst-face-buy-sell-price-gap-and-have-no-sebi-protection-is-buying-digital-gold-via-upi-really-worth-it-11797660064203.html",
-      "published_utc": "2026-12-19T06:32:58Z"
+      "title": "Home loan rates December 2026: Compare 36 banks and HFCs offering starting rates from 7.40% to Indian homebuyers today",
+      "summary": "Compare home loan interest rates offered by 36 banks and housing finance companies in India. LIC Housing Finance leads with rates starting at 7.40%, followed by South Indian Bank and ICICI Home Finance at 7.50%. Check lender-wise rates and…",
+      "url": "https://www.livemint.com/money/personal-finance/home-loan-rates-december-2026-compare-36-banks-and-hfcs-offering-starting-rates-from-7-40-to-indian-homebuyers-today-11797747171710.html",
+      "published_utc": "2026-12-20T06:49:17Z"
     },
     {
-      "id": "news_bc8312454676",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
-      "summary": "Twelve Nifty 500 stocks delivered double-digit weekly gains despite broader market declines, led by BLS International Services, Poly Medicure and Minda Corporation, which emerged as the standout performers.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/weekly-winners-these-12-nifty-500-stocks-delivered-double-digit-returns-of-up-to-22/slideshow/136870640.cms",
-      "published_utc": "2026-12-19T06:16:37Z"
-    },
-    {
-      "id": "news_5d595daa53af",
+      "id": "news_9931d61c78f2",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "Battery Smart files draft papers for ₹1,650-cr IPO",
-      "summary": "Proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale of ₹150 crore by existing shareholders",
-      "url": "https://www.thehindubusinessline.com/markets/battery-smart-files-draft-papers-for-1650-cr-ipo/article71834217.ece",
-      "published_utc": "2026-12-19T06:09:49Z"
+      "title": "MSEDCL plans ₹10,000 crore IPO by March-end; proceeds to be used for debt reduction",
+      "summary": "The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue",
+      "url": "https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece",
+      "published_utc": "2026-12-20T06:31:19Z"
     },
     {
-      "id": "news_faf0852df1a6",
+      "id": "news_7e488121eb93",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
+      "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and managin…",
+      "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
+      "published_utc": "2026-12-20T06:30:40Z"
+    },
+    {
+      "id": "news_443b18b5e57e",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Politic: India Is Sitting on a Political Tinderbox of Modi’s Making",
+      "summary": "The perception that crony capitalism has overtaken the pro-people agenda is a dormant volcano. By not treating this with utmost seriousness, the Modi government is pushing the opposition parties into a corner.",
+      "url": "https://thewire.in/politics/india-is-sitting-on-a-political-tinderbox-of-modis-making",
+      "published_utc": "2026-12-20T06:22:57Z"
+    },
+    {
+      "id": "news_9f8118edcca4",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
+      "summary": "The digital asset market is gradually moving beyond price-driven speculation towards broader financial adoption. In 2026, growing institutional participation, spot Bitcoin ETFs, expanding stablecoin applications, blockchain-based financial…",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
+      "published_utc": "2026-12-20T05:58:53Z"
+    },
+    {
+      "id": "news_57b0e2c6670d",
       "category": "india_world_news",
       "source": "Al Jazeera",
-      "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-      "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
-      "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
-      "published_utc": "2026-12-19T05:22:54Z"
+      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
+      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
+      "published_utc": "2026-12-20T05:44:55Z"
     },
     {
-      "id": "news_5cc3fbed2594",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "India to allow 15 EU bank branches over four years under FTA",
-      "summary": "In return, Indian payment firms can enter Europe, building on India's strength in UPI",
-      "url": "https://www.thehindu.com/business/Economy/india-to-allow-15-eu-bank-branches-over-four-years-under-fta/article71832614.ece",
-      "published_utc": "2026-12-19T04:46:54Z"
-    },
-    {
-      "id": "news_4e9a3ec9cf6c",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Cybersecurity leaders are not alright",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "published_utc": "2026-12-19T02:45:00Z"
-    },
-    {
-      "id": "news_6c7af1cb2eab",
+      "id": "news_7f69e220bad0",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-19T00:12:39Z"
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-20T02:00:53Z"
+    },
+    {
+      "id": "news_4bf8c3988fa0",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "published_utc": "2026-12-19T20:43:28Z"
+    },
+    {
+      "id": "news_47984e2ad139",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Kharge, Rahul Write to PM Modi Seeking Debate on Tribal Rights and SIR During Winter Session",
+      "summary": "The joint letter called the seven-day sitting the shortest standalone Winter Session in India's parliamentary history and pointed to Amit Shah's stated readiness to discuss the SIR.",
+      "url": "https://thewire.in/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
+      "published_utc": "2026-12-19T17:41:13Z"
+    },
+    {
+      "id": "news_c21a3510d5f7",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "171st Special SLBC Meeting for the State of Rajasthan",
+      "summary": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Se…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+      "published_utc": "2026-12-19T17:25:00Z"
+    },
+    {
+      "id": "news_739e612b7e8c",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
+      "summary": "The proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale (OFS) of ₹150 crore by existing shareholders, according to the Draft Red Herring Prospectus (DRHP)",
+      "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
+      "published_utc": "2026-12-19T16:48:58Z"
+    },
+    {
+      "id": "news_7c765b8fd3d5",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "The 5 Most Thrilling Car Chases In Movie History",
+      "summary": "From Steve McQueen's iconic Mustang to Mad Max's desert mayhem, these five movie car chases deliver unforgettable automotive action.",
+      "url": "https://www.motor1.com/news/819323/five-most-thrilling-car-chases-movie-history/",
+      "published_utc": "2026-12-19T14:00:00Z"
     },
     {
       "id": "news_1249e9c1ff4e",
@@ -143,33 +170,6 @@
       "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: Sl. No. Notified Amount(₹ crore) Tenor (day) Window Timing Date of Reversal…",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
       "published_utc": "2026-12-18T19:05:00Z"
-    },
-    {
-      "id": "news_70cddc4cfcb1",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Watch Two Trucks And An SUV Fail Crash Tests",
-      "summary": "The KGM Musso EV, Foton Tunland V9, and GAC Emzoom failed to earn any stars in the latest ANCAP crash tests.",
-      "url": "https://www.motor1.com/news/819174/three-vehicles-zero-stars-ancap-crash-test/",
-      "published_utc": "2026-12-18T18:39:47Z"
-    },
-    {
-      "id": "news_50f9e90a05de",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Auction of State Government Securities",
-      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹36,550 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Tenor(Year) Type of Auction 1. Assam 700 Re-issue of 7.66% As…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64223",
-      "published_utc": "2026-12-18T18:30:00Z"
-    },
-    {
-      "id": "news_6f9c1b271e03",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "WazirX Year End Report shows 47% of New Users Traded Again Within 30 Days; Survey of 24000 users reveal trading intent for 2027",
-      "summary": "Mumbai (Maharashtra) [India], December 18: In 2026, WazirX users navigated sharp market swings in different ways: some bought during Bitcoin's steepest declines, many continued to hold Bitcoin and Ethereum, and futures trading grew through…",
-      "url": "https://www.business-standard.com/content/press-releases-ani/wazirx-year-end-report-shows-47-of-new-users-traded-again-within-30-days-survey-of-24000-users-reveal-trading-intent-for-2027-126121801061_1.html",
-      "published_utc": "2026-12-18T13:25:24Z"
     },
     {
       "id": "news_b4fdb17b8bb6",
