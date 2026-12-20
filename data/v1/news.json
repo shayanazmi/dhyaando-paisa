@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-20T07:00:54Z",
+  "generated_at_utc": "2026-12-20T17:55:11Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,13 @@
   },
   "items": [
     {
-      "id": "news_e0dc70a4f936",
+      "id": "news_7fc04eb5775d",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "The year AI got better, and the backlash got worse",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the model…",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "published_utc": "2026-12-20T07:00:53Z"
+      "title": "The US is supercharging car dependency",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in…",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "published_utc": "2026-12-20T17:55:11Z"
     },
     {
       "id": "news_2957ab7128ce",
@@ -25,52 +25,106 @@
       "title": "Settlement order in the matter of Suumaya Industries Limited",
       "summary": "Settlement order in the matter of Suumaya Industries Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
-      "published_utc": "2026-12-20T07:00:50Z"
+      "published_utc": "2026-12-20T17:55:07Z"
     },
     {
-      "id": "news_d813f676bb52",
+      "id": "news_c96d162a172a",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks",
-      "summary": "The bank, in a statement, said it has taken necessary steps and the cyber security incident “is expected not to have a material impact on the bank's operation/ business continuity”",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece",
-      "published_utc": "2026-12-20T06:57:36Z"
+      "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+      "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+      "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+      "published_utc": "2026-12-20T17:38:00Z"
     },
     {
-      "id": "news_5f310e127d3e",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Home loan rates December 2026: Compare 36 banks and HFCs offering starting rates from 7.40% to Indian homebuyers today",
-      "summary": "Compare home loan interest rates offered by 36 banks and housing finance companies in India. LIC Housing Finance leads with rates starting at 7.40%, followed by South Indian Bank and ICICI Home Finance at 7.50%. Check lender-wise rates and…",
-      "url": "https://www.livemint.com/money/personal-finance/home-loan-rates-december-2026-compare-36-banks-and-hfcs-offering-starting-rates-from-7-40-to-indian-homebuyers-today-11797747171710.html",
-      "published_utc": "2026-12-20T06:49:17Z"
+      "id": "news_5d00a6488482",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "published_utc": "2026-12-20T17:26:34Z"
     },
     {
-      "id": "news_9931d61c78f2",
+      "id": "news_ff571a40c81c",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Telangana girl Joshitha sets her sights high after Khelo India gold",
+      "summary": "Telangana girl Joshitha sets her sights high after Khelo India gold",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-girl-joshitha-sets-her-sights-high-after-khelo-india-gold/article71838960.ece",
+      "published_utc": "2026-12-20T17:25:14Z"
+    },
+    {
+      "id": "news_dce6372b8d6f",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
+      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
+      "published_utc": "2026-12-20T15:55:49Z"
+    },
+    {
+      "id": "news_f6292d149ab3",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-20T15:50:30Z"
+    },
+    {
+      "id": "news_57c9f2b647bd",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "MSEDCL plans ₹10,000 crore IPO by March-end; proceeds to be used for debt reduction",
-      "summary": "The proposed IPO comprises a fresh issue of shares, with no offer for sale (OFS) as the Maharashtra government does not intend to dilute its stake through the issue",
-      "url": "https://www.thehindubusinessline.com/markets/msedcl-plans-10000-crore-ipo-by-march-end-proceeds-to-be-used-for-debt-reduction/article71837544.ece",
-      "published_utc": "2026-12-20T06:31:19Z"
+      "title": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
+      "summary": "The regulator is also expected to tighten oversight of issue proceeds and review the tenure of stock exchange chiefs",
+      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
+      "published_utc": "2026-12-20T15:20:57Z"
     },
     {
-      "id": "news_7e488121eb93",
+      "id": "news_ed757627f144",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage",
+      "summary": "RBI will inject ₹1 lakh crore through a 28-day VRR auction on December 21 as banks face a ₹3.06 lakh crore liquidity deficit.",
+      "url": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
+      "published_utc": "2026-12-20T15:20:52Z"
+    },
+    {
+      "id": "news_2c677ca99d9e",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Delhi to create 123-post GST executive cadre to tackle tax evasion and revenue loss: Details here",
+      "summary": "Delhi’s Cabinet has approved restructuring the Department of Trade and Taxes, including a 123-officer GST cadre, separate appellate and audit wings, and a 22-post legal wing. The changes aim to curb tax evasion, speed up appeals, strengthe…",
+      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
+      "published_utc": "2026-12-20T14:45:14Z"
+    },
+    {
+      "id": "news_9aa74264fb80",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "Running shoes are booming. Wall Street isn't sold",
+      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "published_utc": "2026-12-20T13:00:01Z"
+    },
+    {
+      "id": "news_485505b112b2",
       "category": "indian_business_mf",
       "source": "Business Standard Markets",
-      "title": "MSEDCL targets March 2027 launch of ₹10,000 crore IPO to cut debt",
-      "summary": "Maharashtra State Electricity Distribution Company Ltd (MSEDCL) is planning to launch its Rs 10,000-crore initial public offering (IPO) by the end of March 2027, with the entire proceeds earmarked for debt payment, its chairman and managin…",
-      "url": "https://www.business-standard.com/markets/ipo/msedcl-targets-march-2027-launch-of-10-000-crore-ipo-to-cut-debt-126122000184_1.html",
-      "published_utc": "2026-12-20T06:30:40Z"
+      "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
+      "summary": "MSEDCL plans to use up to ₹9,500 crore from its proposed ₹10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
+      "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html",
+      "published_utc": "2026-12-20T12:38:14Z"
     },
     {
-      "id": "news_443b18b5e57e",
+      "id": "news_c3210c32c499",
       "category": "india_world_news",
       "source": "The Wire",
-      "title": "Politic: India Is Sitting on a Political Tinderbox of Modi’s Making",
-      "summary": "The perception that crony capitalism has overtaken the pro-people agenda is a dormant volcano. By not treating this with utmost seriousness, the Modi government is pushing the opposition parties into a corner.",
-      "url": "https://thewire.in/politics/india-is-sitting-on-a-political-tinderbox-of-modis-making",
-      "published_utc": "2026-12-20T06:22:57Z"
+      "title": "NIA Court Allows Jailed MP Engineer Rashid to Attend Parliament Under Strict Conditions",
+      "summary": "The Awami Itihaad Party spokesperson said Rashid will be escorted by police from prison and is barred from phone and internet use. He has also been asked to limit his interactions outside parliament.",
+      "url": "https://thewire.in/law/nia-court-allows-jailed-mp-engineer-rashid-to-attend-parliament-under-strict-conditions",
+      "published_utc": "2026-12-20T12:24:18Z"
     },
     {
       "id": "news_9f8118edcca4",
@@ -82,42 +136,6 @@
       "published_utc": "2026-12-20T05:58:53Z"
     },
     {
-      "id": "news_57b0e2c6670d",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Virat Kohli, Shubman Gill tons guide India to ODI series win over Sri Lanka",
-      "summary": "India lost the opener of the three-match series but bounced back in the next two to clinch victory in style.",
-      "url": "https://www.aljazeera.com/sports/2026/12/20/virat-kohli-shubman-gill-india-sri-lanka-odi-series-win-cricket?traffic_source=rss",
-      "published_utc": "2026-12-20T05:44:55Z"
-    },
-    {
-      "id": "news_7f69e220bad0",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-20T02:00:53Z"
-    },
-    {
-      "id": "news_4bf8c3988fa0",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "published_utc": "2026-12-19T20:43:28Z"
-    },
-    {
-      "id": "news_47984e2ad139",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Kharge, Rahul Write to PM Modi Seeking Debate on Tribal Rights and SIR During Winter Session",
-      "summary": "The joint letter called the seven-day sitting the shortest standalone Winter Session in India's parliamentary history and pointed to Amit Shah's stated readiness to discuss the SIR.",
-      "url": "https://thewire.in/politics/kharge-rahul-write-to-pm-modi-seeking-debate-on-tribal-rights-and-sir-during-winter-session",
-      "published_utc": "2026-12-19T17:41:13Z"
-    },
-    {
       "id": "news_c21a3510d5f7",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
@@ -125,15 +143,6 @@
       "summary": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Se…",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
       "published_utc": "2026-12-19T17:25:00Z"
-    },
-    {
-      "id": "news_739e612b7e8c",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
-      "summary": "The proposed IPO comprises a fresh issue of equity shares worth ₹1,500 crore and an offer for sale (OFS) of ₹150 crore by existing shareholders, according to the Draft Red Herring Prospectus (DRHP)",
-      "url": "https://www.thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
-      "published_utc": "2026-12-19T16:48:58Z"
     },
     {
       "id": "news_7c765b8fd3d5",
@@ -152,15 +161,6 @@
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "published_utc": "2026-12-18T22:55:08Z"
-    },
-    {
-      "id": "news_54c9c6970112",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-      "published_utc": "2026-12-18T22:13:40Z"
     },
     {
       "id": "news_79c8ff3caf00",
