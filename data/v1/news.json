@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-20T17:55:11Z",
+  "generated_at_utc": "2026-12-21T07:48:27Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,31 @@
   },
   "items": [
     {
-      "id": "news_7fc04eb5775d",
+      "id": "news_8a4b7c89e68d",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 20, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64229",
+      "published_utc": "2026-12-21T12:10:00Z"
+    },
+    {
+      "id": "news_299f2a84ce12",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 19, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 14,175.33 5.81 5.05-6.20 I. Call Money 2,391.50 5.80 5.05-6.01 II. Triparty Repo 11,479.10 5.82 5.50-6.20…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64228",
+      "published_utc": "2026-12-21T12:05:00Z"
+    },
+    {
+      "id": "news_c93abe933fa9",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "The US is supercharging car dependency",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in…",
-      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
-      "published_utc": "2026-12-20T17:55:11Z"
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had b…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "published_utc": "2026-12-21T07:48:27Z"
     },
     {
       "id": "news_2957ab7128ce",
@@ -25,43 +43,88 @@
       "title": "Settlement order in the matter of Suumaya Industries Limited",
       "summary": "Settlement order in the matter of Suumaya Industries Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-suumaya-industries-limited_106376.html",
-      "published_utc": "2026-12-20T17:55:07Z"
+      "published_utc": "2026-12-21T07:48:23Z"
     },
     {
-      "id": "news_c96d162a172a",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "India at historic juncture with women’s reservation and trade deals: PM Modi",
-      "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
-      "url": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
-      "published_utc": "2026-12-20T17:38:00Z"
-    },
-    {
-      "id": "news_5d00a6488482",
+      "id": "news_aa3979b4b989",
       "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "published_utc": "2026-12-20T17:26:34Z"
+      "source": "Motor1",
+      "title": "Electric BMW M3 Runs 9.91-Second Quarter Mile, Hits 60 MPH In Under 3 Seconds",
+      "summary": "In a series of track challenges against a bona fide race car, the electric M3 came out on top.",
+      "url": "https://www.motor1.com/news/819506/bmw-m3-electric-quarter-mile/",
+      "published_utc": "2026-12-21T07:44:38Z"
     },
     {
-      "id": "news_ff571a40c81c",
+      "id": "news_d8bcde8af078",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Nifty India Defence index rallies 14% in 1 month, hits new high; here's why",
+      "summary": "Aerospace & defence stocks: Paras Defence, Mishra Dhatu Nigam, Hindustan Aeronautics, Unimech Aerospace, Aequs, Zen Technologies and Mazagaon Dock surged 5-10% in Monday's intraday trade.",
+      "url": "https://www.business-standard.com/markets/news/nifty-india-defence-index-rallies-14-in-1-month-hits-new-high-here-s-why-126122100333_1.html",
+      "published_utc": "2026-12-21T07:22:33Z"
+    },
+    {
+      "id": "news_3ee691074ebc",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Can SIPs make you crorepati? AMFI CEO Venkat Chalasani shares importance of early, and disciplined long-term investing",
+      "summary": "Venkat Chalasani, CEO of AMFI, said that wealth creation does not happen overnight. It requires patience, discipline and a long-term approach. He said that starting early and staying invested for long-term are key to wealth creation.",
+      "url": "https://www.livemint.com/money/personal-finance/can-sips-make-you-crorepati-amfi-ceo-venkat-chalasani-shares-importance-of-early-and-disciplined-long-term-investing-11797836821343.html",
+      "published_utc": "2026-12-21T07:18:05Z"
+    },
+    {
+      "id": "news_57ccdd40e3dd",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Telangana girl Joshitha sets her sights high after Khelo India gold",
-      "summary": "Telangana girl Joshitha sets her sights high after Khelo India gold",
-      "url": "https://www.thehindu.com/news/national/telangana/telangana-girl-joshitha-sets-her-sights-high-after-khelo-india-gold/article71838960.ece",
-      "published_utc": "2026-12-20T17:25:14Z"
+      "title": "Parliament Winter Session LIVE: Opposition protests in both Houses for discussion on rights of Scheduled Tribes communities; both Houses ad…",
+      "summary": "Proceedings in both Houses to continue at 2 p.m.; Congress leaders, including Leader of Opposition in Lok Sabha Rahul Gandhi, submit notices demanding discussion on tribal rights, SIR",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-narendra-modi-rahul-gandhi-bjp-congress-live-updates/article71839971.ece",
+      "published_utc": "2026-12-21T07:15:16Z"
     },
     {
-      "id": "news_dce6372b8d6f",
+      "id": "news_9e6c1f967b1f",
       "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
-      "summary": "US and South Korea face heightened tensions over trade deficits and military cost disagreements.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss",
-      "published_utc": "2026-12-20T15:55:49Z"
+      "source": "The Wire",
+      "title": "SISA Named a Major Player in IDC MarketScape for Asia/Pacific (Excluding Japan and China) Managed Security Services 2026",
+      "summary": "BENGALURU, India, Dec. 21, 2026 /PRNewswire/ — SISA, a global leader in cybersecurity for the payments ecosystem, has been named a Major Player in the 2026 IDC MarketScape for Asia/Pacific (Excluding Japan and China) Managed Security Servi…",
+      "url": "https://thewire.in/ptiprnews/sisa-named-a-major-player-in-idc-marketscape-for-asia-pacific-excluding-japan-and-china-managed-security-services-2026",
+      "published_utc": "2026-12-21T07:12:40Z"
+    },
+    {
+      "id": "news_620012fb629c",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "India’s missing young women: neither learning nor earning",
+      "summary": "Social norms continue to shape women’s labour market outcomes through both demand and supply-side channels",
+      "url": "https://www.thehindu.com/data/indias-missing-young-women-neither-learning-nor-earning/article71838931.ece",
+      "published_utc": "2026-12-21T07:11:06Z"
+    },
+    {
+      "id": "news_3fbd0dd956f0",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "India bonds tread water; oil rally keeps traders wary",
+      "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and infl…",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "published_utc": "2026-12-21T07:03:23Z"
+    },
+    {
+      "id": "news_4b744d79861c",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Inflation Hasn’t Taken the Shine Off Spain’s ‘Fat One’ Lottery",
+      "summary": "The Christmas draw is a ritual that has survived civil war, dictatorships and a shifting economy.",
+      "url": "https://www.livemint.com/news/inflation-hasn-t-taken-the-shine-off-spain-s-fat-one-lottery-11797835836294.html",
+      "published_utc": "2026-12-21T06:50:35Z"
+    },
+    {
+      "id": "news_4bb31a20d7b7",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Sensex today | Stock Market Live: Sensex down 400 pts, Nifty below 25,600; Adani Enterprises falls 6%",
+      "summary": "Sensex, Nifty, Share Prices Live: Equity ‌benchmarks continues fall at mid-day trade on ⁠Monday, dragged by state-owned lenders and ‌metal stocks, while a rise ‌in crude ‌oil ⁠prices also ⁠weighed on sentiment.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-21st-december-2026/article71839937.ece",
+      "published_utc": "2026-12-21T06:39:36Z"
     },
     {
       "id": "news_f6292d149ab3",
@@ -70,88 +133,34 @@
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-20T15:50:30Z"
+      "published_utc": "2026-12-21T06:32:34Z"
     },
     {
-      "id": "news_57c9f2b647bd",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "SEBI board may scrap additional FPI disclosures, halve SME IPO entry size",
-      "summary": "The regulator is also expected to tighten oversight of issue proceeds and review the tenure of stock exchange chiefs",
-      "url": "https://www.thehindubusinessline.com/markets/sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ipo-entry-size/article71838348.ece",
-      "published_utc": "2026-12-20T15:20:57Z"
-    },
-    {
-      "id": "news_ed757627f144",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "RBI VRR Auction: RBI to inject ₹1 lakh crore into banking system on December 21 to ease cash shortage",
-      "summary": "RBI will inject ₹1 lakh crore through a 28-day VRR auction on December 21 as banks face a ₹3.06 lakh crore liquidity deficit.",
-      "url": "https://www.livemint.com/money/rbi-vrr-auction-rbi-to-inject-1-lakh-crore-into-banking-system-on-december-21-to-ease-cash-shortage-11797778196676.html",
-      "published_utc": "2026-12-20T15:20:52Z"
-    },
-    {
-      "id": "news_2c677ca99d9e",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Delhi to create 123-post GST executive cadre to tackle tax evasion and revenue loss: Details here",
-      "summary": "Delhi’s Cabinet has approved restructuring the Department of Trade and Taxes, including a 123-officer GST cadre, separate appellate and audit wings, and a 22-post legal wing. The changes aim to curb tax evasion, speed up appeals, strengthe…",
-      "url": "https://www.livemint.com/news/india/delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-evasion-and-revenue-loss-details-here-11797774758386.html",
-      "published_utc": "2026-12-20T14:45:14Z"
-    },
-    {
-      "id": "news_9aa74264fb80",
+      "id": "news_66d606947e5a",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "Running shoes are booming. Wall Street isn't sold",
-      "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
-      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-      "published_utc": "2026-12-20T13:00:01Z"
+      "title": "Investors are betting on a bond bounce in 2027. Here's why",
+      "summary": "Bond managers say higher yields could boost income in 2027. Two favor five- to seven-year bonds, and easing inflation could lift prices.",
+      "url": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+      "published_utc": "2026-12-21T06:00:01Z"
     },
     {
-      "id": "news_485505b112b2",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
-      "summary": "MSEDCL plans to use up to ₹9,500 crore from its proposed ₹10,000-crore IPO to pare debt, following a restructuring of its agricultural power supply business.",
-      "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html",
-      "published_utc": "2026-12-20T12:38:14Z"
-    },
-    {
-      "id": "news_c3210c32c499",
+      "id": "news_6efddf0ed4f3",
       "category": "india_world_news",
-      "source": "The Wire",
-      "title": "NIA Court Allows Jailed MP Engineer Rashid to Attend Parliament Under Strict Conditions",
-      "summary": "The Awami Itihaad Party spokesperson said Rashid will be escorted by police from prison and is barred from phone and internet use. He has also been asked to limit his interactions outside parliament.",
-      "url": "https://thewire.in/law/nia-court-allows-jailed-mp-engineer-rashid-to-attend-parliament-under-strict-conditions",
-      "published_utc": "2026-12-20T12:24:18Z"
+      "source": "Al Jazeera",
+      "title": "Judge gets emotional freeing man wrongly jailed for 16 years",
+      "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
+      "published_utc": "2026-12-21T05:39:29Z"
     },
     {
-      "id": "news_9f8118edcca4",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Crypto outlook 2027: Four structural shifts that could redefine the digital asset ecosystem",
-      "summary": "The digital asset market is gradually moving beyond price-driven speculation towards broader financial adoption. In 2026, growing institutional participation, spot Bitcoin ETFs, expanding stablecoin applications, blockchain-based financial…",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/crypto-outlook-2027-four-structural-shifts-that-could-redefine-the-digital-asset-ecosystem/articleshow/136890438.cms",
-      "published_utc": "2026-12-20T05:58:53Z"
-    },
-    {
-      "id": "news_c21a3510d5f7",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "171st Special SLBC Meeting for the State of Rajasthan",
-      "summary": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026. The meeting was attended by Shri V. Srinivas, Chief Se…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
-      "published_utc": "2026-12-19T17:25:00Z"
-    },
-    {
-      "id": "news_7c765b8fd3d5",
+      "id": "news_ac627af8e141",
       "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "The 5 Most Thrilling Car Chases In Movie History",
-      "summary": "From Steve McQueen's iconic Mustang to Mad Max's desert mayhem, these five movie car chases deliver unforgettable automotive action.",
-      "url": "https://www.motor1.com/news/819323/five-most-thrilling-car-chases-movie-history/",
-      "published_utc": "2026-12-19T14:00:00Z"
+      "source": "TechCrunch",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published_utc": "2026-12-21T01:00:00Z"
     },
     {
       "id": "news_1249e9c1ff4e",
@@ -161,15 +170,6 @@
       "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
       "published_utc": "2026-12-18T22:55:08Z"
-    },
-    {
-      "id": "news_79c8ff3caf00",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
-      "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: Sl. No. Notified Amount(₹ crore) Tenor (day) Window Timing Date of Reversal…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
-      "published_utc": "2026-12-18T19:05:00Z"
     },
     {
       "id": "news_b4fdb17b8bb6",
