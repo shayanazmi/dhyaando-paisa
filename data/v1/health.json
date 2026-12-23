@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T07:55:33Z",
+  "generated_at_utc": "2026-12-23T07:48:16Z",
   "overall_status": "healthy",
   "providers": {
     "amfi": {
@@ -36,7 +36,8 @@
       "status": "healthy",
       "feeds_total": 23,
       "feeds_failed": [
-        "et_mf"
+        "et_mf",
+        "motor1"
       ],
       "items_kept": 22,
       "categories_expected": [
@@ -61,48 +62,48 @@
       "status": "healthy",
       "api_key_configured": true,
       "calls_used": 8,
-      "nim_grounded_count": 4,
-      "fallback_count": 9
+      "nim_grounded_count": 3,
+      "fallback_count": 10
     }
   },
   "qual_meta_freshness": {
     "metadata_updated_at": "2026-12-08",
-    "age_days": 14,
+    "age_days": 15,
     "stale_threshold_days": 100,
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 63.78,
-    "initial_bundle_gzip_kb": 17.43,
+    "initial_bundle_raw_kb": 64.15,
+    "initial_bundle_gzip_kb": 17.45,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
-    "history_raw_kb": 161.07,
+    "history_raw_kb": 160.99,
     "history_budget_raw_kb": 1536.0,
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 9533,
-        "gzip_bytes": 2083
+        "raw_bytes": 9534,
+        "gzip_bytes": 2079
       },
       "weekly_deepdive.json": {
         "raw_bytes": 23230,
         "gzip_bytes": 4505
       },
       "news.json": {
-        "raw_bytes": 12843,
-        "gzip_bytes": 4933
+        "raw_bytes": 13597,
+        "gzip_bytes": 5092
       },
       "explanations.json": {
-        "raw_bytes": 17049,
-        "gzip_bytes": 5451
+        "raw_bytes": 16670,
+        "gzip_bytes": 5322
       },
       "health.json": {
         "raw_bytes": 2660,
-        "gzip_bytes": 874
+        "gzip_bytes": 875
       },
       "history_series.json": {
-        "raw_bytes": 164940,
-        "gzip_bytes": 32640
+        "raw_bytes": 164850,
+        "gzip_bytes": 32588
       }
     }
   }

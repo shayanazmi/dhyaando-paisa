@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T07:55:01Z",
+  "generated_at_utc": "2026-12-23T07:47:34Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,184 +10,184 @@
   },
   "items": [
     {
-      "id": "news_492e994f7ae1",
+      "id": "news_628021d72abc",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026",
-      "summary": "Tenor 28-day Notified Amount (in ₹ crore) 1,25,000 Total amount of bids received (in ₹ crore) 51,335 Amount allotted (in ₹ crore) 51,335 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64235",
-      "published_utc": "2026-12-22T10:20:00Z"
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
+      "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
+      "published_utc": "2026-12-23T12:00:00Z"
     },
     {
-      "id": "news_62c35cc213b5",
+      "id": "news_1aa81e82c55c",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 21, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,01,226.44 5.98 1.00-8.25 I. Call Money 17,085.06 6.03 4.80-6.20 II. Triparty Repo 4,93,054.70 5.94 5.85-…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64234",
-      "published_utc": "2026-12-22T09:00:00Z"
+      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
+      "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday). As per the extant scheme of underwriting commitment notified on November 14, 200…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
+      "published_utc": "2026-12-23T11:25:00Z"
     },
     {
-      "id": "news_1fdd7fa334aa",
+      "id": "news_4ebaf7158ba2",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package…",
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "published_utc": "2026-12-22T07:55:01Z"
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angw…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "published_utc": "2026-12-23T07:47:34Z"
     },
     {
-      "id": "news_e10d010fd2d8",
+      "id": "news_bff24d4cdcf4",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-      "summary": "Appeal No. 7205 of 2026 filed by Nitin Goel",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7205-of-2026-filed-by-nitin-goel_106401.html",
-      "published_utc": "2026-12-22T07:54:56Z"
+      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private…",
+      "summary": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
+      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
+      "published_utc": "2026-12-23T07:47:29Z"
     },
     {
-      "id": "news_09356cad1ad3",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Indians are flocking to ETFs. Here’s how to use them to build a diversified portfolio.",
-      "summary": "A simple approach is to anchor the portfolio with broad-market equity ETFs, add debt and precious metals to diversify, and use international and thematic funds for additional exposure.",
-      "url": "https://www.livemint.com/money/personal-finance/how-to-build-diversified-etf-investment-portfolio-11797920431396.html",
-      "published_utc": "2026-12-22T07:43:09Z"
-    },
-    {
-      "id": "news_f7f09aeb11f7",
+      "id": "news_e32df631c9f7",
       "category": "indian_business_mf",
       "source": "Business Standard Markets",
-      "title": "Jio Financial, TaMo PV, Suzlon, 40 other BSE 500 stocks hit 52-week lows",
-      "summary": "Within the PSU space, NMDC, RVNL, Cochin Shipyard, Container Corporation of India, Hindustan Copper, NLC India, IRCTC, PFC and REC registered fresh 52-week lows on Tuesday as Sensex slid over 1%.",
-      "url": "https://www.business-standard.com/markets/news/jio-financial-tamo-pv-suzlon-40-other-bse-500-stocks-hit-52-week-lows-126122200427_1.html",
-      "published_utc": "2026-12-22T07:43:02Z"
+      "title": "Allied Blenders rises for 2nd day, up 4% on ₹9 cr investment in subsidiary",
+      "summary": "Allied Blenders invested GBP 8,00,000 in its subsidiary, Allied Blenders and Distillers (Scotland) Ltd, through subscription to equity shares at par.",
+      "url": "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html",
+      "published_utc": "2026-12-23T07:33:06Z"
     },
     {
-      "id": "news_597b8c35afcd",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Kia Is Bringing A Body-Swapping Electric Van To CES 2027",
-      "summary": "Kia’s Easy Swap van platform shifts between passenger shuttle and cargo duties, with four new PBV concepts underscoring its flexible electric strategy.",
-      "url": "https://www.motor1.com/news/819669/kia-ces-2027-easy-swap/",
-      "published_utc": "2026-12-22T07:30:00Z"
-    },
-    {
-      "id": "news_c4ade0406559",
+      "id": "news_943371bb80ae",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
-      "summary": "Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
-      "url": "https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece",
-      "published_utc": "2026-12-22T07:28:58Z"
+      "title": "Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, hooch deaths",
+      "summary": "In April 2016 Bihar Chief Minister Nitish Kumar imposed a total ban on alcohol in Bihar; the Opposition has questioned implementation of the policy, alleging that illegal trade in liquor has flourished in the State",
+      "url": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece",
+      "published_utc": "2026-12-23T07:33:05Z"
     },
     {
-      "id": "news_226404af945d",
+      "id": "news_d150e6e031ca",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court",
-      "summary": "Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response",
-      "url": "https://www.thehindu.com/news/national/sonia-gandhi-voter-list-case-delhi-police-submit-fir-copy-compliance-report-to-rouse-avenue-court/article71844014.ece",
-      "published_utc": "2026-12-22T07:27:46Z"
+      "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
+      "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+      "published_utc": "2026-12-23T07:31:22Z"
     },
     {
-      "id": "news_8d9c9864e806",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Setback For ED as Court Rejects Its Plea, Grants Relief to Haryana Ex-CM Hooda in Alleged ‘Land Scam’ Case",
-      "summary": "The special court held that the BNSS provision cannot be invoked as the ED had filed its complaint in 2021 under the older CrPC provisions.",
-      "url": "https://thewire.in/law/setback-for-ed-as-court-rejects-its-plea-grants-former-haryana-cm-hooda-relief",
-      "published_utc": "2026-12-22T07:19:32Z"
-    },
-    {
-      "id": "news_0554148a0bce",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "As the AfD enters power, some in eastern Germany organise to resist",
-      "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
-      "published_utc": "2026-12-22T07:05:48Z"
-    },
-    {
-      "id": "news_2055d4387df6",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-22T06:54:51Z"
-    },
-    {
-      "id": "news_ed462ec4556d",
+      "id": "news_71aa2a693b43",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "Pernod, Carlsberg take India IPO route as alcohol market surges",
-      "summary": "The interest also comes amid a fundraising boom, with India IPOs having raised a record $21.58 billion this year, marking a third consecutive annual high. The momentum looks set to extend into 2027",
-      "url": "https://www.thehindubusinessline.com/markets/pernod-carlsberg-take-india-ipo-route-as-alcohol-market-surges/article71843995.ece",
-      "published_utc": "2026-12-22T06:21:46Z"
+      "title": "Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers",
+      "summary": "Sensex, Nifty, Share Prices LIVE: Benchmark indices fell in early trade on Wednesday, with Tech Mahindra, Maruti Suzuki and IndiGo leading losses on the Nifty 50.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
+      "published_utc": "2026-12-23T07:25:11Z"
     },
     {
-      "id": "news_09ecb3e2a90c",
+      "id": "news_797ec38b4ff9",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Top 5 Best Astrologers in Pune – Pandit Karkacharya & Trusted astrologers",
+      "summary": "Pune occupies a distinctive position among India’s metropolitan cities. Celebrated for its educational institutions and intellectual traditions, the city has also emerged as a significant centre for automobile manufacturing, information te…",
+      "url": "https://thewire.in/ptiprnews/top-5-best-astrologers-in-pune-pandit-karkacharya-trusted-astrologers",
+      "published_utc": "2026-12-23T06:58:51Z"
+    },
+    {
+      "id": "news_b79b1f936dfc",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
+      "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+      "published_utc": "2026-12-23T06:49:52Z"
+    },
+    {
+      "id": "news_44f6f17c8ebd",
       "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Bank of Maharashtra cyber fraud: Pune Police detain six, freeze ₹15 crore as probe into ₹90 crore scam intensifies",
-      "summary": "Pune Police have detained six people and frozen around ₹15 crore in the Bank of Maharashtra cyber fraud case. Investigators are tracking more than 1,100 accounts across 57 banks after fraudsters allegedly siphoned off over ₹90 crore from t…",
-      "url": "https://www.livemint.com/news/india/bank-of-maharashtra-cyber-fraud-pune-police-detain-six-freeze-15-crore-as-probe-into-90-crore-scam-intensifies-11797914100162.html",
-      "published_utc": "2026-12-22T04:50:49Z"
+      "source": "LiveMint Money",
+      "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect",
+      "summary": "Gold prices in India have corrected sharply from their January peak. International gold is trading at $3,597 per ounce today, 23 December. With US Fed rate hikes weighing on bullion, global banks have mixed outlooks for 2027, forecasting p…",
+      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-can-bullion-rebound-to-5-000-what-ubs-morgan-stanley-goldman-world-bank-and-others-expect-11798003997715.html",
+      "published_utc": "2026-12-23T06:39:12Z"
     },
     {
-      "id": "news_50b0be3e5b52",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Rupee falls 14 paise to 92.54 against US dollar in early trade",
-      "summary": "The rupee fell 14 paise to 92.54 against the dollar on Tuesday as equities weakened, the dollar strengthened and oil remained near USD 90 a barrel. The dollar index reached 106.27 ahead of US PCE data due before Wednesday. Brent traded at…",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-14-paise-to-92-54-against-us-dollar-in-early-trade/articleshow/136939276.cms",
-      "published_utc": "2026-12-22T04:33:55Z"
+      "id": "news_e57e0c0d0cdb",
+      "category": "tech_auto_innovation",
+      "source": "LiveMint Tech",
+      "title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
+      "summary": "External artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although established platforms retain an advan…",
+      "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html",
+      "published_utc": "2026-12-23T06:28:05Z"
     },
     {
-      "id": "news_517670658d4f",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-22T02:55:57Z"
+      "id": "news_1833a7124c65",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-23T06:15:28Z"
     },
     {
-      "id": "news_56902659fbde",
+      "id": "news_d68a8f11855f",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-      "summary": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
-      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-      "published_utc": "2026-12-22T02:48:32Z"
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "published_utc": "2026-12-23T06:00:01Z"
     },
     {
-      "id": "news_0fe7115cfce3",
+      "id": "news_e3f0e8e7fbf5",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+      "summary": "The 30-share BSE Sensex dropped 132.78 points to 82,709.92 during initial trading. The 50-share NSE Nifty dipped 36.60 points to 25,429",
+      "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
+      "published_utc": "2026-12-23T05:03:04Z"
+    },
+    {
+      "id": "news_5a74e1c4153f",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
+      "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-c…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
+      "published_utc": "2026-12-23T04:56:50Z"
+    },
+    {
+      "id": "news_d2c943ee9865",
+      "category": "global_macro",
+      "source": "BBC Business",
+      "title": "Why TV prices are beating inflation",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-23T00:01:37Z"
+    },
+    {
+      "id": "news_16c6d4702e64",
       "category": "tech_auto_innovation",
       "source": "Ars Technica",
-      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
-      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
-      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
-      "published_utc": "2026-12-21T22:11:56Z"
+      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+      "published_utc": "2026-12-22T23:14:44Z"
     },
     {
-      "id": "news_4b600a0f3b7f",
+      "id": "news_fe0a2c5ea860",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published_utc": "2026-12-21T21:55:48Z"
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "published_utc": "2026-12-22T21:13:30Z"
     },
     {
-      "id": "news_d736229ef9e9",
+      "id": "news_f5f1586a46cd",
       "category": "tech_auto_innovation",
       "source": "MIT Technology Review",
-      "title": "Why biologists sense an AI reckoning ahead",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everyth…",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "published_utc": "2026-12-21T19:26:41Z"
+      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technologica…",
+      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+      "published_utc": "2026-12-22T13:10:00Z"
     },
     {
       "id": "news_b4e1d7e549e8",

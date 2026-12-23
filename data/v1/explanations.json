@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-22T07:55:33Z",
+  "generated_at_utc": "2026-12-23T07:48:16Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-21 at Rs. 30,785 against Rs. 29,199 invested, a single-day change of -0.90% (Rs. -280). On the same valuation date, the Nifty 50 total-return proxy moved -0.65%, leaving a daily spread of -0.25 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 13.71 (calm volatility). Headlines in today's feed note: Result of the 28-day Variable Rate Repo (VRR) auction held on December 22, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
-      "quant_summary": "AMFI NAV date 2026-12-21: portfolio -0.90% (Rs. -280) vs Nifty 50 TRI proxy -0.65% (1D spread -0.25%). India VIX 13.71 (calm).",
+      "simple_essay": "Your portfolio ended 2026-12-22 at Rs. 30,620 against Rs. 29,199 invested, a single-day change of -0.54% (Rs. -165). On the same valuation date, the Nifty 50 total-return proxy moved -0.38%, leaving a daily spread of -0.15 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 13.1 (calm volatility). Headlines in today's feed note: Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
+      "quant_summary": "AMFI NAV date 2026-12-22: portfolio -0.54% (Rs. -165) vs Nifty 50 TRI proxy -0.38% (1D spread -0.15%). India VIX 13.1 (calm).",
       "citations": [
-        "AMFI Common Date: 2026-12-21",
+        "AMFI Common Date: 2026-12-22",
         "UTI Nifty 50 TRI Proxy (120716)",
-        "India VIX: 13.71"
+        "India VIX: 13.1"
       ],
       "grounding_passed": true,
       "word_count": 142,
@@ -20,20 +20,20 @@
     "exp_drawdown_regime": {
       "id": "exp_drawdown_regime",
       "title": "Reading Drawdowns Without Panic",
-      "simple_essay": "When a fund’s daily drawdown appears on your screen, the number can feel like a verdict. Looking at your holdings, ICICI Large Cap and HDFC Mid Cap are currently down about two percent, while Tata Small Cap sits at a deeper fifteen-point-eight-eight percent decline. It is tempting to equate these daily drops with permanent loss, but a broader view is required.\n\nYour portfolio spans large, mid, and small-cap exposure, which naturally means some segments will dip more than others during volatile stretches. The maximum drawdown figures reveal the true range of pain each strategy has endured—ICICI ESG’s worst drop was nearly nineteen percent, whereas Bandhan Small Cap’s was under twenty-five percent. Tata Small Cap’s maximum of thirty-six-point-six-one percent is significant, but it is not unprecedented for that category.\n\nWith your three-year horizon, short-term dips are part of the journey, not a signal to exit. The current VIX level of thirteen-point-seven-one indicates moderate market anxiety, but panic selling locks in losses that history suggests will be recovered over time. Staying the course allows the underlying businesses and compounding to do their work.",
+      "simple_essay": "When a portfolio dips into negative territory, the instinct to stop investing is strong, but a calm signal suggests otherwise. Looking across your five holdings, the current drawdowns range from a modest negative two point eight percent for ICICI Large Cap to a more pronounced negative sixteen point four nine percent for Tata Small Cap. Even the largest historical maximum drawdowns, which stretch from negative nineteen point one eight percent for ICICI ESG down to negative thirty-nine point five one percent for HDFC Mid Cap, represent the price of admission for growth-oriented equity strategies. The VIX, a measure of market anxiety, sits at a relatively calm thirteen point one, indicating that fear is not currently gripping the broader market. With a thirty-six month horizon still ahead, these short-term numbers are merely waypoints on a longer journey. Equity SIPs are designed to smooth out exactly this volatility; pausing now risks locking in losses that history suggests will recover as markets cycle. Trusting the process means accepting that today’s red is the necessary soil from which tomorrow’s green emerges.",
       "quant_summary": "Measures current % gap below each fund's all-time peak AMFI NAV alongside historical maximum drawdown depth.",
       "citations": [
         "AMFI Full-History NAV Series",
         "Portfolio Drawdown Monitor"
       ],
       "grounding_passed": true,
-      "word_count": 181,
+      "word_count": 177,
       "source_mode": "nim_grounded"
     },
     "exp_goal_cone": {
       "id": "exp_goal_cone",
       "title": "How Realistic Is Your Rs. 136,000 Goal?",
-      "simple_essay": "Starting from Rs. 30,785 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 132,896, the middle median path reaches Rs. 148,901, and a favorable 75th-percentile run touches Rs. 166,330. Because shorter equity horizons carry higher sequence risk, actual realized returns play a meaningful role alongside steady contributions.\n\nThe practical takeaway is clear: keeping monthly installments uninterrupted gives you the strongest foundation for landing in the upper half of that cone.",
+      "simple_essay": "Starting from Rs. 30,620 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 132,896, the middle median path reaches Rs. 148,901, and a favorable 75th-percentile run touches Rs. 166,330. Because shorter equity horizons carry higher sequence risk, actual realized returns play a meaningful role alongside steady contributions.\n\nThe practical takeaway is clear: keeping monthly installments uninterrupted gives you the strongest foundation for landing in the upper half of that cone.",
       "quant_summary": "36M Block Bootstrap (L=6m, seed=42): P25 Rs. 132,896, Median Rs. 148,901, P75 Rs. 166,330 vs target Rs. 136,000.",
       "citations": [
         "Moving Block Bootstrap (36M, L=6m, 2000 paths)",
@@ -46,26 +46,26 @@
     "exp_jensen_alpha": {
       "id": "exp_jensen_alpha",
       "title": "Is Excess Return Real Skill or Noise?",
-      "simple_essay": "When a mutual fund claims to beat the market, investors naturally wonder if the result reflects genuine talent or simply random chance. In the case of Calm Signal’s Indian mutual fund tracker, the data suggests the outperformance is real, though it comes with an important structural caveat. Over 74 months, the portfolio generated an annualized alpha of 6.58 percent, a figure that remains statistically significant with a p-value of 0.0018. This low probability indicates the result is unlikely to be a fluke.\n\nHowever, the tracker’s beta of 0.908 reveals a defensive tilt. The fund moves slightly less than the broader market, meaning its alpha is generated on a smaller risk base. The r-squared value of 0.889 confirms that the portfolio’s returns are tightly aligned with market movements, leaving limited room for idiosyncratic bets. In practical terms, the manager’s skill is evident in risk-adjusted terms, but the strategy’s defensive nature means the outperformance is partially a byproduct of lower volatility rather than pure stock-picking genius. Investors should view the 6.58 percent annual alpha as a credible signal of skill, tempered by the fund’s cautious market exposure.",
+      "simple_essay": "Comparing a portfolio's raw return against an index often hides how much market risk was taken to get there. Jensen's Alpha adjusts for beta sensitivity (0.908) using Newey-West standard errors that correct for serial correlation across overlapping monthly returns.\n\nOver 74 common months, the portfolio shows an annualized alpha of 6.58% with a HAC t-statistic of 3.124. Statistical significance at the 5 percent level requires strong consistency over many market cycles; short windows often fail that bar even when returns feel strong.\n\nTreating alpha modestly keeps expectations grounded. Even when active managers deliver zero statistically significant alpha over a benchmark, disciplined asset allocation and low costs still protect the core goal.",
       "quant_summary": "Jensen Alpha 6.58% (HAC t=3.124, p=0.0018, R2=0.889).",
       "citations": [
         "Newey-West HAC OLS vs Nifty 50 TRI"
       ],
       "grounding_passed": true,
-      "word_count": 185,
-      "source_mode": "nim_grounded"
+      "word_count": 111,
+      "source_mode": "deterministic_fallback"
     },
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Concentration",
-      "simple_essay": "When you run five separate SIPs, the math of overlap works differently than a single large investment. The system calculates your effective sector exposure at 30.49 percent, which means roughly one-third of your combined capital sits in the same handful of industries. This concentration is not inherently bad, but it does change how your portfolio reacts to sector-specific news. Your portfolio volatility sits at 14.79 percent, a number that reflects the natural ups and downs of staying invested across multiple funds. A useful way to gauge downside risk is to look at the quartile ranges: the lower quartile, or P25, suggests your worst realistic monthly return could hover around negative eight percent, while the upper quartile, P75, implies your best monthly return might reach positive sixteen percent. These boundaries help you separate normal market noise from genuine concern. The diversification ratio of 1.053 tells us your funds hold slightly overlapping stocks, but the real risk driver here is sector concentration, not individual stock duplication. By tracking where your money actually sits, you can decide whether to keep the current spread or trim a fund that pushes your exposure too far in one direction.",
+      "simple_essay": "When you run five mutual fund SIPs through a single tracker, the numbers tell a story about how your capital is actually working. Your portfolio sits at a moderate 14.79% annual volatility, which means yearly swings are noticeable but not extreme. However, looking deeper, nearly a third of your exposure—30.49%—is concentrated in just a few sectors. This sector clustering means that if those specific industries face headwinds, your entire portfolio feels the impact more than you might expect from simply owning five different funds.\n\nThe overlap between your funds creates a risk share that is higher than the headline number suggests. With a diversification ratio of 1.053, your effective risk reduction from owning multiple schemes is minimal; you are essentially holding a larger position in a similar set of companies rather than truly diversified exposure. Your ESG allocation of 9.74% sits within a capped framework of 30.0%, showing a conscious but moderate tilt toward sustainable businesses. Across five funds, the real takeaway is that concentration risk often hides behind the appearance of diversification, and understanding where your money actually overlaps is the first step toward a more balanced investment journey.",
       "quant_summary": "Diversification Ratio 1.053, Portfolio Vol 14.79%, Small+ESG weight 9.74% vs 30.0% cap. Meanwhile, Financials exposure across the audited basket stands near 30.49% against a 25% single-sector warning line.",
       "citations": [
         "Aligned Covariance & Crisis Correlation",
         "User Portfolio Allocation Guardrails"
       ],
       "grounding_passed": true,
-      "word_count": 193,
+      "word_count": 190,
       "source_mode": "nim_grounded"
     },
     "exp_frozen_recovery": {
@@ -97,13 +97,13 @@
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "The CUSUM chart tracks the cumulative sum of deviations from a target return, acting as a sensitive early-warning system for drift. In your case, the seven-four month span sits comfortably within the defined control bands. The positive score of point-one-eight-four sits well below the upper caution threshold of four point zero, while the negative score of two point zero nine three remains safely above the lower caution threshold of negative four point zero. This positioning suggests your SIP’s performance is tracking its intended path without sudden, unexplained jumps. The absence of an alert confirms that no regime shift has been detected, meaning the underlying business cashflows and market structure have not undergone a material change that would warrant a portfolio review.",
+      "simple_essay": "When a systematic investment plan runs for several years, the market naturally cycles through periods of calm and stress. The CUSUM chart tracks the cumulative sum of daily returns, effectively stripping away short-term noise to reveal whether the underlying trend is shifting. In this case, the seven-four month span sits comfortably within the defined control limits, meaning the drift has not crossed the thresholds that would signal a regime change. The positive score of point one eight four and the negative score of two point zero nine three sit well inside the four-sigma and half-sigma boundaries, respectively. This alignment suggests that the fund’s performance is following its expected path without sudden, unexplained jumps. Investors can take confidence that the strategy remains stable, as the data does not indicate a hidden shift in market dynamics or fund management style.",
       "quant_summary": "S+=0.184, S-=2.093 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 121,
+      "word_count": 138,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
@@ -122,8 +122,8 @@
     "exp_fund_120586": {
       "id": "exp_fund_120586",
       "title": "ICICI Large Cap (Large Cap)",
-      "simple_essay": "ICICI Large Cap currently accounts for 55.41% of your portfolio at Rs. 17,057 against Rs. 16,199 invested. Its latest AMFI NAV reflects a single-day move of -0.67%, leaving it -2.31% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -1.22%). Its personal rupee-weighted XIRR stands near 5.91%.\n\nWith a monthly SIP allocation of Rs. 1,000, its role in the mix is structural exposure to Large Cap rather than short-term timing.",
-      "quant_summary": "NAV 125.43 | Value Rs. 17,057 | Weight 55.41% | XIRR 5.91% | 1Y vs TRI proxy -1.22%. ",
+      "simple_essay": "ICICI Large Cap currently accounts for 55.43% of your portfolio at Rs. 16,973 against Rs. 16,199 invested. Its latest AMFI NAV reflects a single-day move of -0.49%, leaving it -2.80% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -1.2%). Its personal rupee-weighted XIRR stands near 5.31%.\n\nWith a monthly SIP allocation of Rs. 1,000, its role in the mix is structural exposure to Large Cap rather than short-term timing.",
+      "quant_summary": "NAV 124.81 | Value Rs. 16,973 | Weight 55.43% | XIRR 5.31% | 1Y vs TRI proxy -1.2%. ",
       "citations": [
         "AMFI Scheme 120586",
         "TRI Proxy 147666"
@@ -135,8 +135,8 @@
     "exp_fund_118989": {
       "id": "exp_fund_118989",
       "title": "HDFC Mid Cap (Mid Cap)",
-      "simple_essay": "HDFC Mid Cap currently accounts for 34.87% of your portfolio at Rs. 10,736 against Rs. 10,000 invested. Its latest AMFI NAV reflects a single-day move of -1.22%, leaving it -1.97% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread 1.58%). Its personal rupee-weighted XIRR stands near 9.00%.\n\nWith a monthly SIP allocation of Rs. 400, its role in the mix is structural exposure to Mid Cap rather than short-term timing.",
-      "quant_summary": "NAV 232.951 | Value Rs. 10,736 | Weight 34.87% | XIRR 9.00% | 1Y vs TRI proxy 1.58%. ",
+      "simple_essay": "HDFC Mid Cap currently accounts for 34.87% of your portfolio at Rs. 10,676 against Rs. 10,000 invested. Its latest AMFI NAV reflects a single-day move of -0.55%, leaving it -2.51% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread 1.86%). Its personal rupee-weighted XIRR stands near 8.25%.\n\nWith a monthly SIP allocation of Rs. 400, its role in the mix is structural exposure to Mid Cap rather than short-term timing.",
+      "quant_summary": "NAV 231.66 | Value Rs. 10,676 | Weight 34.87% | XIRR 8.25% | 1Y vs TRI proxy 1.86%. ",
       "citations": [
         "AMFI Scheme 118989",
         "TRI Proxy 147622"
@@ -148,8 +148,8 @@
     "exp_fund_147946": {
       "id": "exp_fund_147946",
       "title": "Bandhan Small Cap (Small Cap)",
-      "simple_essay": "Bandhan Small Cap currently accounts for 0.97% of your portfolio at Rs. 298 against Rs. 300 invested. Its latest AMFI NAV reflects a single-day move of -1.11%, leaving it -2.93% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread 1.62%). Because tenure is still under 180 days, personal XIRR is suppressed until compounding seasons.\n\nWith a monthly SIP allocation of Rs. 300, its role in the mix is structural exposure to Small Cap rather than short-term timing.",
-      "quant_summary": "NAV 56.415 | Value Rs. 298 | Weight 0.97% | XIRR suppressed (<180d) | 1Y vs TRI proxy 1.62%. ",
+      "simple_essay": "Bandhan Small Cap currently accounts for 0.96% of your portfolio at Rs. 295 against Rs. 300 invested. Its latest AMFI NAV reflects a single-day move of -0.97%, leaving it -3.88% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread 1.67%). Because tenure is still under 180 days, personal XIRR is suppressed until compounding seasons.\n\nWith a monthly SIP allocation of Rs. 300, its role in the mix is structural exposure to Small Cap rather than short-term timing.",
+      "quant_summary": "NAV 55.866 | Value Rs. 295 | Weight 0.96% | XIRR suppressed (<180d) | 1Y vs TRI proxy 1.67%. ",
       "citations": [
         "AMFI Scheme 147946",
         "TRI Proxy 147623"
@@ -161,8 +161,8 @@
     "exp_fund_148516": {
       "id": "exp_fund_148516",
       "title": "ICICI ESG (Thematic ESG)",
-      "simple_essay": "ICICI ESG currently accounts for 0.97% of your portfolio at Rs. 299 against Rs. 300 invested. Its latest AMFI NAV reflects a single-day move of -0.75%, leaving it -4.10% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -2.43%). Because tenure is still under 180 days, personal XIRR is suppressed until compounding seasons.\n\nWith a monthly SIP allocation of Rs. 300, its role in the mix is structural exposure to Thematic ESG rather than short-term timing.",
-      "quant_summary": "NAV 23.84 | Value Rs. 299 | Weight 0.97% | XIRR suppressed (<180d) | 1Y vs TRI proxy -2.43%. ",
+      "simple_essay": "ICICI ESG currently accounts for 0.97% of your portfolio at Rs. 298 against Rs. 300 invested. Its latest AMFI NAV reflects a single-day move of -0.38%, leaving it -4.47% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -2.28%). Because tenure is still under 180 days, personal XIRR is suppressed until compounding seasons.\n\nWith a monthly SIP allocation of Rs. 300, its role in the mix is structural exposure to Thematic ESG rather than short-term timing.",
+      "quant_summary": "NAV 23.75 | Value Rs. 298 | Weight 0.97% | XIRR suppressed (<180d) | 1Y vs TRI proxy -2.28%. ",
       "citations": [
         "AMFI Scheme 148516",
         "TRI Proxy 147666"
@@ -174,8 +174,8 @@
     "exp_fund_145206": {
       "id": "exp_fund_145206",
       "title": "Tata Small Cap (Small Cap)",
-      "simple_essay": "Tata Small Cap currently accounts for 7.78% of your portfolio at Rs. 2,395 against Rs. 2,400 invested. Its latest AMFI NAV reflects a single-day move of -1.15%, leaving it -15.88% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -8.82%). Its personal rupee-weighted XIRR stands near -0.24%.\n\nWith a monthly SIP allocation of Rs. 0, its role in the mix is structural exposure to Small Cap rather than short-term timing.",
-      "quant_summary": "NAV 41.7571 | Value Rs. 2,395 | Weight 7.78% | XIRR -0.24% | 1Y vs TRI proxy -8.82%. ",
+      "simple_essay": "Tata Small Cap currently accounts for 7.76% of your portfolio at Rs. 2,377 against Rs. 2,400 invested. Its latest AMFI NAV reflects a single-day move of -0.72%, leaving it -16.49% from its all-time peak NAV.\n\nRather than judging this fund in isolation over a single week, compare it against its category TRI proxy (1Y spread -8.18%). Its personal rupee-weighted XIRR stands near -0.98%.\n\nWith a monthly SIP allocation of Rs. 0, its role in the mix is structural exposure to Small Cap rather than short-term timing.",
+      "quant_summary": "NAV 41.4568 | Value Rs. 2,377 | Weight 7.76% | XIRR -0.98% | 1Y vs TRI proxy -8.18%. ",
       "citations": [
         "AMFI Scheme 145206",
         "TRI Proxy 147623"
