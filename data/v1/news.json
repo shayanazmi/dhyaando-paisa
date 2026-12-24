@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-23T07:47:34Z",
+  "generated_at_utc": "2026-12-24T07:50:22Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,148 +10,175 @@
   },
   "items": [
     {
-      "id": "news_628021d72abc",
+      "id": "news_08c9a15a26de",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 23, 2026",
-      "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 14,615 Amount allotted (in ₹ crore) 14,615 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at cut…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
-      "published_utc": "2026-12-23T12:00:00Z"
+      "title": "Result of Underwriting Auction conducted on December 24, 2026",
+      "summary": "In the underwriting auction conducted on December 24, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Pr…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+      "published_utc": "2026-12-24T10:00:00Z"
     },
     {
-      "id": "news_1aa81e82c55c",
+      "id": "news_a23e955f55e6",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 24, 2026",
-      "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 24, 2026 (Thursday). As per the extant scheme of underwriting commitment notified on November 14, 200…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "published_utc": "2026-12-23T11:25:00Z"
+      "title": "Money Market Operations as on December 23, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,88,862.41 6.03 4.80-8.25 I. Call Money 13,564.58 6.15 4.80-6.30 II. Triparty Repo 4,91,382.25 6.00 5.60-…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "published_utc": "2026-12-24T09:00:00Z"
     },
     {
-      "id": "news_4ebaf7158ba2",
+      "id": "news_35362f0b5f7d",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angw…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "published_utc": "2026-12-23T07:47:34Z"
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, whi…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "published_utc": "2026-12-24T07:50:21Z"
     },
     {
-      "id": "news_bff24d4cdcf4",
+      "id": "news_f5fc104cd118",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private…",
-      "summary": "SEBI order for compliance - Release Order dated December 22, 2026 issued under RC No. 4048 of 2021 drawn against Shankeshwar Metals Private Limited in the matter of Presha Metallurgical Limited",
-      "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
-      "published_utc": "2026-12-23T07:47:29Z"
+      "title": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "summary": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+      "published_utc": "2026-12-24T07:50:18Z"
     },
     {
-      "id": "news_e32df631c9f7",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Allied Blenders rises for 2nd day, up 4% on ₹9 cr investment in subsidiary",
-      "summary": "Allied Blenders invested GBP 8,00,000 in its subsidiary, Allied Blenders and Distillers (Scotland) Ltd, through subscription to equity shares at par.",
-      "url": "https://www.business-standard.com/markets/news/allied-blenders-share-price-rises-for-2nd-day-up-4-on-9-cr-investment-in-subsidiary-126122300466_1.html",
-      "published_utc": "2026-12-23T07:33:06Z"
-    },
-    {
-      "id": "news_943371bb80ae",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, hooch deaths",
-      "summary": "In April 2016 Bihar Chief Minister Nitish Kumar imposed a total ban on alcohol in Bihar; the Opposition has questioned implementation of the policy, alleging that illegal trade in liquor has flourished in the State",
-      "url": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece",
-      "published_utc": "2026-12-23T07:33:05Z"
-    },
-    {
-      "id": "news_d150e6e031ca",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
-      "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
-      "published_utc": "2026-12-23T07:31:22Z"
-    },
-    {
-      "id": "news_71aa2a693b43",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Sensex today | Stock Market Live: Sensex trades flat, Nifty touches 25,400; Tech Mahindra, IndiGo lead losers",
-      "summary": "Sensex, Nifty, Share Prices LIVE: Benchmark indices fell in early trade on Wednesday, with Tech Mahindra, Maruti Suzuki and IndiGo leading losses on the Nifty 50.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-23rd-december-2026/article71846269.ece",
-      "published_utc": "2026-12-23T07:25:11Z"
-    },
-    {
-      "id": "news_797ec38b4ff9",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Top 5 Best Astrologers in Pune – Pandit Karkacharya & Trusted astrologers",
-      "summary": "Pune occupies a distinctive position among India’s metropolitan cities. Celebrated for its educational institutions and intellectual traditions, the city has also emerged as a significant centre for automobile manufacturing, information te…",
-      "url": "https://thewire.in/ptiprnews/top-5-best-astrologers-in-pune-pandit-karkacharya-trusted-astrologers",
-      "published_utc": "2026-12-23T06:58:51Z"
-    },
-    {
-      "id": "news_b79b1f936dfc",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
-      "published_utc": "2026-12-23T06:49:52Z"
-    },
-    {
-      "id": "news_44f6f17c8ebd",
+      "id": "news_116599f9cb85",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "Gold price forecast 2027: Can bullion rebound to $5,000? What UBS, Morgan Stanley, Goldman, World Bank and others expect",
-      "summary": "Gold prices in India have corrected sharply from their January peak. International gold is trading at $3,597 per ounce today, 23 December. With US Fed rate hikes weighing on bullion, global banks have mixed outlooks for 2027, forecasting p…",
-      "url": "https://www.livemint.com/money/personal-finance/gold-price-forecast-2027-can-bullion-rebound-to-5-000-what-ubs-morgan-stanley-goldman-world-bank-and-others-expect-11798003997715.html",
-      "published_utc": "2026-12-23T06:39:12Z"
+      "title": "Specialised Investment Funds: Quant leads six-month returns at over 23%; how equity and hybrid SIF strategies performed",
+      "summary": "With 2026 wrapping up, it is worth reviewing how Specialised Investment Funds (SIFs) have performed since their launch. Quant Mutual Fund hybrid SIF delivered 23.97% six-month returns, while its equity SIF topped the category with an 8.50%…",
+      "url": "https://www.livemint.com/money/personal-finance/specialised-investment-funds-quant-leads-six-month-returns-at-over-23-how-equity-and-hybrid-sif-strategies-performed-11798092708756.html",
+      "published_utc": "2026-12-24T07:39:08Z"
     },
     {
-      "id": "news_e57e0c0d0cdb",
-      "category": "tech_auto_innovation",
-      "source": "LiveMint Tech",
-      "title": "AI agents challenge online travel platforms with stronger trip planning, execution: Jefferies",
-      "summary": "External artificial intelligence (AI) agents could intensify competition for online travel platforms by offering more personalised trip planning and handling bookings across multiple services, although established platforms retain an advan…",
-      "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html",
-      "published_utc": "2026-12-23T06:28:05Z"
-    },
-    {
-      "id": "news_1833a7124c65",
+      "id": "news_08489e5fad71",
       "category": "india_world_news",
-      "source": "BBC World",
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-23T06:15:28Z"
+      "source": "The Hindu National",
+      "title": "Winter Session of Parliament Day 4 LIVE updates: Banking Reforms Bill referred to Standing Committee of Finance",
+      "summary": "Lok Sabha continues discussion on GST Bills; Opposition protests over Rahul Gandhi being stopped in Bengal",
+      "url": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+      "published_utc": "2026-12-24T07:33:09Z"
     },
     {
-      "id": "news_d68a8f11855f",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "published_utc": "2026-12-23T06:00:01Z"
+      "id": "news_f6a9c165ba34",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Railway Police record 417 suicides, 582 accidental deaths in Secunderabad in 2026",
+      "summary": "Ordinary thefts and NDPS cases decline, while court disposals and convictions rise",
+      "url": "https://www.thehindu.com/news/national/telangana/railway-police-record-417-suicides-582-accidental-deaths-in-secunderabad-in-2026/article71851646.ece",
+      "published_utc": "2026-12-24T07:27:54Z"
     },
     {
-      "id": "news_e3f0e8e7fbf5",
+      "id": "news_2cc989818699",
       "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
-      "summary": "The 30-share BSE Sensex dropped 132.78 points to 82,709.92 during initial trading. The 50-share NSE Nifty dipped 36.60 points to 25,429",
-      "url": "https://www.thehindu.com/business/Industry/stock-markets-decline-in-early-trade-on-elevated-crude-oil-prices-foreign-fund-outflows/article71847747.ece",
-      "published_utc": "2026-12-23T05:03:04Z"
+      "source": "Hindu BusinessLine Markets",
+      "title": "Sensex today | Stock Market Live: Sensex drops 700 pts, Nifty slips near 25,300; Airtel, Unilever lead losers",
+      "summary": "Sensex, Nifty, Share Prices LIVE: Benchmark indices extended losses on Thursday afternoon, led by information technology and fast-moving consumer goods (FMCG) stocks.",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-24th-december-2026/article71849509.ece",
+      "published_utc": "2026-12-24T07:27:48Z"
     },
     {
-      "id": "news_5a74e1c4153f",
+      "id": "news_06631493a2e9",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Bharat Pratibha Sammaan Council hosts Pratibha Samman Samaroh 2026 with Exceptional Achievers for their Contributions to Society and Nation",
+      "summary": "New Delhi, December 24, 2026: The Bharat Pratibha Sammaan Council successfully organised the Pratibha Sammaan Samaroh – 2026 at the Deputy Speaker Hall, Constitution Club of India, Sansad Marg, New Delhi, with the mission of recognising an…",
+      "url": "https://thewire.in/ptiprnews/bharat-pratibha-sammaan-council-hosts-pratibha-samman-samaroh-2026-with-exceptional-achievers-for-their-contributions-to-society-and-nation",
+      "published_utc": "2026-12-24T07:22:02Z"
+    },
+    {
+      "id": "news_d2f316c1383b",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Nissan Reportedly Turns To Toyota For Help With Its Hybrid Future",
+      "summary": "Nissan's US hybrid strategy could shift if Toyota supplies systems, but both automakers stress discussions are ongoing and no deal exists.",
+      "url": "https://www.motor1.com/news/819980/toyota-nissan-hybrid-talks/",
+      "published_utc": "2026-12-24T07:20:00Z"
+    },
+    {
+      "id": "news_63015c794200",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Malaysia king orders ministers who resigned to stay on amid political row",
+      "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+      "published_utc": "2026-12-24T07:13:41Z"
+    },
+    {
+      "id": "news_4df62a3aa793",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Sensex crashes 745 pts intraday: What's withholding Santa rally on D-St?",
+      "summary": "Hemang Gor, senior research analyst at Axis Direct, said the market bias is neutral-to-range-bound and \"sticky US inflation\" has capped conviction.",
+      "url": "https://www.business-standard.com/markets/news/sensex-crashes-745-pts-intraday-nifty-below-25-300-what-s-withholding-santa-rally-on-d-st-126122400397_1.html",
+      "published_utc": "2026-12-24T07:13:32Z"
+    },
+    {
+      "id": "news_45d1d666aed3",
       "category": "indian_business_mf",
       "source": "Economic Times Markets",
-      "title": "Looking for stock ideas for 2027? Sharekhan names 15 favourites",
-      "summary": "Sharekhan expects 10–12% equity returns in 2027, driven by earnings growth rather than valuation expansion. Selections span large-, mid- and small-cap companies linked to defence, energy transition, urbanisation and premiumisation. Large-c…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/looking-for-stock-ideas-for-2027-sharekhan-names-15-favourites/slideshow/136970281.cms",
-      "published_utc": "2026-12-23T04:56:50Z"
+      "title": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "summary": "Sebi's big rule reset! FPI relief, SME IPO overhaul and tighter market rules explained",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/sebis-big-rule-reset-fpi-relief-sme-ipo-overhaul-and-tighter-market-rules-explained/videoshow/137006526.cms",
+      "published_utc": "2026-12-24T07:04:03Z"
+    },
+    {
+      "id": "news_21d8172155c4",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
+      "summary": "ICICI Bank faces ₹17.16 crore tax demand from West Bengal revenue department",
+      "url": "https://www.thehindu.com/business/icici-bank-faces-1716crore-tax-demand-from-west-bengal-revenue-department/article71849673.ece",
+      "published_utc": "2026-12-24T05:34:04Z"
+    },
+    {
+      "id": "news_b760e0e7429a",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-24T04:50:47Z"
+    },
+    {
+      "id": "news_20e7b0a0ff8d",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "published_utc": "2026-12-23T22:19:38Z"
+    },
+    {
+      "id": "news_b53d32924b53",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published_utc": "2026-12-23T22:12:49Z"
+    },
+    {
+      "id": "news_c4fe1468e322",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "published_utc": "2026-12-23T18:30:32Z"
+    },
+    {
+      "id": "news_a30a0e0e927c",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "The Download: Science’s existential AI crisis and the right to know",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries…",
+      "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+      "published_utc": "2026-12-23T13:10:00Z"
     },
     {
       "id": "news_d2c943ee9865",
@@ -161,33 +188,6 @@
       "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
       "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
       "published_utc": "2026-12-23T00:01:37Z"
-    },
-    {
-      "id": "news_16c6d4702e64",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "published_utc": "2026-12-22T23:14:44Z"
-    },
-    {
-      "id": "news_fe0a2c5ea860",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "published_utc": "2026-12-22T21:13:30Z"
-    },
-    {
-      "id": "news_f5f1586a46cd",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "The Download: The year’s worst tech and biology’s AI reckoning",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technologica…",
-      "url": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
-      "published_utc": "2026-12-22T13:10:00Z"
     },
     {
       "id": "news_b4e1d7e549e8",
