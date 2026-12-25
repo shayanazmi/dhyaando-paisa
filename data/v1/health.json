@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-24T07:51:18Z",
+  "generated_at_utc": "2026-12-25T08:03:05Z",
   "overall_status": "healthy",
   "providers": {
     "amfi": {
@@ -61,19 +61,19 @@
       "status": "healthy",
       "api_key_configured": true,
       "calls_used": 8,
-      "nim_grounded_count": 4,
-      "fallback_count": 9
+      "nim_grounded_count": 5,
+      "fallback_count": 8
     }
   },
   "qual_meta_freshness": {
     "metadata_updated_at": "2026-12-08",
-    "age_days": 16,
+    "age_days": 17,
     "stale_threshold_days": 100,
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 64.48,
-    "initial_bundle_gzip_kb": 17.52,
+    "initial_bundle_raw_kb": 65.27,
+    "initial_bundle_gzip_kb": 17.79,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
     "history_raw_kb": 160.89,
@@ -81,28 +81,28 @@
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 9513,
-        "gzip_bytes": 2086
+        "raw_bytes": 9532,
+        "gzip_bytes": 2070
       },
       "weekly_deepdive.json": {
         "raw_bytes": 23230,
         "gzip_bytes": 4505
       },
       "news.json": {
-        "raw_bytes": 12646,
-        "gzip_bytes": 4622
+        "raw_bytes": 12941,
+        "gzip_bytes": 4906
       },
       "explanations.json": {
-        "raw_bytes": 17963,
-        "gzip_bytes": 5852
+        "raw_bytes": 18474,
+        "gzip_bytes": 5863
       },
       "health.json": {
-        "raw_bytes": 2679,
-        "gzip_bytes": 879
+        "raw_bytes": 2660,
+        "gzip_bytes": 872
       },
       "history_series.json": {
-        "raw_bytes": 164748,
-        "gzip_bytes": 32538
+        "raw_bytes": 164750,
+        "gzip_bytes": 32621
       }
     }
   }
