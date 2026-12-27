@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-27T07:44:02Z",
+  "generated_at_utc": "2026-12-27T18:35:24Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,13 @@
   },
   "items": [
     {
-      "id": "news_36b6a16c3a97",
+      "id": "news_1c041bc2febb",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to c…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published_utc": "2026-12-27T07:44:02Z"
+      "title": "How China’s EVs became an existential threat to the US",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camou…",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "published_utc": "2026-12-27T18:35:24Z"
     },
     {
       "id": "news_6f2352189b91",
@@ -25,43 +25,106 @@
       "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
-      "published_utc": "2026-12-27T07:43:58Z"
+      "published_utc": "2026-12-27T18:35:17Z"
     },
     {
-      "id": "news_f01d419fec2e",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
-      "summary": "The Prime Minister also said that India's total exports have been $860 billion, which is approximately ₹80 lakh crore",
-      "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
-      "published_utc": "2026-12-27T07:25:34Z"
+      "id": "news_badb7e2cabfd",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+      "summary": "The celebrity chef's latest addition is an 815-hp Mustang GTD finished almost entirely in exposed carbon fiber.",
+      "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+      "published_utc": "2026-12-27T18:00:00Z"
     },
     {
-      "id": "news_e79a3997a9ab",
+      "id": "news_3376f9496eb0",
       "category": "india_world_news",
       "source": "Al Jazeera",
-      "title": "Trump has not lost his power to shape US politics",
-      "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-      "published_utc": "2026-12-27T07:04:44Z"
+      "title": "Helicopter crash in Nepal kills all four on board",
+      "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
+      "published_utc": "2026-12-27T17:59:10Z"
     },
     {
-      "id": "news_79259b0e610d",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
-      "summary": "The accused, Shruti and Mayur Bafna, will be produced before a court later in the day and the police will seek their custody for seven days for further probe, the senior official said",
-      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
-      "published_utc": "2026-12-27T07:02:13Z"
-    },
-    {
-      "id": "news_8031a111a1fc",
+      "id": "news_409f497ae2f1",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "RBI study flags 5 major banking service failures as customers face problems even after loan repayment",
-      "summary": "An RBI study identifies five major banking service failures behind 30.7% of customer complaints in FY26. Delayed refunds, recovery calls after loan repayment, loan closure delays, failed digital transactions and incorrect credit records re…",
-      "url": "https://www.livemint.com/money/personal-finance/rbi-study-flags-5-major-banking-service-failures-as-customers-face-problems-even-after-loan-repayment-11798353112583.html",
-      "published_utc": "2026-12-27T06:48:55Z"
+      "title": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
+      "summary": "Motilal Oswal Private Wealth’s 2027 framework favours hybrid and large-cap equity, accrual-oriented debt strategies and gold for long-term diversification. But the right mix depends on an investor’s goals, time horizon and risk appetite.",
+      "url": "https://www.livemint.com/money/personal-finance/equity-debt-gold-how-should-you-divide-your-investment-portfolio-in-2027-a-guide-to-asset-allocation-for-invest-11798040443472.html",
+      "published_utc": "2026-12-27T17:58:37Z"
+    },
+    {
+      "id": "news_f24393d9e48c",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
+      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
+      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
+      "published_utc": "2026-12-27T17:54:48Z"
+    },
+    {
+      "id": "news_ca4446158fff",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
+      "summary": "The SP chief claims that a firm connected to the BJP’s poll campaigns and governments has been hired to manage social media communications for the ECI; poll body denies the claim, says same firm has also worked for SP government",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
+      "published_utc": "2026-12-27T17:49:36Z"
+    },
+    {
+      "id": "news_7a0bb313e024",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Calcutta HC rules out second autopsy of truck driver killed in Bengal police encounter",
+      "summary": "Rubel Sheikh’s brother moved court demanding an impartial probe by a Special Investigation Team into allegations that the deceased was tortured in custody before being killed in a staged encounter",
+      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-rules-out-second-autopsy-of-truck-driver-killed-in-bengal-police-encounter/article71862669.ece",
+      "published_utc": "2026-12-27T17:28:38Z"
+    },
+    {
+      "id": "news_685bfbad3177",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "How much does a YouTube video with 1 billion views earn? MrBeast reveals his million-dollar earnings",
+      "summary": "MrBeast disclosed the figures in a post on X on Saturday, reflecting on his journey as a content creator and celebrating the video crossing the one-billion-view mark.",
+      "url": "https://www.livemint.com/news/trends/how-much-does-a-youtube-video-with-1-billion-views-earn-mrbeast-reveals-his-million-dollar-earnings-11798390475869.html",
+      "published_utc": "2026-12-27T17:03:57Z"
+    },
+    {
+      "id": "news_99304e91223c",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published_utc": "2026-12-27T17:00:00Z"
+    },
+    {
+      "id": "news_a589065fc9da",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Gold may rebound next year after sharp correction in 2026, say experts",
+      "summary": "Central bank buying and interest rate movements to drive recovery; softer prices may revive jewellery demand",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
+      "published_utc": "2026-12-27T13:21:01Z"
+    },
+    {
+      "id": "news_25177eaf39ad",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+      "summary": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex,…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+      "published_utc": "2026-12-27T08:46:22Z"
+    },
+    {
+      "id": "news_0efa6840be1d",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-27T08:33:11Z"
     },
     {
       "id": "news_d719a342acc0",
@@ -73,33 +136,6 @@
       "published_utc": "2026-12-27T06:37:40Z"
     },
     {
-      "id": "news_efa2d8fe60f6",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
-      "summary": "However, expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
-      "url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
-      "published_utc": "2026-12-27T06:28:42Z"
-    },
-    {
-      "id": "news_f3ba89af5c83",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "First arrest in Bank of Maharashtra's ₹92 crore cyber fraud case; couple held in Pune, cash and bank cards seized",
-      "summary": "Pune police made their first arrest in connection with the Bank of Maharashtra's ₹92 crore cyber fraud case. The accused were identified as Shruti and Mayur Bafna.",
-      "url": "https://www.livemint.com/news/india/first-arrest-in-bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-couple-held-cash-bank-cards-seized-11798350011715.html",
-      "published_utc": "2026-12-27T05:41:06Z"
-    },
-    {
-      "id": "news_64d8082075bd",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
-      "summary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategie…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
-      "published_utc": "2026-12-27T04:30:00Z"
-    },
-    {
       "id": "news_00186607bc84",
       "category": "indian_business_mf",
       "source": "The Hindu Business",
@@ -109,33 +145,6 @@
       "published_utc": "2026-12-27T03:13:23Z"
     },
     {
-      "id": "news_0efa6840be1d",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-27T02:07:06Z"
-    },
-    {
-      "id": "news_efa9179a4d1b",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "published_utc": "2026-12-26T21:30:32Z"
-    },
-    {
-      "id": "news_8e402f849ee2",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "Remembering a World Yet to Come: Farmers Protest Seen Through Nakul Sawhney’s ‘Laakhon Baghaawatein’",
-      "summary": "Spanning nine episodes and over eight hours, Nakul Singh Sawhney’s documentary series traces India’s 2020–21 farmers’ protest from temporary highway encampments to fragile collective life, weighing hard-won solidarities against deep-rooted…",
-      "url": "https://thewire.in/film/remembering-a-world-yet-to-come-farmers-protest-in-india-seen-through-nakul-singh-sawhneys-laakhon-baghaawatein",
-      "published_utc": "2026-12-26T12:23:19Z"
-    },
-    {
       "id": "news_f452cb85be73",
       "category": "global_macro",
       "source": "CNBC Global Markets",
@@ -143,15 +152,6 @@
       "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
       "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
       "published_utc": "2026-12-26T06:00:01Z"
-    },
-    {
-      "id": "news_ab4d1afd8664",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Mom Surprises Son With Dream Corvette Cleaned After Years",
-      "summary": "WD Detailing revives Susie’s long-stored 1981 Chevrolet Corvette so her son RJ can finally drive the car he is set to inherit.",
-      "url": "https://www.motor1.com/news/820060/1981-chevrolet-corvette-restoration/",
-      "published_utc": "2026-12-26T00:00:00Z"
     },
     {
       "id": "news_205962b43063",
