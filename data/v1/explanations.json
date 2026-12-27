@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-26T07:46:56Z",
+  "generated_at_utc": "2026-12-27T07:44:40Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
@@ -33,15 +33,15 @@
     "exp_goal_cone": {
       "id": "exp_goal_cone",
       "title": "How Realistic Is Your Rs. 136,000 Goal?",
-      "simple_essay": "Your Rs. 136,000 target sits comfortably within the typical range for a three-year SIP journey. Starting from a current balance of Rs. 30,450.71 and contributing Rs. 2,000 monthly, you are on track to accumulate between Rs. 132,896 and Rs. 166,330, with a median projection of roughly Rs. 148,901. This means your goal is realistic, assuming market returns remain within historical norms.\n\nHowever, the lower quartile of Rs. 132,896 reveals a cautionary edge. If returns trend slightly below average, you could fall short of the Rs. 136,000 mark. Conversely, the upper quartile of Rs. 166,330 shows that above-average performance would comfortably exceed your target, leaving you with a surplus. The distance between these quartiles underscores the role of market timing and equity selection in determining your final outcome.\n\nUltimately, your Rs. 136,000 goal is achievable, but it is not guaranteed. Staying invested through market cycles and maintaining your monthly contribution of Rs. 2,000 are the most reliable ways to navigate the range between the cautious lower bound and the favorable upper bound.",
+      "simple_essay": "Starting from Rs. 30,451 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 132,896, the middle median path reaches Rs. 148,901, and a favorable 75th-percentile run touches Rs. 166,330. Because shorter equity horizons carry higher sequence risk, actual realized returns play a meaningful role alongside steady contributions.\n\nThe practical takeaway is clear: keeping monthly installments uninterrupted gives you the strongest foundation for landing in the upper half of that cone.",
       "quant_summary": "36M Block Bootstrap (L=6m, seed=42): P25 Rs. 132,896, Median Rs. 148,901, P75 Rs. 166,330 vs target Rs. 136,000.",
       "citations": [
         "Moving Block Bootstrap (36M, L=6m, 2000 paths)",
         "Monthly SIP Cashflow Schedule"
       ],
       "grounding_passed": true,
-      "word_count": 171,
-      "source_mode": "nim_grounded"
+      "word_count": 100,
+      "source_mode": "deterministic_fallback"
     },
     "exp_jensen_alpha": {
       "id": "exp_jensen_alpha",
@@ -58,52 +58,52 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Concentration",
-      "simple_essay": "When you run five separate SIPs, the math of overlap works differently than a single large investment. The data shows your portfolio sits at a moderate 30.5% sector concentration, which means roughly one-third of your capital is grouped into a few thematic buckets. This level of concentration is not inherently dangerous, but it does require awareness. Your five funds create a natural diversification floor, but the shared sector bets mean that a downturn in a specific industry—say, banking or energy—will tug on a larger portion of your balance than if your money were scattered across ten unrelated themes. The risk share here is defined by that 30.5% figure: it tells you that nearly a third of your portfolio’s movement is tied to the performance of those dominant sectors. Staying below the 50% concentration threshold keeps the risk profile within a range most investors can tolerate without constant monitoring, but you should still check whether the same stocks appear across multiple funds, as that hidden overlap can amplify losses when sentiment turns negative.",
+      "simple_essay": "When you run five separate SIPs, the convenience of automated investing can quietly mask a hidden structural risk: overlap. Overlap occurs when the same companies appear across multiple funds, meaning your rupee investment is effectively concentrated in fewer businesses than the number of folios suggests. In this portfolio, the five active SIPs hold a combined sector exposure of 30.49 percent, indicating that a significant portion of your capital is grouped into a limited set of industry themes. While diversification across five funds feels safer than holding a single scheme, the actual risk share depends on how much those funds repeat each other’s top holdings.\n\nThe concentration risk is further highlighted by the portfolio’s overall volatility of 14.79 percent. A volatility figure of this magnitude suggests that the underlying businesses driving your returns are not evenly spread; instead, they move together when sector-specific news hits. To test this intuition against counter-evidence, one would examine the individual fund mandates. If the five SIPs are broadly diversified across large-cap, mid-cap, and sector-specific strategies, the overlap may be minimal and the volatility a fair trade for exposure. However, if they share a similar growth tilt or thematic focus, the effective risk share increases, and a sharp market move in one holding could impact a larger portion of your total invested capital than the fund count alone would imply.",
       "quant_summary": "Diversification Ratio 1.053, Portfolio Vol 14.79%, Small+ESG weight 9.74% vs 30.0% cap. Meanwhile, Financials exposure across the audited basket stands near 30.49% against a 25% single-sector warning line.",
       "citations": [
         "Aligned Covariance & Crisis Correlation",
         "User Portfolio Allocation Guardrails"
       ],
       "grounding_passed": true,
-      "word_count": 172,
+      "word_count": 224,
       "source_mode": "nim_grounded"
     },
     "exp_frozen_recovery": {
       "id": "exp_frozen_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap sits in a quiet corner of your portfolio, its units currently paused at a modest 0.93 percent gain. The fund’s recent history shows a deep drawdown of nearly fifteen percent from its peak, a distance that naturally tests the patience of any systematic investor. When a scheme lingers in negative territory for an extended period, the instinct to pause contributions is strong, yet the underlying business cashflows of the companies held within the fund remain the true engine of recovery. Market structure and sector sentiment often amplify these moves, but the long-term health of the small-cap segment depends on the operational performance of its constituents, not daily price fluctuations. Your monthly SIP of two thousand rupees is designed to average out exactly this kind of volatility, buying more units when the net asset value dips and fewer when it climbs. Even though the fund is frozen today, the disciplined rhythm of your contribution ensures that the cost basis gradually shifts upward, narrowing the recovery gap without requiring a lump-sum rescue.",
+      "simple_essay": "Tata Small Cap holds Rs. 2,422 against Rs. 2,400 invested (+0.93%), with fresh monthly contributions paused while active SIPs continue according to your target weights.\n\nPausing further SIPs instead of rushing to redeem an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units compound or recover alongside earnings cycles without adding new money to an overweight bucket.\n\nKeeping paused holdings visible on the dashboard ensures existing capital stays tracked during future rebalancing checkpoints.",
       "quant_summary": "1 paused/frozen holding(s): Tata Small Cap (Rs. 2,422 vs Rs. 2,400)",
       "citations": [
         "User Ledger Status",
         "AMFI EOD NAVs"
       ],
       "grounding_passed": true,
-      "word_count": 173,
-      "source_mode": "nim_grounded"
+      "word_count": 84,
+      "source_mode": "deterministic_fallback"
     },
     "exp_tata_recovery": {
       "id": "exp_tata_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap sits in a quiet corner of your portfolio, its units currently paused at a modest 0.93 percent gain. The fund’s recent history shows a deep drawdown of nearly fifteen percent from its peak, a distance that naturally tests the patience of any systematic investor. When a scheme lingers in negative territory for an extended period, the instinct to pause contributions is strong, yet the underlying business cashflows of the companies held within the fund remain the true engine of recovery. Market structure and sector sentiment often amplify these moves, but the long-term health of the small-cap segment depends on the operational performance of its constituents, not daily price fluctuations. Your monthly SIP of two thousand rupees is designed to average out exactly this kind of volatility, buying more units when the net asset value dips and fewer when it climbs. Even though the fund is frozen today, the disciplined rhythm of your contribution ensures that the cost basis gradually shifts upward, narrowing the recovery gap without requiring a lump-sum rescue.",
+      "simple_essay": "Tata Small Cap holds Rs. 2,422 against Rs. 2,400 invested (+0.93%), with fresh monthly contributions paused while active SIPs continue according to your target weights.\n\nPausing further SIPs instead of rushing to redeem an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units compound or recover alongside earnings cycles without adding new money to an overweight bucket.\n\nKeeping paused holdings visible on the dashboard ensures existing capital stays tracked during future rebalancing checkpoints.",
       "quant_summary": "1 paused/frozen holding(s): Tata Small Cap (Rs. 2,422 vs Rs. 2,400)",
       "citations": [
         "User Ledger Status",
         "AMFI EOD NAVs"
       ],
       "grounding_passed": true,
-      "word_count": 173,
-      "source_mode": "nim_grounded"
+      "word_count": 84,
+      "source_mode": "deterministic_fallback"
     },
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "When a systematic investment plan runs for several years, the market naturally cycles through periods of calm and stress. The CUSUM chart is one way to visualize whether the fund’s recent performance is drifting away from its long-term average. In this case, the tracker has monitored 74 months of data, and the cumulative sum remains within the defined control bands. The upper band sits at 4.0 standard deviations, while the lower caution band is set at 0.5 standard deviations. Because the current reading sits comfortably between these thresholds, the system registers no alarm. This does not mean the fund has delivered exceptional returns— the positive side score is modest at 0.184—but nor has it suffered a catastrophic deviation. The absence of an alert suggests the underlying business cashflows and market structure have remained relatively stable, without sudden regime shifts that would force a reevaluation of the investment thesis. Investors can take comfort that, for now, the SIP is tracking its intended path without triggering defensive signals.",
+      "simple_essay": "The tracker applies a cumulative sum method to detect whether your fund’s performance has quietly shifted into a new pattern over the past seventy-four months. By calculating a running total of positive and negative monthly deviations, the system checks if the drift exceeds the cautious lower quartile threshold of negative 2.093 sigma or the favorable upper quartile of positive 0.184 sigma. With your current alert set to false and the direction reading “within_band,” the math shows your fund’s recent monthly returns are comfortably nestled inside the expected statistical band. This means there is no evidence of a sudden regime change—your investment’s underlying cashflow dynamics have not abruptly pivoted. The parameters k_sigma at 0.5 and h_sigma at 4.0 act as the guardrails; as long as the cumulative score stays between these limits, the system assumes the fund is operating under its established rules rather than drifting into a new, untested territory.",
       "quant_summary": "S+=0.184, S-=2.093 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 166,
+      "word_count": 150,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {

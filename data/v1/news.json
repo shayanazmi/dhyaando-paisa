@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-26T07:46:13Z",
+  "generated_at_utc": "2026-12-27T07:44:02Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -16,7 +16,7 @@
       "title": "Jensen Huang and the dark side of the founder myth",
       "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to c…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "published_utc": "2026-12-26T07:46:13Z"
+      "published_utc": "2026-12-27T07:44:02Z"
     },
     {
       "id": "news_6f2352189b91",
@@ -25,70 +25,124 @@
       "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
-      "published_utc": "2026-12-26T07:46:08Z"
+      "published_utc": "2026-12-27T07:43:58Z"
     },
     {
-      "id": "news_8567c6c98554",
+      "id": "news_f01d419fec2e",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-      "summary": "The Pradhan Mantri Rashtriya Bal Puraskar is India’s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
-      "url": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece",
-      "published_utc": "2026-12-26T07:34:27Z"
+      "title": "2026 has been full of achievements for India: PM Modi in 'Mann Ki Baat'",
+      "summary": "The Prime Minister also said that India's total exports have been $860 billion, which is approximately ₹80 lakh crore",
+      "url": "https://www.thehindu.com/news/national/pm-modi-mann-ki-baat-december-26-2026/article71861491.ece",
+      "published_utc": "2026-12-27T07:25:34Z"
     },
     {
-      "id": "news_acdcb9c280f0",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "U.S. national arrested in fake passport case escapes T.N. police custody, nabbed in Cuddalore district",
-      "summary": "The police said Merileve was arrested last month for illegally entering India through Dhanushkodi in Ramanathapuram district using a fake passport. He was lodged at the Cheyyar Foreigner Special Camp.",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/us-national-arrested-in-fake-passport-case-escapes-tn-police-custody-nabbed-in-cuddalore-district/article71858450.ece",
-      "published_utc": "2026-12-26T06:59:36Z"
-    },
-    {
-      "id": "news_41aaac232945",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "‘Reservation-free India’: Has Uttar Pradesh’s Opposition Found Its Lallu Singh and 400-Par Moment?",
-      "summary": "“The BJP-RSS agenda is clear – abolish the constitution, suppress the Bahujan through Manuvad. Snatch the rights of Dalits, Adivasis, backward classes and the poor,” Rahul Gandhi charged.",
-      "url": "https://thewire.in/politics/reservation-free-india-has-uttar-pradeshs-opposition-found-its-lallu-singh-and-400-par-moment",
-      "published_utc": "2026-12-26T06:29:37Z"
-    },
-    {
-      "id": "news_55df425639b6",
+      "id": "news_e79a3997a9ab",
       "category": "india_world_news",
       "source": "Al Jazeera",
-      "title": "War and inflation define uncertain future prospects for Iranians",
-      "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-      "published_utc": "2026-12-26T06:26:45Z"
+      "title": "Trump has not lost his power to shape US politics",
+      "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
+      "published_utc": "2026-12-27T07:04:44Z"
     },
     {
-      "id": "news_2af6cffadb70",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-      "summary": "Here are the biggest laggards that have dragged the index down this year.",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-      "published_utc": "2026-12-26T04:52:06Z"
+      "id": "news_79259b0e610d",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Bank of Maharashtra cyber fraud: Couple arrested in Pune; cash, bank cards seized in raids",
+      "summary": "The accused, Shruti and Mayur Bafna, will be produced before a court later in the day and the police will seek their custody for seven days for further probe, the senior official said",
+      "url": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids/article71861467.ece",
+      "published_utc": "2026-12-27T07:02:13Z"
     },
     {
-      "id": "news_d40777015340",
+      "id": "news_8031a111a1fc",
       "category": "indian_business_mf",
       "source": "LiveMint Money",
-      "title": "AI girlfriends vs Sophie Rain: After earning $121m, OnlyFans creator blames artificial intelligence for losing revenue",
-      "summary": "AI companions may be contributing to falling OnlyFans earnings, according to creator Sophie Rain, whose monthly gross income declined 35% from May to October.",
-      "url": "https://www.livemint.com/money/ai-girlfriends-vs-sophie-rain-after-earning-121m-onlyfans-creator-blames-artificial-intelligence-for-losing-revenue-11798260000144.html",
-      "published_utc": "2026-12-26T04:49:54Z"
+      "title": "RBI study flags 5 major banking service failures as customers face problems even after loan repayment",
+      "summary": "An RBI study identifies five major banking service failures behind 30.7% of customer complaints in FY26. Delayed refunds, recovery calls after loan repayment, loan closure delays, failed digital transactions and incorrect credit records re…",
+      "url": "https://www.livemint.com/money/personal-finance/rbi-study-flags-5-major-banking-service-failures-as-customers-face-problems-even-after-loan-repayment-11798353112583.html",
+      "published_utc": "2026-12-27T06:48:55Z"
     },
     {
-      "id": "news_1620ea46b2c8",
+      "id": "news_d719a342acc0",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
+      "summary": "Foreign portfolio investors (FPIs) withdrew more than Rs 1 lakh crore from Indian equities in 2026, extending their selling streak for a second consecutive year, as elevated crude oil prices, currency depreciation, high market valuations a…",
+      "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
+      "published_utc": "2026-12-27T06:37:40Z"
+    },
+    {
+      "id": "news_efa2d8fe60f6",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "FPIs pull out over ₹1 lakh crore from Indian equities in 2026",
+      "summary": "However, expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+      "url": "https://www.thehindubusinessline.com/markets/fpis-pull-out-over-1-lakh-crore-from-indian-equities-in-2026/article71861423.ece",
+      "published_utc": "2026-12-27T06:28:42Z"
+    },
+    {
+      "id": "news_f3ba89af5c83",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "First arrest in Bank of Maharashtra's ₹92 crore cyber fraud case; couple held in Pune, cash and bank cards seized",
+      "summary": "Pune police made their first arrest in connection with the Bank of Maharashtra's ₹92 crore cyber fraud case. The accused were identified as Shruti and Mayur Bafna.",
+      "url": "https://www.livemint.com/news/india/first-arrest-in-bank-of-maharashtra-rs-92-crore-cyber-fraud-pune-couple-held-cash-bank-cards-seized-11798350011715.html",
+      "published_utc": "2026-12-27T05:41:06Z"
+    },
+    {
+      "id": "news_64d8082075bd",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Flat market, wild year: The lesson 2026 offers for 2027",
+      "summary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategie…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+      "published_utc": "2026-12-27T04:30:00Z"
+    },
+    {
+      "id": "news_00186607bc84",
       "category": "indian_business_mf",
       "source": "The Hindu Business",
-      "title": "LLMjacking: Hackers hijack AI access, leaving enterprises with crores in cloud bills",
-      "summary": "An underground market is reselling stolen API keys and compromised cloud access to AI models. One Mumbai software firm’s monthly cloud spend surged from about ₹1 lakh to ₹3.15 crore",
-      "url": "https://www.thehindu.com/business/Industry/llmjacking-hackers-hijack-ai-access-leaving-enterprises-with-crores-in-cloud-bills/article71852959.ece",
-      "published_utc": "2026-12-26T02:06:35Z"
+      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
+      "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
+      "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
+      "published_utc": "2026-12-27T03:13:23Z"
+    },
+    {
+      "id": "news_0efa6840be1d",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-27T02:07:06Z"
+    },
+    {
+      "id": "news_efa9179a4d1b",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published_utc": "2026-12-26T21:30:32Z"
+    },
+    {
+      "id": "news_8e402f849ee2",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Remembering a World Yet to Come: Farmers Protest Seen Through Nakul Sawhney’s ‘Laakhon Baghaawatein’",
+      "summary": "Spanning nine episodes and over eight hours, Nakul Singh Sawhney’s documentary series traces India’s 2020–21 farmers’ protest from temporary highway encampments to fragile collective life, weighing hard-won solidarities against deep-rooted…",
+      "url": "https://thewire.in/film/remembering-a-world-yet-to-come-farmers-protest-in-india-seen-through-nakul-singh-sawhneys-laakhon-baghaawatein",
+      "published_utc": "2026-12-26T12:23:19Z"
+    },
+    {
+      "id": "news_f452cb85be73",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "published_utc": "2026-12-26T06:00:01Z"
     },
     {
       "id": "news_ab4d1afd8664",
@@ -100,15 +154,6 @@
       "published_utc": "2026-12-26T00:00:00Z"
     },
     {
-      "id": "news_7ed697b1074f",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "published_utc": "2026-12-25T23:25:29Z"
-    },
-    {
       "id": "news_205962b43063",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
@@ -118,40 +163,13 @@
       "published_utc": "2026-12-25T17:00:00Z"
     },
     {
-      "id": "news_b7fbed8d0f1e",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
-      "summary": "EQT-backed Straive has filed for a ₹3,000 crore IPO entirely through an offer for sale, while Vertis Infrastructure Trust plans to raise funds through an offer for sale of up to 21.48 crore units.",
-      "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
-      "published_utc": "2026-12-25T16:53:12Z"
-    },
-    {
-      "id": "news_1dc9a1915060",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Corporate bond issuances may not be met with adequate demand",
-      "summary": "The market is set for about ₹11.5 lakh crore in corporate bond issuance next fiscal, up 15% from ₹10 lakh crore, per Axis Mutual Fund",
-      "url": "https://www.thehindubusinessline.com/markets/corporate-bond-issuances-may-not-be-met-with-adequate-demand/article71855872.ece",
-      "published_utc": "2026-12-25T15:14:33Z"
-    },
-    {
-      "id": "news_9b3400205b77",
-      "category": "india_world_news",
-      "source": "BBC World",
+      "id": "news_9f6a6dc90d72",
+      "category": "global_macro",
+      "source": "BBC Business",
       "title": "China warns of global economic chaos over US chip law",
       "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "published_utc": "2026-12-25T14:01:20Z"
-    },
-    {
-      "id": "news_bb62220b6062",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-      "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published_utc": "2026-12-25T00:22:25Z"
     },
     {
       "id": "news_468f929236c2",
@@ -161,15 +179,6 @@
       "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Additional Borrowing (Greenshoe) Option (₹ Crore) Tenor (Year…",
       "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "published_utc": "2026-12-24T18:45:00Z"
-    },
-    {
-      "id": "news_6a0815ff035d",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-24T15:28:06Z"
     },
     {
       "id": "news_fb13448f0c7a",
@@ -197,15 +206,6 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_27d6e721c2ed",
-      "category": "indian_business_mf",
-      "source": "Moneycontrol Mutual Funds",
-      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
-      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
-      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
-      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }
