@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-27T18:35:24Z",
+  "generated_at_utc": "2026-12-28T08:47:47Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,13 +10,31 @@
   },
   "items": [
     {
+      "id": "news_8035359dbfd0",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 27, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
+      "published_utc": "2026-12-28T12:15:00Z"
+    },
+    {
+      "id": "news_17426820b93f",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 26, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 0.00 - - I. Call Money 0.00 - - II. Triparty Repo 0.00 - - III. Market Repo 0.00 - - IV. Repo in Corporate…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
+      "published_utc": "2026-12-28T12:10:00Z"
+    },
+    {
       "id": "news_1c041bc2febb",
       "category": "tech_auto_innovation",
       "source": "The Verge",
       "title": "How China’s EVs became an existential threat to the US",
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camou…",
       "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "published_utc": "2026-12-27T18:35:24Z"
+      "published_utc": "2026-12-28T08:47:47Z"
     },
     {
       "id": "news_6f2352189b91",
@@ -25,160 +43,133 @@
       "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
       "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
-      "published_utc": "2026-12-27T18:35:17Z"
+      "published_utc": "2026-12-28T08:47:44Z"
     },
     {
-      "id": "news_badb7e2cabfd",
+      "id": "news_e9515ab322c6",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Over 1,800 Scholars Urge US Congress to Block Trump’s Military Action in Cuba",
+      "summary": "In a declaration titled 'Against U.S. Intervention in Cuba', the scholars demanded an end to the US blockade and economic sanctions against Cuba, arguing that the measures have caused widespread harm to the country.",
+      "url": "https://thewire.in/news/over-1800-scholars-urge-us-congress-to-block-trumps-military-action-in-cuba",
+      "published_utc": "2026-12-28T08:38:17Z"
+    },
+    {
+      "id": "news_a8a9d5bad78d",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Winter Session of Parliament Day 5 LIVE: BJP accuses Opposition of 'ignoring tribals'; highlights Modi's outreach to Scheduled Tribes commu…",
+      "summary": "Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+      "url": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+      "published_utc": "2026-12-28T08:33:37Z"
+    },
+    {
+      "id": "news_3e10ce5c96a9",
       "category": "tech_auto_innovation",
       "source": "Motor1",
-      "title": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
-      "summary": "The celebrity chef's latest addition is an 815-hp Mustang GTD finished almost entirely in exposed carbon fiber.",
-      "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
-      "published_utc": "2026-12-27T18:00:00Z"
+      "title": "Chevy Blazer EV Future In Doubt After 79 Percent Sales Plunge",
+      "summary": "Weak Blazer EV demand contrasts with the Equinox EV, which shares a plant and platform but already has a next generation coming.",
+      "url": "https://www.motor1.com/news/820134/chevy-blazer-ev-future/",
+      "published_utc": "2026-12-28T08:30:04Z"
     },
     {
-      "id": "news_3376f9496eb0",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Helicopter crash in Nepal kills all four on board",
-      "summary": "The aircraft was carrying workers and construction supplies to a hydroelectric power project.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-      "published_utc": "2026-12-27T17:59:10Z"
-    },
-    {
-      "id": "news_409f497ae2f1",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Equity, debt and gold: How should you divide your investment portfolio in 2027? Here's what investors need to know",
-      "summary": "Motilal Oswal Private Wealth’s 2027 framework favours hybrid and large-cap equity, accrual-oriented debt strategies and gold for long-term diversification. But the right mix depends on an investor’s goals, time horizon and risk appetite.",
-      "url": "https://www.livemint.com/money/personal-finance/equity-debt-gold-how-should-you-divide-your-investment-portfolio-in-2027-a-guide-to-asset-allocation-for-invest-11798040443472.html",
-      "published_utc": "2026-12-27T17:58:37Z"
-    },
-    {
-      "id": "news_f24393d9e48c",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Wartime budget leaves Iranian workers facing runaway inflation",
-      "summary": "Salaries are getting big increases, but still fail to keep up with one of the highest inflation rates in the world.",
-      "url": "https://www.aljazeera.com/economy/2026/12/27/wartime-budget-leaves-iranian-workers-facing-runaway-inflation?traffic_source=rss",
-      "published_utc": "2026-12-27T17:54:48Z"
-    },
-    {
-      "id": "news_ca4446158fff",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Election Commission has become a loudspeaker for the ruling BJP: Akhilesh Yadav",
-      "summary": "The SP chief claims that a firm connected to the BJP’s poll campaigns and governments has been hired to manage social media communications for the ECI; poll body denies the claim, says same firm has also worked for SP government",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-yadav-alleges-two-companies-working-simultaneously-for-bjp-up-government-election-authorities/article71861667.ece",
-      "published_utc": "2026-12-27T17:49:36Z"
-    },
-    {
-      "id": "news_7a0bb313e024",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Calcutta HC rules out second autopsy of truck driver killed in Bengal police encounter",
-      "summary": "Rubel Sheikh’s brother moved court demanding an impartial probe by a Special Investigation Team into allegations that the deceased was tortured in custody before being killed in a staged encounter",
-      "url": "https://www.thehindu.com/news/national/west-bengal/calcutta-hc-rules-out-second-autopsy-of-truck-driver-killed-in-bengal-police-encounter/article71862669.ece",
-      "published_utc": "2026-12-27T17:28:38Z"
-    },
-    {
-      "id": "news_685bfbad3177",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "How much does a YouTube video with 1 billion views earn? MrBeast reveals his million-dollar earnings",
-      "summary": "MrBeast disclosed the figures in a post on X on Saturday, reflecting on his journey as a content creator and celebrating the video crossing the one-billion-view mark.",
-      "url": "https://www.livemint.com/news/trends/how-much-does-a-youtube-video-with-1-billion-views-earn-mrbeast-reveals-his-million-dollar-earnings-11798390475869.html",
-      "published_utc": "2026-12-27T17:03:57Z"
-    },
-    {
-      "id": "news_99304e91223c",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "published_utc": "2026-12-27T17:00:00Z"
-    },
-    {
-      "id": "news_a589065fc9da",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Gold may rebound next year after sharp correction in 2026, say experts",
-      "summary": "Central bank buying and interest rate movements to drive recovery; softer prices may revive jewellery demand",
-      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-may-rebound-40-to-5000-in-2027-after-sharp-correction-says-experts/article71861389.ece",
-      "published_utc": "2026-12-27T13:21:01Z"
-    },
-    {
-      "id": "news_25177eaf39ad",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
-      "summary": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex,…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
-      "published_utc": "2026-12-27T08:46:22Z"
-    },
-    {
-      "id": "news_0efa6840be1d",
+      "id": "news_bcd345a70686",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-27T08:33:11Z"
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-28T08:29:23Z"
     },
     {
-      "id": "news_d719a342acc0",
+      "id": "news_bcdc4ea1fa51",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
+      "summary": "As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”",
+      "url": "https://www.thehindu.com/news/national/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71864223.ece",
+      "published_utc": "2026-12-28T08:13:50Z"
+    },
+    {
+      "id": "news_a556008bafd0",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "Sensex today | Stock Market Live: Sensex up 150 pts, Nifty touches 25,300 in volatile trade",
+      "summary": "Sensex, Nifty, Share Prices Live: Indian stock markets opened on a flat note on Monday, with the benchmark Nifty 50 trading around 25,280, while the BSE Sensex edged up 18.93 points, or 0.02 per cent, to 82,198.13 amid weak global cues and…",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-28-december-2026/article71861759.ece",
+      "published_utc": "2026-12-28T08:07:23Z"
+    },
+    {
+      "id": "news_365ee485034a",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "summary": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "published_utc": "2026-12-28T07:51:47Z"
+    },
+    {
+      "id": "news_5a73edfca96b",
       "category": "indian_business_mf",
       "source": "Business Standard Markets",
-      "title": "FPIs pull out ₹1 trillion from Indian equities, inflows may return in 2027",
-      "summary": "Foreign portfolio investors (FPIs) withdrew more than Rs 1 lakh crore from Indian equities in 2026, extending their selling streak for a second consecutive year, as elevated crude oil prices, currency depreciation, high market valuations a…",
-      "url": "https://www.business-standard.com/markets/news/fpis-pull-out-1-trillion-from-indian-equities-inflows-may-return-in-2027-126122700199_1.html",
-      "published_utc": "2026-12-27T06:37:40Z"
+      "title": "Bonds, stocks, interest rates, AI trade: Foreign brokerage's 2027 playbook",
+      "summary": "As investors navigate an increasingly complex global economic and market environment, 2027, analysts believe, could bring fresh opportunities as well as significant challenges across asset classes.",
+      "url": "https://www.business-standard.com/markets/news/bonds-stocks-interest-rates-ai-trade-foreign-brokerage-s-2027-playbook-126122800280_1.html",
+      "published_utc": "2026-12-28T06:03:23Z"
     },
     {
-      "id": "news_00186607bc84",
+      "id": "news_815d3393bde0",
       "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Trust attracts capital, says SEBI Chairman Tuhin Kanta Pandey",
-      "summary": "The market watchdog explores domestic market AI model, prepares new AI security guidelines",
-      "url": "https://www.thehindu.com/business/trust-attracts-capital-says-sebi-chairman-tuhin-kanta-pandey/article71849823.ece",
-      "published_utc": "2026-12-27T03:13:23Z"
+      "source": "Economic Times Markets",
+      "title": "Year-end lull, oil risks curb India bond moves",
+      "summary": "Indian government bonds traded on Monday as trading at year end slowed and oil prices stayed above $90. The 2036 bond yield fell to 7.2616%, while traders forecast a 7.22%-7.30% range for the week. Oil prices and a 3.3 trillion rupee liqui…",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/year-end-lull-oil-risks-curb-india-bond-moves/articleshow/137098667.cms",
+      "published_utc": "2026-12-28T05:52:12Z"
     },
     {
-      "id": "news_f452cb85be73",
+      "id": "news_27515715dd02",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Gold, silver prices today 28 December, Monday: Check 24K, 22K gold rates, 999 silver in Delhi, Mumbai, Chennai",
+      "summary": "Gold and silver prices declined in India on December 28, tracking losses in international markets as a stronger US dollar and inflation concerns weighed on precious metals. Check the latest 24K, 22K gold and 999-purity silver rates across…",
+      "url": "https://www.livemint.com/money/personal-finance/gold-silver-prices-today-28-december-monday-check-24k-22k-gold-rates-999-silver-in-delhi-mumbai-chennai-11798430063537.html",
+      "published_utc": "2026-12-28T03:58:48Z"
+    },
+    {
+      "id": "news_4abd977c6697",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-      "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-      "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-      "published_utc": "2026-12-26T06:00:01Z"
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published_utc": "2026-12-28T02:01:54Z"
     },
     {
-      "id": "news_205962b43063",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
-      "summary": "1. Reserve Bank of India - Liabilities and Assets* (₹ Crore) Item 2025 2026 Variation Dec. 19 Dec. 11 Dec. 18 Week Year 1 2 3 4 5 4 Loans and Advances 4.1 Central Government 0 0 0 0 0 4.2 State Governments 32271 24075 21238 -2837 -11032 *…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "published_utc": "2026-12-25T17:00:00Z"
+      "id": "news_eac8e670cda3",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Centre weighs conservative 11% nominal growth assumption for FY28 budget",
+      "summary": "The projection would be lower than the expected 12%-plus growth this fiscal year, as the Centre balances fiscal targets against an uncertain inflation outlook amid global headwinds.",
+      "url": "https://www.livemint.com/news/centre-weighs-11-nominal-growth-assumption-for-fy28-budget-11798366747682.html",
+      "published_utc": "2026-12-28T00:30:17Z"
     },
     {
-      "id": "news_9f6a6dc90d72",
+      "id": "news_5aa05f474f0c",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_utc": "2026-12-27T22:15:00Z"
+    },
+    {
+      "id": "news_6a0815ff035d",
       "category": "global_macro",
       "source": "BBC Business",
-      "title": "China warns of global economic chaos over US chip law",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-25T14:01:20Z"
-    },
-    {
-      "id": "news_468f929236c2",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Auction of State Government Securities",
-      "summary": "The following State Governments have offered to sell stock by way of auction, for an aggregate amount of ₹24,800 Crore (Face Value). Sr No State/UT Amount to be raised (₹ Crore) Additional Borrowing (Greenshoe) Option (₹ Crore) Tenor (Year…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
-      "published_utc": "2026-12-24T18:45:00Z"
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-24T15:28:06Z"
     },
     {
       "id": "news_fb13448f0c7a",
@@ -206,6 +197,15 @@
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "news_27d6e721c2ed",
+      "category": "indian_business_mf",
+      "source": "Moneycontrol Mutual Funds",
+      "title": "Bulls of D-St charge SIP registrations to hit a record 40.32 lakh in Dec",
+      "summary": "A consistent 30 lakh fresh additions every month since July has driven the SIP registrations for FY24 above the the combined figure for FY23 and FY22, according to the Association of Mutual Funds in India (AMFI)",
+      "url": "https://www.moneycontrol.com/news/mf-news/bullsd-st-charge-sip-registrations-to-hitrecord-4032-lakhdec_17392291.html",
+      "published_utc": "2024-01-09T02:47:39Z"
     }
   ]
 }

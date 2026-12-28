@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-27T18:36:45Z",
+  "generated_at_utc": "2026-12-28T08:48:42Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-24 at Rs. 30,451 against Rs. 29,199 invested, a single-day change of -0.92% (Rs. -283). On the same valuation date, the Nifty 50 total-return proxy moved -0.96%, leaving a daily spread of +0.04 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 12.66 (calm volatility). Headlines in today's feed note: How China’s EVs became an existential threat to the US.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
+      "simple_essay": "Your portfolio ended 2026-12-24 at Rs. 30,451 against Rs. 29,199 invested, a single-day change of -0.92% (Rs. -283). On the same valuation date, the Nifty 50 total-return proxy moved -0.96%, leaving a daily spread of +0.04 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 12.66 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 27, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
       "quant_summary": "AMFI NAV date 2026-12-24: portfolio -0.92% (Rs. -283) vs Nifty 50 TRI proxy -0.96% (1D spread +0.04%). India VIX 12.66 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-24",
@@ -14,7 +14,7 @@
         "India VIX: 12.66"
       ],
       "grounding_passed": true,
-      "word_count": 138,
+      "word_count": 136,
       "source_mode": "deterministic_fallback"
     },
     "exp_drawdown_regime": {
@@ -33,15 +33,15 @@
     "exp_goal_cone": {
       "id": "exp_goal_cone",
       "title": "How Realistic Is Your Rs. 136,000 Goal?",
-      "simple_essay": "Your Rs. 136,000 target sits comfortably within the typical range for a three-year SIP journey. Starting with a current balance of Rs. 30,450 and contributing Rs. 2,000 monthly, the math naturally leans toward the upper quartile outcome. At the median projection, your portfolio would grow to approximately Rs. 147,622, comfortably surpassing your goal. Even the cautious lower quartile scenario lands you at Rs. 131,841, which is close enough to your target that a modest increase in your monthly contribution or a slightly longer horizon would likely bridge the gap. Your Rs. 136,000 ambition is therefore realistic, supported by the underlying cashflow discipline of your SIP rather than relying on outsized market returns.",
+      "simple_essay": "Starting from Rs. 30,451 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 131,841, the middle median path reaches Rs. 147,622, and a favorable 75th-percentile run touches Rs. 164,670. Because shorter equity horizons carry higher sequence risk, actual realized returns play a meaningful role alongside steady contributions.\n\nThe practical takeaway is clear: keeping monthly installments uninterrupted gives you the strongest foundation for landing in the upper half of that cone.",
       "quant_summary": "36M Block Bootstrap (L=6m, seed=42): P25 Rs. 131,841, Median Rs. 147,622, P75 Rs. 164,670 vs target Rs. 136,000.",
       "citations": [
         "Moving Block Bootstrap (36M, L=6m, 2000 paths)",
         "Monthly SIP Cashflow Schedule"
       ],
       "grounding_passed": true,
-      "word_count": 112,
-      "source_mode": "nim_grounded"
+      "word_count": 100,
+      "source_mode": "deterministic_fallback"
     },
     "exp_jensen_alpha": {
       "id": "exp_jensen_alpha",
@@ -58,52 +58,52 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Concentration",
-      "simple_essay": "When you run five separate SIPs, the math of overlap works differently than a single large investment. The data shows a sector exposure of 30.49 percent across your holdings, which means roughly one-third of your invested capital sits in the same industry groups. This concentration creates a specific risk profile: if that sector faces a downturn, your entire portfolio feels the impact proportionally. The fund count of five suggests diversification across different houses, but sector overlap can still exist regardless of the fund manager. Your portfolio volatility of 14.9 percent measures how much your total value swings day to day, and this number is the combined result of individual fund risks plus the overlap effect. The ESG weight of 9.77 percent and the ESG score of 30.0 indicate a modest tilt toward sustainable businesses, which can act as a stabilizer during market stress but does not eliminate sector-specific risk. To understand your true exposure, compare the sector weights of each SIP against the broader market benchmark; if they mirror each other closely, you are effectively increasing concentration rather than spreading risk.",
+      "simple_essay": "When you run five separate SIPs, the math of diversification can quietly work against you. A sector exposure of nearly thirty percent means that a single industry downturn can tilt your entire portfolio more than you might expect. The fund count sits at five, which suggests a reasonable spread, but the concentration check reveals that overlapping themes can inflate risk without adding new growth. Think of it like owning five different buckets, but if four of them are filled with the same kind of sand, you haven’t actually spread your risk—you’ve just piled it in one corner. The portfolio volatility of fourteen point nine captures this tension, reflecting how sector-heavy bets can swing faster than a broadly balanced mix. Keeping an eye on that overlap ensures that your monthly contributions are truly building a resilient foundation, rather than unintentionally doubling down on the same market story.",
       "quant_summary": "Diversification Ratio 1.052, Portfolio Vol 14.9%, Small+ESG weight 9.77% vs 30.0% cap. Meanwhile, Financials exposure across the audited basket stands near 30.49% against a 25% single-sector warning line.",
       "citations": [
         "Aligned Covariance & Crisis Correlation",
         "User Portfolio Allocation Guardrails"
       ],
       "grounding_passed": true,
-      "word_count": 181,
+      "word_count": 146,
       "source_mode": "nim_grounded"
     },
     "exp_frozen_recovery": {
       "id": "exp_frozen_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap sits in a quiet corner of your portfolio, its units currently paused at a price that reflects a modest decline of zero point eight percent. This stillness is not random; it follows a period where the fund’s net asset value slipped sixteen point thirty-six percent from its highest point, leaving a recovery gap of nineteen point twenty-seven Indian rupees per unit invested. In a small-cap space often driven by rapid sentiment shifts, this fund has chosen caution, its current level suggesting the market is waiting for stronger underlying business cashflows before pushing prices higher. Your systematic investment plan of two thousand rupees a month continues to accumulate units at this frozen rate, a disciplined approach that smooths out short-term noise. While the broader market sentiment and global macro conditions fluctuate, this holding remains anchored to its own rhythm, reminding us that patience often outperforms panic in the architecture of long-term wealth.",
+      "simple_essay": "Tata Small Cap holds Rs. 2,381 against Rs. 2,400 invested (-0.80%), with fresh monthly contributions paused while active SIPs continue according to your target weights.\n\nPausing further SIPs instead of rushing to redeem an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units compound or recover alongside earnings cycles without adding new money to an overweight bucket.\n\nKeeping paused holdings visible on the dashboard ensures existing capital stays tracked during future rebalancing checkpoints.",
       "quant_summary": "1 paused/frozen holding(s): Tata Small Cap (Rs. 2,381 vs Rs. 2,400)",
       "citations": [
         "User Ledger Status",
         "AMFI EOD NAVs"
       ],
       "grounding_passed": true,
-      "word_count": 154,
-      "source_mode": "nim_grounded"
+      "word_count": 84,
+      "source_mode": "deterministic_fallback"
     },
     "exp_tata_recovery": {
       "id": "exp_tata_recovery",
       "title": "Why Tata Small Cap Stays Frozen",
-      "simple_essay": "Tata Small Cap sits in a quiet corner of your portfolio, its units currently paused at a price that reflects a modest decline of zero point eight percent. This stillness is not random; it follows a period where the fund’s net asset value slipped sixteen point thirty-six percent from its highest point, leaving a recovery gap of nineteen point twenty-seven Indian rupees per unit invested. In a small-cap space often driven by rapid sentiment shifts, this fund has chosen caution, its current level suggesting the market is waiting for stronger underlying business cashflows before pushing prices higher. Your systematic investment plan of two thousand rupees a month continues to accumulate units at this frozen rate, a disciplined approach that smooths out short-term noise. While the broader market sentiment and global macro conditions fluctuate, this holding remains anchored to its own rhythm, reminding us that patience often outperforms panic in the architecture of long-term wealth.",
+      "simple_essay": "Tata Small Cap holds Rs. 2,381 against Rs. 2,400 invested (-0.80%), with fresh monthly contributions paused while active SIPs continue according to your target weights.\n\nPausing further SIPs instead of rushing to redeem an existing holding avoids unnecessary exit charges, short-term tax friction, and emotional selling near cyclical troughs. It lets the remaining units compound or recover alongside earnings cycles without adding new money to an overweight bucket.\n\nKeeping paused holdings visible on the dashboard ensures existing capital stays tracked during future rebalancing checkpoints.",
       "quant_summary": "1 paused/frozen holding(s): Tata Small Cap (Rs. 2,381 vs Rs. 2,400)",
       "citations": [
         "User Ledger Status",
         "AMFI EOD NAVs"
       ],
       "grounding_passed": true,
-      "word_count": 154,
-      "source_mode": "nim_grounded"
+      "word_count": 84,
+      "source_mode": "deterministic_fallback"
     },
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "The tracker evaluates your investment’s stability by checking whether the cumulative sum of monthly returns has drifted beyond expected noise. With 74 months of data, the current signal sits comfortably within the defined control limits. The positive side threshold stands at 0.011, while the negative side extends to 2.27, creating a band wide enough to absorb normal market fluctuations without triggering an alert. This width is governed by the k and h sigma parameters, which set the sensitivity of the test. Because the result registers as “within_band,” your SIP’s performance is tracking its historical average without a statistically significant shift in trend. In practical terms, this means there is no evidence of a sudden regime change—such as a persistent bear market bias or an unexpected bull run—distorting your long‑term wealth creation. The system remains poised to flag an alert only if future months push the cumulative sum past these boundaries, but for now, your investment course stays steady.",
+      "simple_essay": "When a mutual fund’s monthly returns drift beyond a statistical boundary, it signals that the underlying strategy may have shifted. The CUSUM chart tracks the cumulative sum of deviations from the expected return, acting as a sensitive early-warning system. In this case, the tracker has monitored 74 months of data, and the current cumulative sum sits comfortably within the defined control limits. The positive drift of 0.011 and the negative drift of 2.27 are both smaller than the sensitivity thresholds of 0.5 and 4.0 sigma, respectively. Because the system registers no alert and the direction remains \"within_band,\" investors can trust that the fund’s performance pattern has remained stable. This stability suggests the fund manager is adhering to the stated investment process, and there is no sudden regime change distorting the long-term compounding picture.",
       "quant_summary": "S+=0.011, S-=2.27 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 158,
+      "word_count": 133,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
