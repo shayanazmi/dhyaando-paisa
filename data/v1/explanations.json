@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-28T08:48:42Z",
+  "generated_at_utc": "2026-12-29T08:48:42Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "Your portfolio ended 2026-12-24 at Rs. 30,451 against Rs. 29,199 invested, a single-day change of -0.92% (Rs. -283). On the same valuation date, the Nifty 50 total-return proxy moved -0.96%, leaving a daily spread of +0.04 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 12.66 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 27, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
-      "quant_summary": "AMFI NAV date 2026-12-24: portfolio -0.92% (Rs. -283) vs Nifty 50 TRI proxy -0.96% (1D spread +0.04%). India VIX 12.66 (calm).",
+      "simple_essay": "Your portfolio ended 2026-12-24 at Rs. 30,451 against Rs. 29,199 invested, a single-day change of -0.92% (Rs. -283). On the same valuation date, the Nifty 50 total-return proxy moved -0.96%, leaving a daily spread of +0.04 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 13.13 (calm volatility). Headlines in today's feed note: Money Market Operations as on December 28, 2026.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
+      "quant_summary": "AMFI NAV date 2026-12-24: portfolio -0.92% (Rs. -283) vs Nifty 50 TRI proxy -0.96% (1D spread +0.04%). India VIX 13.13 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-24",
         "UTI Nifty 50 TRI Proxy (120716)",
-        "India VIX: 12.66"
+        "India VIX: 13.13"
       ],
       "grounding_passed": true,
       "word_count": 136,
@@ -33,15 +33,15 @@
     "exp_goal_cone": {
       "id": "exp_goal_cone",
       "title": "How Realistic Is Your Rs. 136,000 Goal?",
-      "simple_essay": "Starting from Rs. 30,451 with Rs. 2,000 added every month for 36 months, we test your Rs. 136,000 goal using 6-month Moving Block Bootstrap simulations so real-world market streaks stay grouped together.\n\nUnder those resampled paths, the cautious 25th-percentile outcome finishes near Rs. 131,841, the middle median path reaches Rs. 147,622, and a favorable 75th-percentile run touches Rs. 164,670. Because shorter equity horizons carry higher sequence risk, actual realized returns play a meaningful role alongside steady contributions.\n\nThe practical takeaway is clear: keeping monthly installments uninterrupted gives you the strongest foundation for landing in the upper half of that cone.",
+      "simple_essay": "Your Rs. 136,000 goal sits comfortably within the typical range for a three-year SIP journey. Starting with a current balance of Rs. 30,450 and contributing Rs. 2,000 monthly places you on a trajectory that, by the end of the horizon, most investors land between Rs. 131,841 and Rs. 164,670. This means your target is not an outlier; it is a realistic midpoint between the cautious lower quartile and the favorable upper quartile.\n\nThe math works because your monthly commitment aligns with the compounding period. Over thirty-six months, the rupee-cost averaging effect smooths out market volatility, allowing your invested capital to grow without requiring outsized returns. You do not need to chase high yields or alter your contribution size to meet this objective; the existing structure is designed to reach or exceed your goal under standard market conditions.\n\nHowever, it is wise to keep the upper boundary in mind. If markets perform strongly, you could finish near Rs. 164,670, giving you a buffer beyond the target. Conversely, a weaker sequence of returns might bring the total closer to Rs. 131,841. In either scenario, your current plan provides a high probability of success without requiring aggressive adjustments.",
       "quant_summary": "36M Block Bootstrap (L=6m, seed=42): P25 Rs. 131,841, Median Rs. 147,622, P75 Rs. 164,670 vs target Rs. 136,000.",
       "citations": [
         "Moving Block Bootstrap (36M, L=6m, 2000 paths)",
         "Monthly SIP Cashflow Schedule"
       ],
       "grounding_passed": true,
-      "word_count": 100,
-      "source_mode": "deterministic_fallback"
+      "word_count": 195,
+      "source_mode": "nim_grounded"
     },
     "exp_jensen_alpha": {
       "id": "exp_jensen_alpha",
@@ -58,14 +58,14 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Concentration",
-      "simple_essay": "When you run five separate SIPs, the math of diversification can quietly work against you. A sector exposure of nearly thirty percent means that a single industry downturn can tilt your entire portfolio more than you might expect. The fund count sits at five, which suggests a reasonable spread, but the concentration check reveals that overlapping themes can inflate risk without adding new growth. Think of it like owning five different buckets, but if four of them are filled with the same kind of sand, you haven’t actually spread your risk—you’ve just piled it in one corner. The portfolio volatility of fourteen point nine captures this tension, reflecting how sector-heavy bets can swing faster than a broadly balanced mix. Keeping an eye on that overlap ensures that your monthly contributions are truly building a resilient foundation, rather than unintentionally doubling down on the same market story.",
+      "simple_essay": "When you run five separate SIPs, the math of overlap works against you. Your portfolio sits at a moderate 14.9% annual volatility, but beneath that number lies a 30.5% sector concentration. This means a single industry shift could impact a third of your invested capital simultaneously. The system flags a scam ESG weight of 9.77% against a capped allocation of 30.0%, suggesting that your current five funds cluster heavily in specific themes rather than spreading risk thin. A healthy diversification ratio of 1.052 tells us your capital is reasonably distributed across the five holdings, but this figure alone masks the sector overlap risk. To lower concentration, you would need to either trim exposure in the heaviest-weighted sectors or introduce funds that target underrepresented industries. The goal is to reduce that 30.5% sector share so that no single industry dictates the majority of your portfolio’s movement.",
       "quant_summary": "Diversification Ratio 1.052, Portfolio Vol 14.9%, Small+ESG weight 9.77% vs 30.0% cap. Meanwhile, Financials exposure across the audited basket stands near 30.49% against a 25% single-sector warning line.",
       "citations": [
         "Aligned Covariance & Crisis Correlation",
         "User Portfolio Allocation Guardrails"
       ],
       "grounding_passed": true,
-      "word_count": 146,
+      "word_count": 145,
       "source_mode": "nim_grounded"
     },
     "exp_frozen_recovery": {
@@ -97,13 +97,13 @@
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "When a mutual fund’s monthly returns drift beyond a statistical boundary, it signals that the underlying strategy may have shifted. The CUSUM chart tracks the cumulative sum of deviations from the expected return, acting as a sensitive early-warning system. In this case, the tracker has monitored 74 months of data, and the current cumulative sum sits comfortably within the defined control limits. The positive drift of 0.011 and the negative drift of 2.27 are both smaller than the sensitivity thresholds of 0.5 and 4.0 sigma, respectively. Because the system registers no alert and the direction remains \"within_band,\" investors can trust that the fund’s performance pattern has remained stable. This stability suggests the fund manager is adhering to the stated investment process, and there is no sudden regime change distorting the long-term compounding picture.",
+      "simple_essay": "The tracker applies a cumulative sum, or CUSUM, method to detect subtle shifts in your fund’s performance over time. Rather than waiting for a crash or a sudden spike, this technique adds up daily deviations from a target return, creating a running total that flags when drift becomes persistent. With seventy-four months of data examined, the current signal sits well within the defined warning bands. The positive drift statistic sits at a modest 0.011, while the negative side registers 2.27, keeping the overall indicator safely inside the acceptable range. The parameters set a cautious lower quartile, or P25, at half a standard deviation and a favorable upper quartile, or P75, at four standard deviations, meaning extreme moves on either side would be required to trigger an alert. Because the present reading falls comfortably between these thresholds, the system confirms that your portfolio’s trend remains steady, requiring no immediate action based solely on this statistical check.",
       "quant_summary": "S+=0.011, S-=2.27 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 133,
+      "word_count": 155,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
