@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-29T08:47:54Z",
+  "generated_at_utc": "2026-12-30T08:31:12Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,148 +10,166 @@
   },
   "items": [
     {
-      "id": "news_e97926a515ec",
+      "id": "news_65aee82cdafc",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 28, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,98,925.42 6.01 4.80-8.40 I. Call Money 15,158.56 6.02 4.80-6.15 II. Triparty Repo 4,87,200.25 5.99 5.60-…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272",
-      "published_utc": "2026-12-29T09:00:00Z"
+      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
+      "summary": "Tenor 14-day Notified Amount (in ₹ crore) 1,50,000 Total amount of bids received (in ₹ crore) 84,625 Amount allotted (in ₹ crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
+      "published_utc": "2026-12-30T10:20:00Z"
     },
     {
-      "id": "news_738cadeec381",
+      "id": "news_ee7ec716cf9a",
+      "category": "official_regulatory",
+      "source": "RBI Press Releases",
+      "title": "Money Market Operations as on December 29, 2026",
+      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 I. Call Money 15,970.49 5.99 4.80-6.10 II. Triparty Repo 4,70,534.05 5.90 5.70-…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
+      "published_utc": "2026-12-30T09:00:00Z"
+    },
+    {
+      "id": "news_06e44afc8552",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled App…",
-      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "published_utc": "2026-12-29T08:47:53Z"
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electr…",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published_utc": "2026-12-30T08:31:12Z"
     },
     {
-      "id": "news_6f2352189b91",
+      "id": "news_9e7a66759ac7",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Don’t buy the rally, buy the goal",
+      "summary": "Have your goals changed because a new technology has captured the market's imagination? Before asking whether your money should be in AI, it is worth asking &nbsp;what is this money for?",
+      "url": "https://www.livemint.com/money/personal-finance/ai-investing-long-term-financial-goals-11798609762486.html",
+      "published_utc": "2026-12-30T08:31:05Z"
+    },
+    {
+      "id": "news_1fc8b9607446",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
-      "summary": "Final Order in respect of Mr. Jyotiranjan Panda in the matter of Magnox Infraprojects Limited",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
-      "published_utc": "2026-12-29T08:47:50Z"
+      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
+      "published_utc": "2026-12-30T08:31:04Z"
     },
     {
-      "id": "news_1354f8118f3b",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
-      "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-      "published_utc": "2026-12-29T08:44:59Z"
+      "id": "news_6b35561c9d77",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "HDFC Bank shares dip around 2%",
+      "summary": "The stock opened at ₹855.05, touched ₹855.40 and slid to ₹835",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
+      "published_utc": "2026-12-30T08:30:04Z"
     },
     {
-      "id": "news_84889653e30c",
+      "id": "news_67cb17003027",
       "category": "india_world_news",
       "source": "The Hindu National",
-      "title": "T.N. Minister Vanni Arasu appears before special court in 2008 attack on police sub-inspector case",
-      "summary": "The Koyambedu police had registered a case against 17 persons, including Mr. Vanni Arasu",
-      "url": "https://www.thehindu.com/news/cities/chennai/tn-minister-vanni-arasu-appears-before-special-court-in-2008-attack-on-police-sub-inspector-case/article71867939.ece",
-      "published_utc": "2026-12-29T08:40:19Z"
+      "title": "BJP-led Thiruvananthapuram Corporation serves ₹1.8-crore tax demand notice on AKG Centre",
+      "summary": "Building now being used as AKG Centre for Research and Studies after CPI(M)’s office was shifted to a new building constructed nearby",
+      "url": "https://www.thehindu.com/news/national/kerala/bjp-led-thiruvananthapuram-corporation-serves-18-crore-tax-demand-notice-on-akg-centre/article71871916.ece",
+      "published_utc": "2026-12-30T08:22:18Z"
+    },
+    {
+      "id": "news_c6e0c6b734ee",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Winter Session of Parliament ends; Lok Sabha records over 141% productivity",
+      "summary": "Both Houses adjourned sine die on December 30; Rajya Sabha achieves productivity of 119%",
+      "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
+      "published_utc": "2026-12-30T08:18:48Z"
+    },
+    {
+      "id": "news_ecf38ed74a1b",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+      "published_utc": "2026-12-30T08:07:37Z"
+    },
+    {
+      "id": "news_20a70b13a121",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
+      "summary": "Jio Financial Services shares fall 3.5 per cent after Jio Payments Bank confirms a cyber incident involving a vendor system used for its banking network.",
+      "url": "https://www.business-standard.com/markets/news/jio-financial-falls-3-5-after-jio-payments-bank-cybersecurity-incident-126123000517_1.html",
+      "published_utc": "2026-12-30T08:06:57Z"
+    },
+    {
+      "id": "news_24084ee60143",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-30T07:34:28Z"
+    },
+    {
+      "id": "news_e9517da91926",
+      "category": "global_macro",
+      "source": "CNBC Global Markets",
+      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+      "published_utc": "2026-12-30T06:44:35Z"
+    },
+    {
+      "id": "news_ee173c70d6a2",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+      "summary": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pr…",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
+      "published_utc": "2026-12-30T05:10:26Z"
+    },
+    {
+      "id": "news_f3f817940875",
+      "category": "indian_business_mf",
+      "source": "LiveMint News",
+      "title": "Trump's Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained",
+      "summary": "A US judge has ruled that Trump's Truth Social paid-access service likely violated media groups' constitutional rights by giving subscribers faster access to his potentially market-moving posts. The court has yet to decide on an injunction.",
+      "url": "https://www.livemint.com/news/us-news/trumps-truth-social-paid-access-service-and-the-constitution-why-a-us-judge-flagged-rights-violations-explained-11798595777316.html",
+      "published_utc": "2026-12-30T02:19:58Z"
+    },
+    {
+      "id": "news_d32e65351481",
+      "category": "india_world_news",
+      "source": "BBC World",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-30T01:33:11Z"
+    },
+    {
+      "id": "news_5af57ce5422e",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published_utc": "2026-12-30T00:02:26Z"
+    },
+    {
+      "id": "news_2a5b85ef9bb5",
+      "category": "tech_auto_innovation",
+      "source": "MIT Technology Review",
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone o…",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "published_utc": "2026-12-29T10:00:00Z"
     },
     {
       "id": "news_650387d883dc",
       "category": "tech_auto_innovation",
       "source": "Motor1",
-      "title": "Mitsubishi Considering Pajero PHEV With Proper Mechanical 4WD",
-      "summary": "Engineering comments on the Mitsubishi Pajero suggest any plug-in hybrid version would keep mechanical 4WD for demanding off-road driving.",
+      "title": "Mitsubishi Isn't Ruling Out A Hybrid Off-Roader",
+      "summary": "Mitsubishi says it's still evaluating electrification, but its latest comments suggest a plug-in hybrid could be on the table.",
       "url": "https://www.motor1.com/news/820277/mitsubishi-pajero-phev-4wd/",
       "published_utc": "2026-12-29T08:25:09Z"
-    },
-    {
-      "id": "news_3d28e674ee3b",
-      "category": "indian_business_mf",
-      "source": "Business Standard Markets",
-      "title": "Nifty PSU Bank tanks 2% amid cybersecurity woes; PNB, Canara Bank down 3%",
-      "summary": "According to reports, the Finance Ministry directed banks to strengthen cybersecurity preparedness and review response and recovery mechanisms.",
-      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-tanks-2-amid-cybersecurity-woes-pnb-canara-bank-down-3-126122900468_1.html",
-      "published_utc": "2026-12-29T08:21:51Z"
-    },
-    {
-      "id": "news_f5a7b6efac51",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Assetz plans to file updated papers for ₹1,200-crore IPO in Jan 2027, eyes Q2FY27 listing",
-      "summary": "The Bengaluru-based real estate developer looks to expand beyond Karnataka into markets such as Tamil Nadu and Maharashtra.",
-      "url": "https://www.thehindubusinessline.com/markets/assetz-plans-to-file-updated-papers-for-1200-crore-ipo-in-jan-2027-eyes-q2fy27-listing/article71867993.ece",
-      "published_utc": "2026-12-29T08:13:32Z"
-    },
-    {
-      "id": "news_58d9a47aeedd",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Best fixed deposit interest rates: These banks offer up to 7.4% on 3-year FDs. How much will ₹1 lakh grow?",
-      "summary": "A ₹1 lakh fixed deposit could grow to over ₹1.24 lakh in three years, with RBL Bank offering the highest interest rate of 7.4% among public and private sector banks. Here is a comparison of FD rates and potential maturity amounts across ba…",
-      "url": "https://www.livemint.com/money/personal-finance/best-fixed-deposit-interest-rates-these-banks-offer-up-to-7-4-on-3-year-fds-how-much-will-1-lakh-grow-11798526604069.html",
-      "published_utc": "2026-12-29T08:00:00Z"
-    },
-    {
-      "id": "news_59b0aa42f720",
-      "category": "india_world_news",
-      "source": "The Wire",
-      "title": "‘India Does Not Need Graveyards, They Will Go To Pakistan’: Adityanath",
-      "summary": "SP MP Ram Gopal Yadav questioned if it was an \"appropriate thing for a chief minister to say\".",
-      "url": "https://thewire.in/politics/india-does-not-need-graveyards-they-will-go-to-pakistan-adityanath",
-      "published_utc": "2026-12-29T07:56:13Z"
-    },
-    {
-      "id": "news_b2f803d6b590",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-      "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-      "published_utc": "2026-12-29T07:39:20Z"
-    },
-    {
-      "id": "news_09fb90fcb2fd",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-      "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Ban…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
-      "published_utc": "2026-12-29T06:45:11Z"
-    },
-    {
-      "id": "news_98228d7663f1",
-      "category": "global_macro",
-      "source": "CNBC Global Markets",
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "published_utc": "2026-12-29T06:20:47Z"
-    },
-    {
-      "id": "news_943b2870e8d7",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "Stock markets rebound after falling in early trade",
-      "summary": "The Sensex and the Nifty recovered on fresh foreign fund inflows, buying in bank stocks and a positive trend in Asian equities",
-      "url": "https://www.thehindu.com/business/stock-markets-rebound-after-falling-in-early-trade/article71867514.ece",
-      "published_utc": "2026-12-29T05:17:51Z"
-    },
-    {
-      "id": "news_f76d7aa66a6b",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-29T00:02:30Z"
-    },
-    {
-      "id": "news_732172d71e5a",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "published_utc": "2026-12-28T22:30:28Z"
     },
     {
       "id": "news_070986308084",
@@ -163,39 +181,21 @@
       "published_utc": "2026-12-28T21:06:04Z"
     },
     {
-      "id": "news_ca5e4531ec11",
-      "category": "official_regulatory",
-      "source": "RBI Press Releases",
-      "title": "Auction of Government of India Dated Securities",
-      "summary": "Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹36,000 crore as per the following details: Sr No Security Date of Repayment Notified Amount (₹ Crore) GoI specific Notification A…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
-      "published_utc": "2026-12-28T17:50:00Z"
-    },
-    {
-      "id": "news_ec39dc90b8af",
-      "category": "tech_auto_innovation",
-      "source": "MIT Technology Review",
-      "title": "What’s next in space for 2027",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of…",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "published_utc": "2026-12-28T10:00:00Z"
-    },
-    {
-      "id": "news_6a0815ff035d",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-24T15:28:06Z"
-    },
-    {
       "id": "news_b4e1d7e549e8",
       "category": "global_macro",
       "source": "US Federal Reserve Press",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "published_utc": "2026-12-09T19:00:00Z"
+    },
+    {
+      "id": "news_9243ea6aea81",
+      "category": "global_macro",
+      "source": "US Federal Reserve Press",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {
