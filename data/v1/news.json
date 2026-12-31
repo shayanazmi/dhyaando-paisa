@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-30T08:31:12Z",
+  "generated_at_utc": "2026-12-31T08:32:45Z",
   "category_counts": {
     "official_regulatory": 3,
     "indian_business_mf": 6,
@@ -10,148 +10,175 @@
   },
   "items": [
     {
-      "id": "news_65aee82cdafc",
+      "id": "news_45438015d19a",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Result of the 14-day Variable Rate Repo (VRR) auction held on December 30, 2026",
-      "summary": "Tenor 14-day Notified Amount (in ₹ crore) 1,50,000 Total amount of bids received (in ₹ crore) 84,625 Amount allotted (in ₹ crore) 84,625 Cut off Rate (%) 6.01 Weighted Average Rate (%) 6.01 Partial Allotment Percentage of bids received at…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64285",
-      "published_utc": "2026-12-30T10:20:00Z"
+      "title": "Cross-border and FX services – Structured Customer Service interface mechanism with the Reserve Bank of India (RBI)",
+      "summary": "As announced in the Statement on Developmental and Regulatory Policies released along with the Monetary Policy Statement on December 04, 2026, the Reserve Bank is putting in place a mechanism for a structured customer service interface wit…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64294",
+      "published_utc": "2026-12-31T13:15:00Z"
     },
     {
-      "id": "news_ee7ec716cf9a",
+      "id": "news_19f77becf67a",
       "category": "official_regulatory",
       "source": "RBI Press Releases",
-      "title": "Money Market Operations as on December 29, 2026",
-      "summary": "(Amount in ₹ crore, Rate in Per cent) Money Markets@ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 6,60,377.97 5.94 4.80-8.40 I. Call Money 15,970.49 5.99 4.80-6.10 II. Triparty Repo 4,70,534.05 5.90 5.70-…",
-      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284",
-      "published_utc": "2026-12-30T09:00:00Z"
+      "title": "Result of the Overnight Variable Rate Repo (VRR) auction held on December 31, 2026",
+      "summary": "Tenor 1-day Notified Amount (in ₹ crore) 50,000 Total amount of bids received (in ₹ crore) 42,060 Amount allotted (in ₹ crore) 42,060 Cut off Rate (%) 6.02 Weighted Average Rate (%) 6.11 Partial Allotment Percentage of bids received at cut…",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64293",
+      "published_utc": "2026-12-31T11:25:00Z"
     },
     {
-      "id": "news_06e44afc8552",
+      "id": "news_e26072602e62",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electr…",
-      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
-      "published_utc": "2026-12-30T08:31:12Z"
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is worki…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published_utc": "2026-12-31T08:32:44Z"
     },
     {
-      "id": "news_9e7a66759ac7",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "Don’t buy the rally, buy the goal",
-      "summary": "Have your goals changed because a new technology has captured the market's imagination? Before asking whether your money should be in AI, it is worth asking &nbsp;what is this money for?",
-      "url": "https://www.livemint.com/money/personal-finance/ai-investing-long-term-financial-goals-11798609762486.html",
-      "published_utc": "2026-12-30T08:31:05Z"
-    },
-    {
-      "id": "news_1fc8b9607446",
+      "id": "news_53da607bc0da",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-      "summary": "Securities and Exchange Board of India (Employees' Service) (Third Amendment) Regulations, 2026",
-      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-employees-service-third-amendment-regulations-2026_106531.html",
-      "published_utc": "2026-12-30T08:31:04Z"
+      "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "summary": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+      "url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
+      "published_utc": "2026-12-31T08:32:41Z"
     },
     {
-      "id": "news_6b35561c9d77",
+      "id": "news_dcbc1926a5dc",
       "category": "indian_business_mf",
       "source": "Hindu BusinessLine Markets",
-      "title": "HDFC Bank shares dip around 2%",
-      "summary": "The stock opened at ₹855.05, touched ₹855.40 and slid to ₹835",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/hdfc-bank-shares-dip-around-2/article71871943.ece",
-      "published_utc": "2026-12-30T08:30:04Z"
+      "title": "TCS shares gain 3% ahead of January 12 results",
+      "summary": "The move came a day after India’s IT services company told stock exchanges it would announce results for the October-December quarter of FY27 on January 12, after market hours.",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece",
+      "published_utc": "2026-12-31T08:25:23Z"
     },
     {
-      "id": "news_67cb17003027",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "BJP-led Thiruvananthapuram Corporation serves ₹1.8-crore tax demand notice on AKG Centre",
-      "summary": "Building now being used as AKG Centre for Research and Studies after CPI(M)’s office was shifted to a new building constructed nearby",
-      "url": "https://www.thehindu.com/news/national/kerala/bjp-led-thiruvananthapuram-corporation-serves-18-crore-tax-demand-notice-on-akg-centre/article71871916.ece",
-      "published_utc": "2026-12-30T08:22:18Z"
-    },
-    {
-      "id": "news_c6e0c6b734ee",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Winter Session of Parliament ends; Lok Sabha records over 141% productivity",
-      "summary": "Both Houses adjourned sine die on December 30; Rajya Sabha achieves productivity of 119%",
-      "url": "https://www.thehindu.com/news/national/lok-sabha-winter-session-parliament-adjourned-sine-die-productivity/article71871729.ece",
-      "published_utc": "2026-12-30T08:18:48Z"
-    },
-    {
-      "id": "news_ecf38ed74a1b",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
-      "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-      "published_utc": "2026-12-30T08:07:37Z"
-    },
-    {
-      "id": "news_20a70b13a121",
+      "id": "news_e76bb2ef1154",
       "category": "indian_business_mf",
       "source": "Business Standard Markets",
-      "title": "Jio Financial falls 3.5% after Jio Payments Bank cybersecurity incident",
-      "summary": "Jio Financial Services shares fall 3.5 per cent after Jio Payments Bank confirms a cyber incident involving a vendor system used for its banking network.",
-      "url": "https://www.business-standard.com/markets/news/jio-financial-falls-3-5-after-jio-payments-bank-cybersecurity-incident-126123000517_1.html",
-      "published_utc": "2026-12-30T08:06:57Z"
+      "title": "Nifty Pharma index slips 3%; Wockhardt, Biocon, Sun, Glenmark fall up to 5%",
+      "summary": "In the calendar year 2026, the Nifty Pharma index is the top gainer, rallying 35% against a 4% decline in the Nifty 50.",
+      "url": "https://www.business-standard.com/markets/news/nifty-pharma-index-slips-3-wockhardt-biocon-sun-glenmark-fall-up-to-5-126123100420_1.html",
+      "published_utc": "2026-12-31T08:13:38Z"
     },
     {
-      "id": "news_24084ee60143",
+      "id": "news_2c1b0e8bbd0f",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+      "summary": "Justice Sharma retired from the Supreme Court without addressing allegations about not disclosing that his son was an Election Commission of India (ECI) standing counsel",
+      "url": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+      "published_utc": "2026-12-31T08:12:31Z"
+    },
+    {
+      "id": "news_3e3dcef2c4f3",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "published_utc": "2026-12-31T07:24:23Z"
+    },
+    {
+      "id": "news_54e24e52caa7",
       "category": "india_world_news",
       "source": "BBC World",
-      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
-      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-30T07:34:28Z"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2026-12-31T07:20:23Z"
     },
     {
-      "id": "news_e9517da91926",
+      "id": "news_57a1bd8603b9",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "Kamal yojana status check payment status online: 4 ways to check if you received ₹10,000 in your bank account",
+      "summary": "There are four ways you can check whether ₹10,000 has been credited to your Aadhaar-linked bank account through Direct Bank Transfer (DBT).",
+      "url": "https://www.livemint.com/money/kamal-yojana-status-check-payment-status-online-4-ways-to-check-if-you-received-rs-10-000-credited-in-your-bank-account-11798698979245.html",
+      "published_utc": "2026-12-31T06:53:05Z"
+    },
+    {
+      "id": "news_87129fc246a9",
       "category": "global_macro",
       "source": "CNBC Global Markets",
-      "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-      "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-      "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-      "published_utc": "2026-12-30T06:44:35Z"
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published_utc": "2026-12-31T06:00:01Z"
     },
     {
-      "id": "news_ee173c70d6a2",
+      "id": "news_3b80b17f9648",
       "category": "indian_business_mf",
       "source": "Economic Times Markets",
-      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
-      "summary": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pr…",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
-      "published_utc": "2026-12-30T05:10:26Z"
+      "title": "Top FMCG stocks to buy for 2027: ITC, HUL, Godrej Consumer among analysts' picks",
+      "summary": "A sustained recovery will require stronger volume growth, margin improvement and consistent earnings growth.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-fmcg-stocks-to-buy-for-2027-itc-hul-godrej-consumer-among-analysts-picks/slideshow/137189770.cms",
+      "published_utc": "2026-12-31T05:43:48Z"
     },
     {
-      "id": "news_f3f817940875",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "Trump's Truth Social paid-access service and the Constitution: Why a US judge flagged rights violations | Explained",
-      "summary": "A US judge has ruled that Trump's Truth Social paid-access service likely violated media groups' constitutional rights by giving subscribers faster access to his potentially market-moving posts. The court has yet to decide on an injunction.",
-      "url": "https://www.livemint.com/news/us-news/trumps-truth-social-paid-access-service-and-the-constitution-why-a-us-judge-flagged-rights-violations-explained-11798595777316.html",
-      "published_utc": "2026-12-30T02:19:58Z"
-    },
-    {
-      "id": "news_d32e65351481",
+      "id": "news_8526b2619f44",
       "category": "india_world_news",
-      "source": "BBC World",
-      "title": "Cuba backlash puts distance between US and European allies",
-      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-30T01:33:11Z"
+      "source": "The Wire",
+      "title": "‘Lacks Legal Sanctity’: J&K High Court Quashes Another PSA Detention, Cites ‘Vague’ Allegations",
+      "summary": "The high court, while pronouncing the verdict, said that the allegations of the man's involvement in unlawful activities are \"vague, unverifiable and bald allegations unsupported with any evidence or material\".",
+      "url": "https://thewire.in/law/jk-high-court-quashes-another-psa-detention",
+      "published_utc": "2026-12-31T05:20:44Z"
     },
     {
-      "id": "news_5af57ce5422e",
+      "id": "news_be383b3d6609",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
+      "summary": "Forex traders said the broad strength of the American currency with the dollar index approaching a 22-month high, elevated crude oil prices, lingering geopolitical uncertainty, and strong expectations of a Federal Reserve rate hike next mo…",
+      "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9385-against-us-dollar/article71875291.ece",
+      "published_utc": "2026-12-31T04:20:01Z"
+    },
+    {
+      "id": "news_7f076b6a3b02",
+      "category": "global_macro",
+      "source": "US Federal Reserve Press",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_utc": "2026-12-30T19:00:00Z"
+    },
+    {
+      "id": "news_75bd456c5262",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
+      "summary": "Renault CEO Fabrice Cambolive links range-extender tech to larger European EVs, keeping the Renault 4, Renault 5 and Twingo battery-only for city use.",
+      "url": "https://www.motor1.com/news/820407/renault-range-extender-plans-small/",
+      "published_utc": "2026-12-30T19:00:00Z"
+    },
+    {
+      "id": "news_c4c9eaa22243",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "Months After Starlink Clearing India Licence Hurdle, Spectrum, Rollout Remain in Limbo",
+      "summary": "The communications ministry has reiterated that India's regulatory framework for authorising satellite communications services is “fair and non-discriminatory”.",
+      "url": "https://thewire.in/tech/starlink-clears-india-licence-hurdle-but-spectrum-rollout-remain-in-limbo",
+      "published_utc": "2026-12-30T15:58:33Z"
+    },
+    {
+      "id": "news_c274df6bcb89",
       "category": "tech_auto_innovation",
       "source": "TechCrunch",
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "published_utc": "2026-12-30T00:02:26Z"
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published_utc": "2026-12-30T15:27:00Z"
+    },
+    {
+      "id": "news_94e089dd7d40",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "published_utc": "2026-12-30T13:00:27Z"
     },
     {
       "id": "news_2a5b85ef9bb5",
@@ -163,39 +190,12 @@
       "published_utc": "2026-12-29T10:00:00Z"
     },
     {
-      "id": "news_650387d883dc",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Mitsubishi Isn't Ruling Out A Hybrid Off-Roader",
-      "summary": "Mitsubishi says it's still evaluating electrification, but its latest comments suggest a plug-in hybrid could be on the table.",
-      "url": "https://www.motor1.com/news/820277/mitsubishi-pajero-phev-4wd/",
-      "published_utc": "2026-12-29T08:25:09Z"
-    },
-    {
-      "id": "news_070986308084",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "Trump's attempts to prop up coal aren't working",
-      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
-      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
-      "published_utc": "2026-12-28T21:06:04Z"
-    },
-    {
       "id": "news_b4e1d7e549e8",
       "category": "global_macro",
       "source": "US Federal Reserve Press",
       "title": "Federal Reserve issues FOMC statement",
       "summary": "Federal Reserve issues FOMC statement",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "published_utc": "2026-12-09T19:00:00Z"
-    },
-    {
-      "id": "news_9243ea6aea81",
-      "category": "global_macro",
-      "source": "US Federal Reserve Press",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
       "published_utc": "2026-12-09T19:00:00Z"
     },
     {

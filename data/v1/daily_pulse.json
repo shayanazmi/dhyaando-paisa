@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2026-12-30T08:31:02Z",
+  "generated_at_utc": "2026-12-31T08:32:38Z",
   "common_amfi_date": "2026-12-24",
   "portfolio": {
     "invested": 29198.72,
@@ -231,15 +231,15 @@
     "clock_note": "Yahoo Finance closing/intraday reference; never subtracted from AMFI EOD NAVs.",
     "nifty50_yf": {
       "ticker": "^NSEI",
-      "as_of_date": "2026-12-30",
-      "close": 25096.95,
-      "day_pct": -0.7
+      "as_of_date": "2026-12-31",
+      "close": 25154.1,
+      "day_pct": 0.3
     },
     "india_vix_yf": {
       "ticker": "^INDIAVIX",
-      "as_of_date": "2026-12-30",
-      "close": 13.62,
-      "day_pct": 3.95
+      "as_of_date": "2026-12-31",
+      "close": 13.48,
+      "day_pct": 0.65
     },
     "vix_regime": "calm"
   },
