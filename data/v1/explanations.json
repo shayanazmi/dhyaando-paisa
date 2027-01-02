@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2027-01-01T08:53:48Z",
+  "generated_at_utc": "2027-01-02T08:24:32Z",
   "synthesis_mode": "hybrid",
   "entries": {
     "exp_daily_move": {
       "id": "exp_daily_move",
       "title": "Why Today's Portfolio Moved",
-      "simple_essay": "On 24 December 2026, your portfolio stood at 30,450.71, having moved -282.95 rupees, or -0.92%, for the day. This daily dip mirrors the broader market, which declined 0.96% as measured by the Nifty 50 TRI, suggesting that today’s movement is driven by general market sentiment rather than idiosyncratic shifts within your holdings. The India VIX sits at 13.37, marking a calm regime that typically allows for measured, rather than panic-driven, price adjustments. Your fund’s alpha over the Nifty 50 is a modest 0.04% for the day, indicating that the manager’s stock selection is barely outperforming the index—consistent with a strategy focused on steady, long-term compounding rather than aggressive timing. With your portfolio’s invested capital at 29,198.72 and a monthly SIP of 2,000 contributing to a target corpus of 136,000 over a 36-month horizon, today’s small loss is a natural fluctuation within a disciplined savings plan. The underlying business cashflows of your chosen funds remain the primary engine of growth, while this single-day move reflects the ebb and flow of market liquidity in a low-volatility environment.",
+      "simple_essay": "Your portfolio ended 2026-12-24 at Rs. 30,451 against Rs. 29,199 invested, a single-day change of -0.92% (Rs. -283). On the same valuation date, the Nifty 50 total-return proxy moved -0.96%, leaving a daily spread of +0.04 percentage points.\n\nShort daily moves rarely come from business fundamentals changing overnight. Instead, they reflect index-level price discovery and short-term liquidity flows, with India VIX currently reading 13.37 (calm volatility). Headlines in today's feed note: Plaud says a hacker may have accessed your private recordings and conversations.\n\nFor a steady monthly SIP of Rs. 2,000 toward a 36-month target of Rs. 136,000, single-session noise matters far less than staying invested through mild pullbacks so your 5th-of-month units are bought across different market moods. Nothing in a single trading day changes the long-term thesis of your Large Cap, Mid Cap, Small Cap, Thematic ESG holdings.",
       "quant_summary": "AMFI NAV date 2026-12-24: portfolio -0.92% (Rs. -283) vs Nifty 50 TRI proxy -0.96% (1D spread +0.04%). India VIX 13.37 (calm).",
       "citations": [
         "AMFI Common Date: 2026-12-24",
@@ -14,8 +14,8 @@
         "India VIX: 13.37"
       ],
       "grounding_passed": true,
-      "word_count": 175,
-      "source_mode": "nim_grounded"
+      "word_count": 140,
+      "source_mode": "deterministic_fallback"
     },
     "exp_drawdown_regime": {
       "id": "exp_drawdown_regime",
@@ -58,14 +58,14 @@
     "exp_diversification": {
       "id": "exp_diversification",
       "title": "Overlap, Risk Share & Concentration",
-      "simple_essay": "Calm Signal organizes your investments into five distinct mutual fund schemes. With this structure comes the natural question of how much these funds overlap. The data shows a sector exposure of just over thirty percent, meaning roughly one-third of the combined portfolio leans on a handful of industry groups. This concentration is not inherently dangerous, but it does require awareness. Because the funds share common underlying assets in those sectors, a downturn in a specific industry can affect a larger portion of your capital than if the holdings were truly diversified across unrelated businesses.\n\nBeyond sector weight, the platform tracks portfolio volatility at 14.9 percent. This number represents the typical range of daily price swings you might see across all five funds combined. Think of it as the “stress test” score: higher numbers mean the portfolio value can move more aggressively in either direction. For context, this level of volatility suggests the underlying businesses are still growing into their full potential, but they also react noticeably to market news.\n\nFinally, the ESG score of 9.77 sits comfortably within the 30-cap maximum, indicating that environmental and social criteria are applied consistently but not excessively. This balance helps ensure that risk management follows both financial and ethical guardrails, keeping the portfolio grounded without sacrificing growth opportunities.",
+      "simple_essay": "When you run five mutual fund SIPs through a single tracker, the numbers that appear on your dashboard can mask how your capital is actually distributed. The sector exposure of 30.49 percent tells you that nearly one-third of your combined portfolio weight sits in specific industry groups, but this aggregate figure hides the overlap that occurs when different fund managers chase the same popular stocks. With a fund count of five, the risk of duplication is structural; if two of your schemes hold similar large-cap IT or banking names, your exposure to those sectors compounds rather than diversifies.\n\nThe portfolio volatility of 14.9 percent measures how much your total value swings day to day, but volatility alone does not tell you where the risk is concentrated. A lower quartile (P25) return suggests that in weaker market conditions, your combined experience might feel more turbulent than a single, carefully constructed portfolio. Meanwhile, the upper quartile (P75) reflects the upside when your chosen themes align with market momentum. The ESG weight of 9.77 percent and the small-cap allocation of 30.0 percent further shape this risk profile, indicating that a meaningful slice of your capital is tilted toward sustainable themes and younger, higher-growth companies. Understanding these layers—sector tilt, fund duplication, and the quartile range of outcomes—helps you see whether your SIPs are truly working together or simply running in parallel.",
       "quant_summary": "Diversification Ratio 1.052, Portfolio Vol 14.9%, Small+ESG weight 9.77% vs 30.0% cap. Meanwhile, Financials exposure across the audited basket stands near 30.49% against a 25% single-sector warning line.",
       "citations": [
         "Aligned Covariance & Crisis Correlation",
         "User Portfolio Allocation Guardrails"
       ],
       "grounding_passed": true,
-      "word_count": 214,
+      "word_count": 227,
       "source_mode": "nim_grounded"
     },
     "exp_frozen_recovery": {
@@ -97,27 +97,27 @@
     "exp_cusum": {
       "id": "exp_cusum",
       "title": "CUSUM Regime Drift Check",
-      "simple_essay": "When a systematic investment plan runs for several years, the market naturally cycles through periods of calm and stress. The CUSUM chart is one way to visualize whether the fund’s recent performance is drifting away from its long-term average. In this case, the tracker has monitored 74 months of contributions, and the cumulative sum remains within the defined control limits. The upper alert threshold sits at four standard deviations from the mean, while the lower trigger sits at negative two point two seven standard deviations. Because the current reading sits comfortably between these bands, there is no statistical signal that the fund’s underlying trajectory has fundamentally shifted. This does not mean the fund has avoided volatility; rather, the month-to-month fluctuations have been balanced enough that the running total has not crossed the caution lines. Investors can view this as a sign that the strategy is operating within expected parameters, provided the original investment thesis and the fund’s cashflow fundamentals remain sound.",
+      "simple_essay": "When a systematic investment plan runs for several years, the market naturally cycles through periods of growth and decline. The CUSUM chart is one way to visualize whether the fund’s recent performance is drifting away from its long-term average. In this case, the tracker has monitored 74 months of contributions, and the cumulative sum remains within the defined control limits. The upper threshold sits at four standard deviations above the mean, while the lower sits at half a standard deviation below; currently, the reading sits comfortably between these two boundaries. This positioning suggests that the fund’s daily returns have not exhibited a sustained shift that would trigger a regime change alert. Even when markets experience volatility, a CUSUM value inside the band typically indicates that the underlying business cashflows and policy environment are functioning as expected, rather than signaling a structural break. Investors can take comfort that the system is designed to flag only meaningful deviations, and the absence of an alert here reflects stability rather than complacency.",
       "quant_summary": "S+=0.011, S-=2.27 vs threshold h=4.0 (alert=False).",
       "citations": [
         "Standardized Active Return CUSUM (k=0.5s, h=4.0s)"
       ],
       "grounding_passed": true,
-      "word_count": 161,
+      "word_count": 168,
       "source_mode": "nim_grounded"
     },
     "exp_psr_ir": {
       "id": "exp_psr_ir",
       "title": "Probabilistic Sharpe & Tail Pain (CVaR / Ulcer)",
-      "simple_essay": "A single Sharpe ratio ignores how bumpy or asymmetric the ride feels. Combining Probabilistic Sharpe Ratio (98.83% confidence over zero) with Ulcer Index (3.96) and 95% Monthly Expected Shortfall (-7.95%) captures both typical efficiency and severe tail months.\n\nOmega Ratio (1.527) reinforces this view by weighing total probability-weighted gains above cash rates against losses below them, without forcing returns into a neat bell curve.\n\nReading these risk measures together keeps short bursts of performance in perspective and reminds you how much downside comfort your fund mix actually provides.",
+      "simple_essay": "The Sharpe ratio of 0.95 tells us that, on average, each unit of risk taken has delivered nearly one unit of return over the last 74 months. This is a strong signal of risk-adjusted efficiency, especially when compared to typical equity benchmarks that often struggle to maintain consistency over such a horizon. However, a high Sharpe does not guarantee smooth sailing; the portfolio’s tail risk profile reveals the friction beneath the surface.\n\nThe Ulcer Index of 3.96 measures the depth and duration of drawdowns, and at this level, investors should expect periods where portfolio value dips significantly before recovering. The maximum drawdown of -15.45% and a recovery timeline of 273 days illustrate that losses, while not catastrophic, are persistent enough to test discipline. Complementing this, the Conditional Value at Risk (CVaR) of -7.95% monthly indicates that during stressed months, the average loss tends to be larger than a simple worst-case scenario would suggest.\n\nTogether, these metrics paint a picture of a strategy that captures upside efficiently but carries moderate downside pain. The information ratio and tracking error suggest the manager adds value relative to the benchmark, but the ulcer and CVaR numbers remind us that alpha comes with the cost of volatility. Investors comfortable with a 15% peak-to-trough swing and a roughly eight-percent monthly loss in bad months may find this profile acceptable, while those prioritizing capital preservation may seek smoother alternatives.",
       "quant_summary": "Sharpe 0.951, PSR 98.83%, Ulcer 3.96, Monthly 95% CVaR -7.95%, Omega 1.527.",
       "citations": [
         "Bailey-Lopez de Prado PSR",
         "Empirical 95% Monthly CVaR & Ulcer Index"
       ],
       "grounding_passed": true,
-      "word_count": 88,
-      "source_mode": "deterministic_fallback"
+      "word_count": 232,
+      "source_mode": "nim_grounded"
     },
     "exp_fund_120586": {
       "id": "exp_fund_120586",

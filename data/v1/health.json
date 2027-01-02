@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2027-01-01T08:53:48Z",
+  "generated_at_utc": "2027-01-02T08:24:32Z",
   "overall_status": "degraded",
   "providers": {
     "amfi": {
@@ -37,9 +37,7 @@
       "feeds_total": 23,
       "feeds_failed": [
         "rbi_press",
-        "et_mf",
-        "bs_markets",
-        "the_wire"
+        "et_mf"
       ],
       "items_kept": 21,
       "categories_expected": [
@@ -70,13 +68,13 @@
   },
   "qual_meta_freshness": {
     "metadata_updated_at": "2026-12-08",
-    "age_days": 24,
+    "age_days": 25,
     "stale_threshold_days": 100,
     "is_stale": false
   },
   "bundle_metrics": {
-    "initial_bundle_raw_kb": 63.19,
-    "initial_bundle_gzip_kb": 16.96,
+    "initial_bundle_raw_kb": 63.68,
+    "initial_bundle_gzip_kb": 17.17,
     "initial_budget_gzip_kb": 250.0,
     "within_initial_budget": true,
     "history_raw_kb": 160.89,
@@ -84,28 +82,28 @@
     "within_history_budget": true,
     "files": {
       "daily_pulse.json": {
-        "raw_bytes": 9531,
-        "gzip_bytes": 2078
+        "raw_bytes": 9532,
+        "gzip_bytes": 2081
       },
       "weekly_deepdive.json": {
         "raw_bytes": 23222,
         "gzip_bytes": 4485
       },
       "news.json": {
-        "raw_bytes": 12229,
-        "gzip_bytes": 4456
+        "raw_bytes": 11878,
+        "gzip_bytes": 4362
       },
       "explanations.json": {
-        "raw_bytes": 17063,
-        "gzip_bytes": 5469
+        "raw_bytes": 17849,
+        "gzip_bytes": 5741
       },
       "health.json": {
-        "raw_bytes": 2660,
-        "gzip_bytes": 875
+        "raw_bytes": 2726,
+        "gzip_bytes": 910
       },
       "history_series.json": {
         "raw_bytes": 164750,
-        "gzip_bytes": 32635
+        "gzip_bytes": 32621
       }
     }
   }

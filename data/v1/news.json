@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at_utc": "2027-01-01T08:53:09Z",
+  "generated_at_utc": "2027-01-02T08:23:59Z",
   "category_counts": {
     "official_regulatory": 2,
     "indian_business_mf": 6,
@@ -10,130 +10,157 @@
   },
   "items": [
     {
-      "id": "news_98f8795c1f7b",
+      "id": "news_985018f07243",
       "category": "tech_auto_innovation",
       "source": "The Verge",
-      "title": "2026: a year in art on The Verge",
-      "summary": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden…",
-      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-      "published_utc": "2027-01-01T08:53:09Z"
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published_utc": "2027-01-02T08:23:58Z"
     },
     {
-      "id": "news_11a6d0c4f719",
+      "id": "news_80a160ac6152",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
-      "summary": "Final order in the matter of inspection of Mr. Sumit Kumar Waghmare",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
-      "published_utc": "2027-01-01T08:53:02Z"
+      "title": "Conviction by the Special Court in the prosecution cases",
+      "summary": "Conviction by the Special Court in the prosecution cases",
+      "url": "https://www.sebi.gov.in/media-and-notifications/press-releases/jan-2027/conviction-by-the-special-court-in-the-prosecution-cases_106615.html",
+      "published_utc": "2027-01-02T08:23:54Z"
     },
     {
-      "id": "news_1743882215bb",
+      "id": "news_ddeff5df81bc",
       "category": "official_regulatory",
       "source": "SEBI Releases",
-      "title": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal i…",
-      "summary": "Adjudication Order in the matter of investigation into front running by Mr. Navnit Gadoya, Ms. Surbhi Aggarwal and Mr. Sudhanshu Aggarwal in respect of JHP Securities Private Limited",
-      "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
-      "published_utc": "2027-01-01T08:53:02Z"
+      "title": "Removal of Additional Disclosure Framework",
+      "summary": "Removal of Additional Disclosure Framework",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "published_utc": "2027-01-02T08:23:54Z"
     },
     {
-      "id": "news_a817640486cb",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "The India-Bangladesh dispute over Sheikh Hasina’s extradition | Explained",
-      "summary": "In November 2025, the International Crimes Tribunal of Bangladesh sentenced Ms. Hasina to death holding her responsible for the killing of nearly 1400 people in the crackdown of July-August 2024",
-      "url": "https://www.thehindu.com/news/national/in-november-2025-the-international-crimes-tribunal-of-bangladesh-sentenced-ms-hasina-to-death-holding-her-responsible-for-the-killing-of-nearly-1400-people-in-the-crackdown-of-july-august-2024/article71879367.ece",
-      "published_utc": "2027-01-01T08:41:57Z"
-    },
-    {
-      "id": "news_887e668d1e3f",
-      "category": "india_world_news",
-      "source": "The Hindu National",
-      "title": "Air India made meaningful improvements in customer experience; still much to accomplish: CEO",
-      "summary": "Tewolde Gebremariam said the airline would continue to make necessary investments in cabin products and services as well as work to strengthen Mumbai and Bengaluru as important hubs",
-      "url": "https://www.thehindu.com/business/Industry/air-india-made-meaningful-improvements-in-customer-experience-still-much-to-accomplish-ceo/article71879555.ece",
-      "published_utc": "2027-01-01T08:20:56Z"
-    },
-    {
-      "id": "news_a06cd626b5f4",
-      "category": "indian_business_mf",
-      "source": "Hindu BusinessLine Markets",
-      "title": "Sensex today | Stock Market Live Updates: Sensex, Nifty erase early losses as auto stocks gain",
-      "summary": "Sensex, Nifty, Stock Price Live Updates: At 1.30 pm, the Sensex was up 73.45 points, or 0.09%, at 82,322.64. The Nifty gained 16.20 points, or 0.06%.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
-      "published_utc": "2027-01-01T08:19:16Z"
-    },
-    {
-      "id": "news_1ea9b8c2bfec",
-      "category": "indian_business_mf",
-      "source": "LiveMint Money",
-      "title": "RBI to issue new ₹10, ₹20 and ₹100 currency notes: Do you need to exchange old notes at banks? Find all details here",
-      "summary": "The RBI will issue new ₹10, ₹20, and ₹100 currency notes with enhanced security and durability features. While the ₹10 and ₹20 notes will have improved security features, ₹100 notes will have a protective varnish coating. Find out what the…",
-      "url": "https://www.livemint.com/money/personal-finance/rbi-to-issue-new-10-20-and-100-currency-notes-do-you-need-to-exchange-old-notes-at-banks-find-all-details-here-11798789723860.html",
-      "published_utc": "2027-01-01T08:18:22Z"
-    },
-    {
-      "id": "news_0331d0e454b9",
-      "category": "india_world_news",
-      "source": "Al Jazeera",
-      "title": "From Havana: Cuba on edge amid fears of another US attack",
-      "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-      "published_utc": "2027-01-01T08:12:45Z"
-    },
-    {
-      "id": "news_a5ed5655a44b",
-      "category": "indian_business_mf",
-      "source": "The Hindu Business",
-      "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
-      "summary": "A key highlight is the revamped customer liability framework under the Responsible Business Conduct Third Amendment Directions, 2026",
-      "url": "https://www.thehindu.com/business/Economy/new-rbi-rules-from-january-1-key-changes-for-bank-customers-and-borrowers/article71877827.ece",
-      "published_utc": "2027-01-01T07:33:47Z"
-    },
-    {
-      "id": "news_29ee3f522686",
-      "category": "tech_auto_innovation",
-      "source": "Motor1",
-      "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
-      "summary": "The higher tariff hits non-US content in Canadian-built vehicles and parts, but timing still depends on a Federal Register notice.",
-      "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
-      "published_utc": "2027-01-01T07:25:55Z"
-    },
-    {
-      "id": "news_34d4547bf98e",
-      "category": "indian_business_mf",
-      "source": "Economic Times Markets",
-      "title": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027?",
-      "summary": "Nvidia shares plunged 28% in 2026, wiping out nearly $1.3 trillion in market value despite strong financial performance. Governance concerns, US export restrictions and intensifying AI chip competition weighed on sentiment. With historical…",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/can-nvidia-regain-investor-confidence-and-reclaim-its-record-valuation-in-2027/slideshow/137218824.cms",
-      "published_utc": "2027-01-01T06:28:37Z"
-    },
-    {
-      "id": "news_6a2c3399d8dc",
+      "id": "news_d86a88c8e797",
       "category": "india_world_news",
       "source": "BBC World",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "published_utc": "2027-01-02T08:23:17Z"
+    },
+    {
+      "id": "news_91c8ec87aef7",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "I.K. Amitha: The forgotten pioneer of the watch industry from Karnataka",
+      "summary": "January 3, 2027, marks the birth centenary of the late I.K. Amitha, a pioneer of the Indian watch industry, who founded the HMT Watch Factory for the Government of India and later set up the Hosur factory of Titan Watches for TATAs",
+      "url": "https://www.thehindu.com/news/cities/bangalore/ik-amitha-the-forgotten-pioneer-of-the-watch-industry-from-karnataka/article71882711.ece",
+      "published_utc": "2027-01-02T08:14:33Z"
+    },
+    {
+      "id": "news_49ba8bc4af28",
+      "category": "india_world_news",
+      "source": "Al Jazeera",
+      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "published_utc": "2027-01-02T08:13:06Z"
+    },
+    {
+      "id": "news_8192c50b129e",
+      "category": "india_world_news",
+      "source": "The Hindu National",
+      "title": "Iranian Consulate General in Hyderabad takes to X to slam US-Israel attack on Iran",
+      "summary": "Iranian Consulate General in Hyderabad takes to X to slam US-Israel attack on Iran",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/iranian-consulate-general-in-hyderabad-takes-to-x-to-slam-us-israel-attack-on-iran/article71882931.ece",
+      "published_utc": "2027-01-02T08:11:49Z"
+    },
+    {
+      "id": "news_757e18565fc9",
+      "category": "indian_business_mf",
+      "source": "LiveMint Money",
+      "title": "8th Pay Commission, gold, oil, rupee, AI spending, interest rates and more: Key factors to watch for your money in 2027",
+      "summary": "The 8th Pay Commission, oil prices, gold and silver, the rupee and interest rates could shape your finances in 2027, influencing household spending, savings, and investment returns. AI spending, corporate earnings and foreign fund flows wi…",
+      "url": "https://www.livemint.com/money/personal-finance/8th-pay-commission-gold-oil-rupee-ai-spending-interest-rates-and-more-key-factors-to-watch-for-your-money-in-2027-11798871614897.html",
+      "published_utc": "2027-01-02T07:46:27Z"
+    },
+    {
+      "id": "news_ff44bea3b4e5",
+      "category": "india_world_news",
+      "source": "The Wire",
+      "title": "India, Pakistan Exchange Lists of Prisoners; Discrepancy Crops Up in No. of Pakistani Detenus",
+      "summary": "The two sides also exchanged lists of their respective nuclear facilities for the 36th consecutive year.",
+      "url": "https://thewire.in/south-asia/india-pakistan-exchange-lists-of-prisoners-discrepancy-crops-up-in-no-of-pakistani-detenus",
+      "published_utc": "2027-01-02T07:28:42Z"
+    },
+    {
+      "id": "news_44c711301b44",
+      "category": "indian_business_mf",
+      "source": "Economic Times Markets",
+      "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+      "summary": "India's stock market crossed Rs 500 lakh crore in market capitalisation in 2026, while investor registrations, IPO fundraising and trading activity expanded. Here are 10 numbers capturing the market's evolution.",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+      "published_utc": "2027-01-02T07:17:52Z"
+    },
+    {
+      "id": "news_7a6770760eac",
+      "category": "tech_auto_innovation",
+      "source": "Motor1",
+      "title": "Chinese Electric SUV Claims First 45-Degree Snow Slope Climb",
+      "summary": "Voyah's electric Taishan X8 tackles a claimed 45-degree snow slope, but the comparison with Audi's Quattro runs raises key questions.",
+      "url": "https://www.motor1.com/news/820604/voyah-taishan-x8-snow-climb/",
+      "published_utc": "2027-01-02T01:00:00Z"
+    },
+    {
+      "id": "news_78e61bc4cffb",
+      "category": "tech_auto_innovation",
+      "source": "Ars Technica",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published_utc": "2027-01-01T19:01:50Z"
+    },
+    {
+      "id": "news_28e8d3630582",
+      "category": "indian_business_mf",
+      "source": "Business Standard Markets",
+      "title": "Chartered Speed files draft papers for ₹600 crore initial offering",
+      "summary": "Passenger mobility company Chartered Speed has made a third attempt to go public, filing preliminary papers with capital markets regulator Sebi to raise Rs 600 crore through an initial public offering (IPO). The proposed IPO comprises a fr…",
+      "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html",
+      "published_utc": "2027-01-01T17:58:53Z"
+    },
+    {
+      "id": "news_3b830afe6d1c",
+      "category": "indian_business_mf",
+      "source": "Hindu BusinessLine Markets",
+      "title": "IFSCA notifies IPO-free direct listing framework for unlisted firms at GIFT City",
+      "summary": "The new framework sets financial eligibility, valuation, disclosure and public shareholding requirements for companies seeking access to GIFT City’s international financial markets",
+      "url": "https://www.thehindubusinessline.com/markets/ifsca-notifies-ipo-free-direct-listing-framework-for-unlisted-firms-at-gift-city/article71881374.ece",
+      "published_utc": "2027-01-01T17:22:33Z"
+    },
+    {
+      "id": "news_20f474e5c261",
+      "category": "tech_auto_innovation",
+      "source": "TechCrunch",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "published_utc": "2027-01-01T17:00:00Z"
+    },
+    {
+      "id": "news_32145382fbe8",
+      "category": "indian_business_mf",
+      "source": "The Hindu Business",
+      "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+      "summary": "“Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges,” said Anil Kumar Bhansali, head of treasury at Finrex Treasury LLP.",
+      "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+      "published_utc": "2027-01-01T15:30:20Z"
+    },
+    {
+      "id": "news_939ed187efc0",
+      "category": "global_macro",
+      "source": "BBC Business",
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "published_utc": "2027-01-01T04:10:27Z"
-    },
-    {
-      "id": "news_defa933efe99",
-      "category": "indian_business_mf",
-      "source": "LiveMint News",
-      "title": "India’s corporate bond market looks beyond top-rated borrowers",
-      "summary": "Top-rated borrowers are pulling back from the corporate bond market as borrowing costs rise, with bond yields increasing and spreads widening across rating categories.",
-      "url": "https://www.livemint.com/news/indias-corporate-bond-market-looks-beyond-top-rated-borrowers-11798703431899.html",
-      "published_utc": "2027-01-01T00:30:14Z"
-    },
-    {
-      "id": "news_341d98ca0c0a",
-      "category": "tech_auto_innovation",
-      "source": "TechCrunch",
-      "title": "The government squeezes in one more startup stake before 2027",
-      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
-      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
-      "published_utc": "2027-01-01T00:27:13Z"
     },
     {
       "id": "news_189ec0e1a112",
@@ -145,24 +172,6 @@
       "published_utc": "2026-12-31T23:22:08Z"
     },
     {
-      "id": "news_9bf2e6a37bbc",
-      "category": "india_world_news",
-      "source": "BBC World",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-31T21:09:02Z"
-    },
-    {
-      "id": "news_43ed801f57dc",
-      "category": "global_macro",
-      "source": "BBC Business",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "published_utc": "2026-12-31T07:20:23Z"
-    },
-    {
       "id": "news_7f076b6a3b02",
       "category": "global_macro",
       "source": "US Federal Reserve Press",
@@ -170,15 +179,6 @@
       "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
       "published_utc": "2026-12-30T19:00:00Z"
-    },
-    {
-      "id": "news_94e089dd7d40",
-      "category": "tech_auto_innovation",
-      "source": "Ars Technica",
-      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
-      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
-      "published_utc": "2026-12-30T13:00:27Z"
     },
     {
       "id": "news_2a5b85ef9bb5",
